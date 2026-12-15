@@ -50,10 +50,10 @@
     '<div class="rodape__in">' +
     '<nav aria-label="Treinar"><h2>Treinar</h2><ul><li><a href="provas.html">Provas</a></li><li><a href="busca.html">Treinar por assunto</a></li><li><a href="redacao.html">Redação</a></li><li><a href="estudo.html">Meu estudo</a></li></ul></nav>' +
     '<nav aria-label="Vestibulares"><h2>Vestibulares</h2><ul><li><a href="enem.html">Enem</a></li><li><a href="etec.html">ETEC</a></li><li><a href="fatec.html">FATEC</a></li></ul></nav>' +
-    '<nav aria-label="Projeto"><h2>Projeto</h2><ul><li><a href="sobre.html">Sobre</a></li><li><a href="apoie.html">Apoie</a></li><li><a href="fontes.html">Fontes e créditos</a></li><li><a href="provas.html#bk">Levar o progresso</a></li>' +
+    '<nav aria-label="Projeto"><h2>Projeto</h2><ul><li><a href="sobre.html">Sobre</a></li><li><a href="apoie.html">Apoie</a></li><li><a href="fontes.html">Fontes e créditos</a></li><li><a href="privacidade.html">Privacidade</a></li><li><a href="provas.html#bk">Levar o progresso</a></li>' +
       (email ? '<li><a href="mailto:' + email + '">' + email + "</a></li>" : "") + "</ul></nav></div>" +
     '<div class="rodape__fim"><p>As questões são das provas oficiais do Centro Paula Souza (ETEC e FATEC) e do Inep (Enem), reunidas para estudo. ' +
-      "Projeto independente e sem fins lucrativos, sem vínculo com essas instituições.</p></div>";
+      "Projeto independente, sem vínculo com essas instituições, mantido pelos anúncios e pelo apoio de quem usa.</p></div>";
 
   var main = document.querySelector("main");
 
@@ -83,7 +83,7 @@
     cta.innerHTML = '<div class="apoio-cta__in">' +
       '<figure class="cta-autor"><img class="apoio-cta__foto" src="assets/fotos/autor-retrato-190.webp" srcset="assets/fotos/autor-retrato-190.webp 1x, assets/fotos/autor-retrato-380.webp 2x" width="190" height="228" alt="" loading="lazy">' +
       '<figcaption>Felipe Gustavo Bieco</figcaption></figure>' +
-      '<div class="apoio-cta__texto"><p class="apoio-cta__selo">Gratuito e sem anúncios</p>' +
+      '<div class="apoio-cta__texto"><p class="apoio-cta__selo">Gratuito para todo mundo</p>' +
       '<h2 id="apoio-cta-t">O Treineiros é feito <em>por uma pessoa</em></h2>' +
       "<p>Se ele está te ajudando a estudar, você pode apoiar com um Pix de qualquer valor. É opcional: tudo continua liberado para todo mundo.</p>" +
       '<p class="apoio-cta__botoes"><a class="btn btn--contorno-claro" href="sobre.html">Conhecer o projeto</a>' +
@@ -112,6 +112,36 @@
     })();
   }
 
+  // ---------- Publicidade (Google AdSense) ----------
+  // Com Config.anuncios.cliente ("ca-pub-…") preenchido, o script do Google carrega nas páginas permitidas (é o que o
+  // AdSense procura para aprovar o site). O bloco de anúncio só aparece quando Config.anuncios.blocoRodape também estiver.
+  // Um bloco só, no fim do conteúdo (antes da faixa de apoio e do rodapé): nunca no simulado, na redação cronometrada,
+  // no Meu estudo nem entre a questão e a correção. Pede sempre anúncios NÃO personalizados: boa parte do público
+  // tem menos de 18 anos e o ECA Digital (Lei 15.211/2025) proíbe perfil de comportamento para publicidade a menores.
+  // Os "anúncios automáticos" do painel do AdSense devem ficar DESLIGADOS: eles poriam anúncio em qualquer lugar.
+  (function () {
+    var A = (window.Config && Config.anuncios) || {};
+    if (!/^ca-pub-\d{10,}$/.test(A.cliente || "")) return;
+    if (location.protocol === "file:" || /^(localhost|127\.|0\.0\.0\.0)/.test(location.hostname)) return;
+    var emQuestao = /\/q\/[^/]+\/\d+\.html$/.test(location.pathname);
+    var PERMITIDAS = ["index.html", "provas.html", "busca.html", "vestibulares.html", "etec.html", "fatec.html", "enem.html",
+                      "funcionalidades.html", "sobre.html", "fontes.html", "privacidade.html", "resultado.html", "questao.html"];
+    if (!emQuestao && PERMITIDAS.indexOf(pagina) < 0) return;
+    var fila = window.adsbygoogle = window.adsbygoogle || [];
+    fila.requestNonPersonalizedAds = 1;
+    var sc = document.createElement("script");
+    sc.async = true; sc.crossOrigin = "anonymous";
+    sc.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + A.cliente;
+    document.head.appendChild(sc);
+    if (!/^\d{6,}$/.test(A.blocoRodape || "")) return;
+    var caixa = document.createElement("aside");
+    caixa.className = "publi"; caixa.setAttribute("aria-label", "Publicidade");
+    caixa.innerHTML = '<p class="publi__rot">Publicidade</p><ins class="adsbygoogle" style="display:block" data-ad-client="' + A.cliente +
+      '" data-ad-slot="' + A.blocoRodape + '" data-ad-format="auto" data-full-width-responsive="true"></ins>';
+    document.body.insertBefore(caixa, document.querySelector(".apoio-cta") || rodape);
+    try { fila.push({}); } catch (e) {}
+  })();
+
   // ---------- Barra de navegação inferior (celular) ----------
   var ICO = {
     inicio: '<path d="M4 11l8-7 8 7v9H4z" /><path d="M10 20v-5h4v5" />',
@@ -139,7 +169,7 @@
     var grupos = [
       ["Treinar", [["busca.html", "Treinar por assunto"], ["provas.html#bk", "Levar o progresso para outro aparelho"]]],
       ["Vestibulares", [["vestibulares.html", "Comparar os vestibulares"], ["etec.html", "Vestibulinho ETEC"], ["fatec.html", "Vestibular FATEC"], ["enem.html", "Enem"]]],
-      ["Projeto", [["sobre.html", "Sobre"], ["funcionalidades.html", "Funcionalidades"], ["apoie.html", "Apoie"], ["fontes.html", "Fontes e créditos"]]]
+      ["Projeto", [["sobre.html", "Sobre"], ["funcionalidades.html", "Funcionalidades"], ["apoie.html", "Apoie"], ["fontes.html", "Fontes e créditos"], ["privacidade.html", "Privacidade"]]]
     ];
     var folha = document.createElement("dialog");
     folha.className = "folha"; folha.id = "folha-mais"; folha.setAttribute("aria-labelledby", "folha-mais-t");

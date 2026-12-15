@@ -15,6 +15,11 @@ var Config = {
   // e-mail do projeto e ponha aqui só o código do site: "treineiros" para https://treineiros.goatcounter.com.
   // Vazio = nada é contado e nenhum script de fora é carregado.
   goatcounter: "treineiros",
+  // Anúncios do Google AdSense (o código fica em js/layout.js). Vazio = nenhum anúncio e nenhum script do Google.
+  // cliente: o "ID do editor" do painel do AdSense, no formato "ca-pub-1234567890123456".
+  // blocoRodape: o número do bloco de anúncios "Display" criado em Anúncios > Por bloco de anúncios (data-ad-slot).
+  // Passo a passo, páginas onde aparece e o ads.txt: CONTEXTO.md, seção "Anúncios".
+  anuncios: { cliente: "", blocoRodape: "" },
   minutosPorQuestaoTreino: 3,                 // tempo sugerido nos treinos
   intervalosRevisaoDias: [1, 3, 7, 14, 30],   // revisão espaçada das questões erradas
 
@@ -34,8 +39,8 @@ var Config = {
   // Próximas provas, na página inicial (acima do rodapé). Deixe "data" vazia enquanto o edital não sair: aparece "Em breve".
   // Quando sair, ponha a data no formato "AAAA-MM-DD" (e, se quiser, o link do edital). Prova que já passou some sozinha.
   proximasProvas: [
-    { banca: "ETEC", titulo: "Vestibulinho, 1º semestre de 2027", data: "", link: "", nota: "Data em breve, no edital do Centro Paula Souza" },
-    { banca: "FATEC", titulo: "Vestibular, 1º semestre de 2027", data: "", link: "", nota: "Data em breve, no edital do Centro Paula Souza" },
+    { banca: "ETEC", titulo: "Vestibulinho, 2º semestre de 2027", data: "", link: "", nota: "Data em breve, no edital do Centro Paula Souza" },
+    { banca: "FATEC", titulo: "Vestibular, 2º semestre de 2027", data: "", link: "", nota: "Data em breve, no edital do Centro Paula Souza" },
     { banca: "Enem", titulo: "Enem 2027", data: "", link: "", nota: "Data em breve, no edital do Inep" }
   ],
 

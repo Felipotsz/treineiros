@@ -7,7 +7,16 @@
   const vazio = msg => { app.innerHTML = `<h1>Resultado</h1><p>${esc(msg)}</p><p><a class="btn" href="provas.html">Escolher uma prova</a></p>`; };
   const salvo = ID ? Armazem.ler("resultado:" + ID + SUF, null) : null;
   if (!salvo) return vazio("Nenhum resultado encontrado para esta prova.");
-  let estado = null;
+  let estado = null, listaProvas = [];
+
+  // Enem, Linguagens feito em uma língua: atalho para as 5 questões da outra (são as de número 1 a 5 nas duas versões)
+  function outraLingua(id) {
+    const p = Linguas.partes(id);
+    if (!p || p.lingua === "ambas" || !Linguas.temEscolha(id, listaProvas)) return "";
+    const outra = p.lingua === "ingles" ? "espanhol" : "ingles", nome = Linguas.NOMES[outra], ano = (id.match(/\d{4}/) || [""])[0];
+    const l = encodeURIComponent(p.base + "-" + outra + ":1.2.3.4.5"), t = encodeURIComponent("Enem " + ano + ": as 5 de " + nome);
+    return `<a class="btn" href="lista.html?l=${l}&t=${t}">Fazer as 5 de ${nome}</a>`;
+  }
 
   function obterProva() {
     if (ID === "treino") {
@@ -15,6 +24,7 @@
       return t ? Promise.resolve(t) : Promise.reject(new Error("sem treino"));
     }
     return fetch("data/provas.json").then(r => { if (!r.ok) throw 0; return r.json(); }).then(lista => {
+      listaProvas = Array.isArray(lista) ? lista : [];
       const item = Array.isArray(lista) && lista.find(p => p.id === ID);
       if (!item && Linguas.partes(ID) && Linguas.partes(ID).lingua === "ambas") return Linguas.compor(ID, lista);   // Enem com as duas línguas
       if (!item) throw new Error("nao-encontrada");
@@ -199,6 +209,7 @@
 
       <div class="nav sem-impressao">
         <a class="btn" href="simulado.html?id=${id}">Refazer a prova inteira</a>
+        ${outraLingua(id)}
         <button type="button" class="btn" id="b-share">Compartilhar resultado</button>
         <button type="button" class="btn" id="b-print">Imprimir ou salvar em PDF</button>
       </div>

@@ -3,7 +3,7 @@
 (function () {
   const params = new URLSearchParams(location.search), app = document.getElementById("app"), E = Render.esc;
   const pedidos = Treino.decodificarLista(params.get("l")), titulo = (params.get("t") || "Lista de questões").slice(0, 80);
-  const simples = (t, msg) => { app.innerHTML = `<section class="faixa"><div class="faixa__in"><div class="faixa__texto"><p class="sobretitulo">Lista de questões</p><h1>${E(t)}</h1><p class="faixa__lead">${msg}</p></div></div></section>`; };
+  const simples = (t, msg) => { app.innerHTML = `<section class="faixa"><div class="faixa__in"><div class="faixa__texto"><p class="sobretitulo">Lista de questões</p><h1>${E(t)}</h1><p class="faixa__lead">${msg}</p></div></div></section><div class="pag__corpo lista-vazia"><p class="botoes"><a class="btn btn--primary" href="busca.html">Treinar por assunto</a><a class="btn" href="provas.html">Ver as provas</a></p></div>`; };
   const curto = p => p.semestre ? `${p.banca} ${p.ano} · ${p.semestre}º sem.` : p.area ? `${p.banca} ${p.ano} · ${String(p.area).replace(/\s*\(.*\)\s*$/, "")}` : p.ano ? `${p.banca} ${p.ano}` : p.titulo;
   if (!pedidos.length) return simples("Lista de questões", 'Este link não tem questões. Peça um novo para quem enviou, ou monte a sua em <a href="busca.html">Treinar por assunto</a>.');
   const ids = [...new Set(pedidos.map(p => p.provaId))];
