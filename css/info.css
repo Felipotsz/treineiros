@@ -401,3 +401,7 @@
 .q-origem__bolha{border-color:var(--line-forte);color:var(--text)}
 
 #cf-res{margin:0 0 var(--s2);font:700 1.1rem/1.4 var(--font-ui)}
+
+/* Trilha ("Vestibulares / FATEC") dentro da faixa escura: cor clara, com contraste AA */
+.faixa .trilha{color:var(--banda-mudo)}
+.faixa .trilha a{color:var(--banda-destaque)}

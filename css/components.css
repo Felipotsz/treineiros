@@ -465,3 +465,4 @@ main.pag{max-width:none;padding:0}
 .revisar-filtros__nome{grid-column:1/-1}
 .calc-grade .revisar-filtros__nome .campo{max-width:30rem}
 .lista-vazia .botoes{margin:0;justify-content:flex-start}
+.faixa .aviso,.faixa .aviso strong{color:var(--text)}

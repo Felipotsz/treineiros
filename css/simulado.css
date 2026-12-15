@@ -334,3 +334,6 @@ main.pag #aviso{max-width:60rem;margin:var(--s3) auto}
 /* No PC, o cabeçalho da prova e a correção comentada têm a mesma largura da coluna da questão */
 @media (min-width:48rem){.barra{max-width:46rem}}
 .questao .explicacao{max-width:none}
+
+/* Capa da abertura no tema noturno: rótulo da banca mais claro para manter contraste AA sobre o azul */
+[data-theme="dark"] .abre__banca{color:#F3E6C4}
