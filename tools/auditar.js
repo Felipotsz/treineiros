@@ -80,7 +80,7 @@ const aviso = (m) => { avisos++; console.log("  aviso " + m); };
     await ctx.close();
   }
 
-  // Teclado: o menu do celular abre, recebe o foco e fecha com Esc
+  // Teclado: a folha "Mais" do celular abre, recebe o foco e fecha com Esc
   console.log("\n== teclado ==");
   {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: "block" });
@@ -88,12 +88,14 @@ const aviso = (m) => { avisos++; console.log("  aviso " + m); };
     await p.keyboard.press("Tab");
     const pular = await p.evaluate(() => document.activeElement.className);
     pular === "skip" ? console.log("  ok    primeiro Tab cai em 'Pular para o conteúdo'") : falha("primeiro Tab não cai no 'Pular para o conteúdo'");
-    await p.click("#btn-menu");
-    (await p.locator("#menu-principal").isVisible()) && (await p.evaluate(() => !!document.activeElement.closest("#menu-principal")))
-      ? console.log("  ok    menu abre e o foco vai para o primeiro link") : falha("menu do celular não abre ou não recebe o foco");
+    // celular: a barra de baixo tem "Mais", que abre a folha com o resto do site (um <dialog>)
+    await p.click("#btn-mais");
+    (await p.locator("#folha-mais").isVisible()) && (await p.evaluate(() => !!document.activeElement.closest("#folha-mais")))
+      ? console.log("  ok    folha \"Mais\" abre e o foco vai para dentro dela") : falha("folha \"Mais\" não abre ou não recebe o foco");
     await p.keyboard.press("Escape");
-    !(await p.locator("#menu-principal").isVisible()) && (await p.evaluate(() => document.activeElement.id)) === "btn-menu"
-      ? console.log("  ok    Esc fecha o menu e devolve o foco") : falha("Esc não fecha o menu");
+    await p.waitForTimeout(200);
+    !(await p.locator("#folha-mais").isVisible()) && (await p.evaluate(() => document.activeElement.id)) === "btn-mais"
+      ? console.log("  ok    Esc fecha a folha e devolve o foco ao botão") : falha("Esc não fecha a folha \"Mais\"");
     await ctx.close();
   }
 
