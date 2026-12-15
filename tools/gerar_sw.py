@@ -11,7 +11,7 @@ def main():
     arquivos = []
     for p in sorted(RAIZ.rglob("*")):
         rel = p.relative_to(RAIZ)
-        if not p.is_file() or rel.parts[0] in IGNORAR_PASTAS or p.name in IGNORAR_ARQUIVOS:
+        if not p.is_file() or rel.parts[0] in IGNORAR_PASTAS or p.name in IGNORAR_ARQUIVOS or any(x.startswith(".") for x in rel.parts):   # .git, .gitignore e afins nunca vão para o cache
             continue
         if p.suffix in {".zip", ".py", ".md", ".txt"} or p.name in {"styleguide.html", "revisar.html", "package.json", "package-lock.json"}:
             continue

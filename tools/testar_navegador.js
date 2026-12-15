@@ -49,7 +49,7 @@ const contem = (p, ...trechos) => p.waitForFunction(t => t.every(x => (document.
 
   console.log("1. Todas as páginas abrem sem erro de script");
   for (const pg of ["index.html", "provas.html", "estudo.html", "fontes.html", "vestibulares.html", "etec.html", "fatec.html", "enem.html", "apoie.html", "simulado.html?id=exemplo-enem", "resultado.html?id=exemplo-enem", "404.html",
-                    "busca.html", "lista.html", "questao.html?id=exemplo-enem&n=1", "redacao.html", "importar.html", "revisar.html"]) {
+                    "busca.html", "lista.html", "questao.html?id=exemplo-enem&n=1", "redacao.html", "importar.html", "revisar.html", "privacidade.html"]) {
     const p = await novaPagina(browser); await p.goto(BASE + pg); await p.waitForTimeout(400);
     ok(!p.erros.length, pg + (p.erros.length ? " → " + p.erros.join(" | ") : "")); await p.context().close();
   }
@@ -374,7 +374,7 @@ const contem = (p, ...trechos) => p.waitForFunction(t => t.every(x => (document.
     const t = await texto(p);
     ok(t.includes("Em 2021 não houve prova da ETEC nem da FATEC em nenhum semestre"), "2021 explicado uma vez, no topo do ano");
     ok(await p.locator(".ed--sem-prova").count() === 8, "8 semestres sem prova (2020/2, 2021/1, 2021/2, 2022/1 × ETEC e FATEC)");
-    ok((await p.locator(".ed--em-breve", { hasText: "Em breve" }).count()) >= 2, "ETEC 2025/2 e FATEC 2025/1 aparecem como em breve");
+    ok((await p.locator(".ed--em-breve", { hasText: "Em breve" }).count()) >= 1, "FATEC 2027/1 (aplicada, ainda sem caderno oficial) aparece como em breve");
     await p.locator(".chip", { hasText: "FATEC" }).click();
     ok((await p.locator(".ed .ed__banca", { hasText: "ETEC" }).count()) === 0 && (await p.locator(".ed .ed__banca", { hasText: "FATEC" }).count()) > 0, "filtro FATEC esconde ETEC");
     await p.locator(".chip", { hasText: "Todas" }).click(); await p.check("#f-nao");

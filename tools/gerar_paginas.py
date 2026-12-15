@@ -12,7 +12,7 @@ import html, json, pathlib, re, shutil
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 PASTA = RAIZ / "q"
-PAGINAS_FIXAS = ["", "provas.html", "busca.html", "estudo.html", "redacao.html", "vestibulares.html", "etec.html", "fatec.html", "enem.html", "funcionalidades.html", "sobre.html", "apoie.html", "fontes.html"]
+PAGINAS_FIXAS = ["", "provas.html", "busca.html", "estudo.html", "redacao.html", "vestibulares.html", "etec.html", "fatec.html", "enem.html", "funcionalidades.html", "sobre.html", "apoie.html", "fontes.html", "privacidade.html"]
 
 
 def site():
@@ -134,6 +134,13 @@ def main():
     (RAIZ / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         "".join(f"  <url><loc>{html.escape(u)}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (RAIZ / "robots.txt").write_text(f"User-agent: *\nDisallow: /revisar.html\nDisallow: /importar.html\nSitemap: {base_url}sitemap.xml\n", encoding="utf-8")
+    # endereço canônico das páginas fixas (evita que o buscador indexe a mesma página com e sem "index.html", ou com ?parâmetros)
+    for pag in PAGINAS_FIXAS:
+        arq = RAIZ / (pag or "index.html")
+        h = arq.read_text(encoding="utf-8")
+        tag = f'<link rel="canonical" href="{base_url}{pag}">'
+        h2 = re.sub(r'<link rel="canonical" href="[^"]*">', tag, h) if 'rel="canonical"' in h else h.replace("</title>", "</title>\n" + tag, 1)
+        if h2 != h: arq.write_text(h2, encoding="utf-8")
     print(f"{total} página(s) de questão em q/ e sitemap.xml com {len(urls)} endereço(s).")
     if "SEU-USUARIO" in base_url: print("aviso: troque SEU-USUARIO no og:url do index.html antes de publicar (o sitemap usa esse endereço).")
 
