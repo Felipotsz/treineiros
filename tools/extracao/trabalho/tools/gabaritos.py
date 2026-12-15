@@ -1,7 +1,8 @@
 """Lê os 30 gabaritos oficiais (texto do pdftotext -layout) e gera gabaritos.json."""
 # ATENÇÃO: rodar de novo apaga as retificações feitas à mão em gabaritos.json (ver PROGRESSO.md).
 import re, json, pathlib
-F = pathlib.Path("/home/claude/extracao/fontes")
+TRAB = pathlib.Path(__file__).resolve().parents[1]
+F = TRAB / "fontes"   # <id>-gabarito.txt, gerado com: pdftotext -layout fontes/<id>-gabarito.pdf
 item = re.compile(r"(?<!\d)(\d{1,3})\s{1,20}([A-E]|ANULADA)(?![A-Za-z])\s+(?:(C\d)|([A-Za-zÀ-úﬁ][A-Za-zÀ-úﬁ ]*?))?(?=\s{2,}|\s*$)")
 saida = {}
 for t in sorted(F.glob("*-gabarito.txt")):
@@ -17,4 +18,4 @@ for t in sorted(F.glob("*-gabarito.txt")):
     faltam = [i for i in range(1, esperado + 1) if i not in qs]
     anul = [n for n, v in sorted(qs.items()) if v["g"] == "ANULADA"]
     print(f"{nome:16} {len(qs):3} questões  faltam={faltam}  anuladas={anul}")
-json.dump(saida, open("/home/claude/extracao/gabaritos.json", "w"), ensure_ascii=False, indent=1)
+json.dump(saida, open(TRAB / "gabaritos.json", "w"), ensure_ascii=False, indent=1)

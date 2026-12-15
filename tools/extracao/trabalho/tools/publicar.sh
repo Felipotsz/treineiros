@@ -1,15 +1,15 @@
 #!/bin/bash
-# Fecha uma prova: copia o PDF para o site e tira o status "em preparação" da edição. Uso: publicar.sh <id>
+# Fecha uma prova: tira o status "em breve"/"em preparação" da edição em data/edicoes.json. Uso: publicar.sh <id>
+# (os PDFs oficiais não vão para o site: a abertura da prova aponta para o site oficial da banca)
 set -e
-id=$1; P=/home/claude/proj/treineiros
-# os PDFs oficiais não vão para o site (ficam em extracao/fontes)
-python3 - "$id" <<'PY'
+id=$1; P="$(cd "$(dirname "$0")/../../../.." && pwd)"
+python3 - "$id" "$P/data/edicoes.json" <<'PY'
 import json, sys
-p = "/home/claude/proj/treineiros/data/edicoes.json"
+p = sys.argv[2]
 d = json.load(open(p))
 for e in d["edicoes"]:
     if e["id"] == sys.argv[1]:
-        e.pop("status", None)
+        e.pop("status", None); e.pop("motivo", None)
 json.dump(d, open(p, "w"), ensure_ascii=False, indent=1); open(p, "a").write("\n")
 PY
 echo "publicada: $id"

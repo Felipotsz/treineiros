@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Confere a prova montada: gabarito oficial, figuras, marcadores, explicações. Uso: conferir.py <id>"""
 import json, sys, re, pathlib
-id_ = sys.argv[1]; P = pathlib.Path("/home/claude/proj/treineiros")
-p = json.load(open(P / f"data/provas/{id_}.json")); g = json.load(open("/home/claude/extracao/gabaritos.json"))[id_]
+TRAB = pathlib.Path(__file__).resolve().parents[1]; P = pathlib.Path(__file__).resolve().parents[4]   # trabalho/ e a raiz do site
+id_ = sys.argv[1]
+p = json.load(open(P / f"data/provas/{id_}.json")); g = json.load(open(TRAB / "gabaritos.json"))[id_]
 for q in p["questoes"]:
     n = q["numero"]; av = []
     if q["gabarito"] != g[str(n)]["g"]: av.append(f"gabarito {q['gabarito']} ≠ oficial {g[str(n)]['g']}")
