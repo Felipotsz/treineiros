@@ -154,3 +154,6 @@ main.pag #aviso{max-width:75rem;margin:var(--s3) auto}
   .folha-oficial .folha-red{min-height:calc(16 * 2rem + .25rem)}
   .barra__onde#salvo{display:none}
 }
+
+/* Temas extras: o botão de sortear não encosta na lista de temas */
+.red-cartao .campo + .botoes{margin-top:var(--s2)}

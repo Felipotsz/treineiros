@@ -96,7 +96,7 @@
 
 /* ---------- Telas de abertura, pausa e cartão-resposta ---------- */
 .cfg__meta{font-family:var(--font-ui);color:var(--text-muted)}
-.cfg__apres{max-width:var(--measure);margin:0;padding:0}
+.cfg__apres{max-width:var(--measure);margin:0;padding:var(--s3)}
 .cfg__apres .fig{margin-top:0}
 .cfg__apres p:last-child{margin-bottom:0}
 
@@ -330,3 +330,7 @@ main.pag #aviso{max-width:60rem;margin:var(--s3) auto}
 .oficial--sem h2 em{font-weight:400;color:var(--caneta)}
 .oficial--sem .tabela{margin-top:var(--s3)}
 .cfg__lingua{margin-bottom:var(--s4)}.cfg__lingua .cfg__seg{grid-template-columns:repeat(3,minmax(0,1fr));max-width:30rem}
+
+/* No PC, o cabeçalho da prova e a correção comentada têm a mesma largura da coluna da questão */
+@media (min-width:48rem){.barra{max-width:46rem}}
+.questao .explicacao{max-width:none}
