@@ -15,6 +15,7 @@
 - etec-2017-2sem (tema Diversão; Q30/Q31 ANULADAS: figura da Tabela ausente, justificativa por análise; Q19, Q23, Q42 alternativas-imagem)
 - etec-2025-1sem (refeita; tema Plantas; 7 figuras; tabelas Q5/Q17/Q18 em HTML; isótopos Q41 em KaTeX; poema Q50 como imagem)
 - etec-2026-1sem (refeita; PDF recolocado)
+- etec-2027-1sem (15/12/2026; prova de 06/12/2026, tema Casa e moradia; 21 figuras; letras de Alagados e da canção das Q29–31, poemas de Hogwarts, @akapoeta e Warsan Shire como imagem; rótulo solto "Questão 00" na p7 apagado do rascunho; Q25 alternativas-imagem; explicações por IA, não revisadas; PDFs agora em trabalho/fontes/)
 - etec-2017-1sem (tema Um mundo melhor; rascunho embaralhou Q43-46, escritas à mão; letra O Sal da Terra como imagem)
 
 - fatec-2026-2sem (tema Futebol; 60 questões; poema de Vinicius como imagem)
@@ -156,3 +157,5 @@
 - 20/11: ENEM 2026 iniciado. Dia 1 azul + dia 2 AMARELO (gab_enem.py com COR2=amarelo). enem_rascunho.py com ESPACOS=1 (PDF de 2026 tem espaços falsos de kerning). enem_2026.py: texto_longo (textos com linhas numeradas) e SEM_LINHA. Anulada: Q153 amarelo (=159 azul), Matemática, tabela de gols incompatível (Inep sem nota). Datas 08/11 e 15/11/2026. PUBLICADA: enem-2026-humanas.
 - PUBLICADAS: enem-2026-linguagens-ingles e -espanhol (enem_2026_linguagens_comum.py; poemas/letras como imagem: Q2, Q4 ing, Q3 esp, Q19, Q28, Q29; texto Q9–13 por texto_longo; Q8 alt E e Q45 refeitas porque o rascunho grudou texto da página seguinte).
 - PUBLICADA: enem-2026-natureza (caderno amarelo; expoentes/cargas refeitos; quadros Q92/113/133/135 em HTML; Q91 alternativas-imagem com ordem A=q91-2, B=q91-4, C=q91-6, D=q91-3, E=q91-5).
+- etec-2025-2sem (15/12/2026): banca IDECAN, 50 questões por área, sem tema. Rascunho com SEM_FIGURAS=1 NUM_PONTO=1; infográfico da Superinteressante transcrito como texto de apoio; verso de "Cálice" como imagem. Gabarito: imagem oficial do Módulo 01.
+- fatec-2025-1sem (15/12/2026): banca IDECAN, prova tipo A, 54 questões. Fórmulas e matrizes em LaTeX; "ℓ" do cloro restaurado à mão (o PDF perde). Q19: (D) também é afirmação aceitável, mas o gabarito oficial é (C); a explicação diz isso.

@@ -27276,5 +27276,781 @@
    "g": "E",
    "comp": null
   }
+ },
+ "etec-2027-1sem": {
+  "1": {
+   "g": "E",
+   "comp": "C2",
+   "disc": null
+  },
+  "2": {
+   "g": "D",
+   "comp": "C2",
+   "disc": null
+  },
+  "3": {
+   "g": "A",
+   "comp": "C5",
+   "disc": null
+  },
+  "4": {
+   "g": "D",
+   "comp": "C1",
+   "disc": null
+  },
+  "5": {
+   "g": "C",
+   "comp": "C2",
+   "disc": null
+  },
+  "6": {
+   "g": "E",
+   "comp": "C1",
+   "disc": null
+  },
+  "7": {
+   "g": "C",
+   "comp": "C2",
+   "disc": null
+  },
+  "8": {
+   "g": "A",
+   "comp": "C2",
+   "disc": null
+  },
+  "9": {
+   "g": "B",
+   "comp": "C2",
+   "disc": null
+  },
+  "10": {
+   "g": "D",
+   "comp": "C3",
+   "disc": null
+  },
+  "11": {
+   "g": "E",
+   "comp": "C2",
+   "disc": null
+  },
+  "12": {
+   "g": "C",
+   "comp": "C2",
+   "disc": null
+  },
+  "13": {
+   "g": "D",
+   "comp": "C5",
+   "disc": null
+  },
+  "14": {
+   "g": "B",
+   "comp": "C5",
+   "disc": null
+  },
+  "15": {
+   "g": "C",
+   "comp": "C5",
+   "disc": null
+  },
+  "16": {
+   "g": "B",
+   "comp": "C3",
+   "disc": null
+  },
+  "17": {
+   "g": "C",
+   "comp": "C5",
+   "disc": null
+  },
+  "18": {
+   "g": "D",
+   "comp": "C1",
+   "disc": null
+  },
+  "19": {
+   "g": "E",
+   "comp": "C2",
+   "disc": null
+  },
+  "20": {
+   "g": "E",
+   "comp": "C3",
+   "disc": null
+  },
+  "21": {
+   "g": "C",
+   "comp": "C4",
+   "disc": null
+  },
+  "22": {
+   "g": "D",
+   "comp": "C1",
+   "disc": null
+  },
+  "23": {
+   "g": "B",
+   "comp": "C2",
+   "disc": null
+  },
+  "24": {
+   "g": "D",
+   "comp": "C5",
+   "disc": null
+  },
+  "25": {
+   "g": "C",
+   "comp": "C4",
+   "disc": null
+  },
+  "26": {
+   "g": "A",
+   "comp": "C2",
+   "disc": null
+  },
+  "27": {
+   "g": "E",
+   "comp": "C2",
+   "disc": null
+  },
+  "28": {
+   "g": "D",
+   "comp": "C2",
+   "disc": null
+  },
+  "29": {
+   "g": "B",
+   "comp": "C1",
+   "disc": null
+  },
+  "30": {
+   "g": "C",
+   "comp": "C1",
+   "disc": null
+  },
+  "31": {
+   "g": "D",
+   "comp": "C2",
+   "disc": null
+  },
+  "32": {
+   "g": "E",
+   "comp": "C1",
+   "disc": null
+  },
+  "33": {
+   "g": "D",
+   "comp": "C2",
+   "disc": null
+  },
+  "34": {
+   "g": "B",
+   "comp": "C1",
+   "disc": null
+  },
+  "35": {
+   "g": "B",
+   "comp": "C4",
+   "disc": null
+  },
+  "36": {
+   "g": "C",
+   "comp": "C5",
+   "disc": null
+  },
+  "37": {
+   "g": "A",
+   "comp": "C2",
+   "disc": null
+  },
+  "38": {
+   "g": "C",
+   "comp": "C2",
+   "disc": null
+  },
+  "39": {
+   "g": "E",
+   "comp": "C3",
+   "disc": null
+  },
+  "40": {
+   "g": "B",
+   "comp": "C2",
+   "disc": null
+  },
+  "41": {
+   "g": "E",
+   "comp": "C1",
+   "disc": null
+  },
+  "42": {
+   "g": "A",
+   "comp": "C1",
+   "disc": null
+  },
+  "43": {
+   "g": "C",
+   "comp": "C5",
+   "disc": null
+  },
+  "44": {
+   "g": "B",
+   "comp": "C2",
+   "disc": null
+  },
+  "45": {
+   "g": "C",
+   "comp": "C1",
+   "disc": null
+  },
+  "46": {
+   "g": "D",
+   "comp": "C2",
+   "disc": null
+  },
+  "47": {
+   "g": "C",
+   "comp": "C3",
+   "disc": null
+  },
+  "48": {
+   "g": "D",
+   "comp": "C3",
+   "disc": null
+  },
+  "49": {
+   "g": "C",
+   "comp": "C1",
+   "disc": null
+  },
+  "50": {
+   "g": "D",
+   "comp": "C5",
+   "disc": null
+  }
+ },
+ "fatec-2025-1sem": {
+  "1": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "2": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "3": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "4": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "5": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "6": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "7": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "8": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "9": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "10": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "11": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "12": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "13": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "14": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "15": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "16": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "17": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "18": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "19": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "20": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "21": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "22": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "23": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "24": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "25": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "26": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "27": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "28": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "29": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "30": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "31": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "32": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "33": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "34": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "35": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "36": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "37": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "38": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "39": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "40": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "41": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "42": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "43": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "44": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "45": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "46": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "47": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "48": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "49": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "50": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "51": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "52": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "53": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "54": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  }
+ },
+ "etec-2025-2sem": {
+  "1": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "2": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "3": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "4": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "5": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "6": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "7": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "8": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "9": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "10": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "11": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "12": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "13": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "14": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "15": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "16": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "17": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "18": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "19": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "20": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "21": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "22": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "23": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "24": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "25": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "26": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "27": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "28": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "29": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "30": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "31": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "32": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "33": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "34": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "35": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "36": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "37": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "38": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "39": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "40": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "41": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "42": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "43": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "44": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "45": {
+   "g": "C",
+   "comp": null,
+   "disc": null
+  },
+  "46": {
+   "g": "B",
+   "comp": null,
+   "disc": null
+  },
+  "47": {
+   "g": "A",
+   "comp": null,
+   "disc": null
+  },
+  "48": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  },
+  "49": {
+   "g": "E",
+   "comp": null,
+   "disc": null
+  },
+  "50": {
+   "g": "D",
+   "comp": null,
+   "disc": null
+  }
  }
 }
