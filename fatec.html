@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/info.css"><link rel="stylesheet" href="css/acessibilidade.css">
 <script src="js/theme.js"></script>
 <title>FATEC e o Vestibular Fatec | Treineiros</title>
+<link rel="canonical" href="https://felipotsz.github.io/treineiros/fatec.html">
 </head>
 <body>
 <main id="conteudo" class="pag manual" data-banca="FATEC">
@@ -47,7 +48,7 @@
 <p>Cada Fatec oferece cursos diferentes, em turnos diferentes. Veja onde fica cada uma e o que ela oferece em <a href="https://www.cps.sp.gov.br/fatec/fatecs/" rel="noopener" target="_blank">Onde estudar</a>, no site do Centro Paula Souza.</p>
 </section><section aria-labelledby="prova" class="info__secao cap-info">
 <p class="sobretitulo">Capítulo 2</p><h2 id="prova">Como é o Vestibular Fatec</h2>
-<p>A prova dura <strong>5 horas</strong> e tem questões de múltipla escolha (cinco alternativas) e uma <strong>redação</strong>. As questões cobram o conteúdo do ensino médio: português, matemática, inglês, biologia, física, química, história, geografia, raciocínio lógico e questões multidisciplinares. Até 2024 eram 54 questões; a partir de 2025, as provas passaram a ter 60.</p>
+<p>A prova dura <strong>5 horas</strong> e tem questões de múltipla escolha (cinco alternativas) e uma <strong>redação</strong>. As questões cobram o conteúdo do ensino médio: português, matemática, inglês, biologia, física, química, história, geografia, raciocínio lógico e questões multidisciplinares. Até o 1º semestre de 2025 eram 54 questões; a prova do 2º semestre de 2025 teve 64 e, desde 2026, são 60.</p>
 <ul class="lista-info">
 <li><strong>Nota do Enem:</strong> o candidato pode informar a nota de edições recentes do Enem, que entra no cálculo da nota final conforme as regras do Manual do Candidato.</li>
 <li><strong>Pontuação acrescida:</strong> +10% para quem cursou todo o ensino médio em escola pública, +3% para quem se declara afrodescendente e +13% para quem se encaixa nos dois casos.</li>
@@ -64,10 +65,12 @@
 </ul>
 <form aria-labelledby="calc-t" class="cfg" id="calc-fatec">
 <h3 id="calc-t">Calcule sua nota final</h3>
-<div class="linha"><label for="cf-ac">Acertos</label><input class="campo" id="cf-ac" max="60" min="0" type="number" value="35"/>
-<label for="cf-tot">de</label><select class="campo" id="cf-tot"><option value="60">60 questões (desde 2025)</option><option value="54">54 questões (até 2024)</option></select></div>
-<div class="linha"><label for="cf-red">Redação (0 a 100)</label><input class="campo" id="cf-red" max="100" min="0" type="number" value="60"/>
-<label for="cf-bon">Pontuação acrescida</label><select class="campo" id="cf-bon"><option value="0">Nenhuma</option><option value="3">Afrodescendente (+3%)</option><option value="10">Escola pública (+10%)</option><option value="13">Os dois (+13%)</option></select></div>
+<div class="calc-grade">
+<div class="calc-campo"><label class="rotulo" for="cf-ac">Acertos</label><input class="campo" id="cf-ac" max="64" min="0" type="number" value="35" inputmode="numeric"/></div>
+<div class="calc-campo"><label class="rotulo" for="cf-tot">De quantas questões</label><select class="campo" id="cf-tot"><option value="60">60 questões (desde 2026)</option><option value="64">64 questões (2º sem. de 2025)</option><option value="54">54 questões (até o 1º sem. de 2025)</option></select></div>
+<div class="calc-campo"><label class="rotulo" for="cf-red">Redação (0 a 100)</label><input class="campo" id="cf-red" max="100" min="0" type="number" value="60" inputmode="numeric"/></div>
+<div class="calc-campo"><label class="rotulo" for="cf-bon">Pontuação acrescida</label><select class="campo" id="cf-bon"><option value="0">Nenhuma</option><option value="3">Afrodescendente (+3%)</option><option value="10">Escola pública (+10%)</option><option value="13">Os dois (+13%)</option></select></div>
+</div>
 <p aria-live="polite" id="cf-res" role="status"></p>
 <p class="legenda">O Manual informa os pesos e a escala, mas não a fórmula passo a passo. A conta aqui é: objetiva = acertos ÷ total × 100; final = (0,8 × objetiva + 0,2 × redação) × (1 + bônus). Confira no Manual da sua edição.</p>
 </form>

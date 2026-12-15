@@ -14,15 +14,15 @@
 <main id="conteudo">
   <h1>Revisão das provas</h1>
   <p>Página para quem mantém o site (não aparece no menu). Confira cada questão com o PDF original, ajuste a explicação se precisar e marque como conferida. As marcações ficam neste navegador; no fim, baixe o arquivo e rode <code>python3 tools/aplicar_revisao.py revisao.json</code> na pasta do projeto.</p>
-  <form id="filtros" class="linha" onsubmit="return false">
-    <label for="r-prova">Prova</label><select id="r-prova" class="campo"></select>
-    <label for="r-mostrar">Mostrar</label>
+  <form id="filtros" class="calc-grade revisar-filtros" onsubmit="return false">
+    <div class="calc-campo"><label class="rotulo" for="r-prova">Prova</label><select id="r-prova" class="campo"></select></div>
+    <div class="calc-campo"><label class="rotulo" for="r-mostrar">Mostrar</label>
     <select id="r-mostrar" class="campo">
       <option value="pendentes">Pendentes (não revisadas, REVISAR, sem explicação ou sem assunto)</option>
       <option value="todas">Todas</option>
-    </select>
+    </select></div>
+    <div class="calc-campo revisar-filtros__nome"><label class="rotulo" for="r-revisor">Seu nome (só para controle interno; não aparece no site)</label><input id="r-revisor" class="campo" maxlength="80" placeholder="ex.: Profa. Ana Lima (Química)" autocomplete="name"></div>
   </form>
-  <p class="linha"><label for="r-revisor">Seu nome (só para controle interno; não aparece no site)</label><input id="r-revisor" class="campo" maxlength="80" placeholder="ex.: Profa. Ana Lima (Química)" autocomplete="name"></p>
   <p class="legenda">O nome aparece como “Explicação revisada por …” nas questões que você marcar como conferidas, e na página de fontes. Deixe em branco se preferir não ser citado.</p>
   <p id="r-resumo" role="status"></p>
   <p><button class="btn btn--primary" id="r-baixar" type="button">Baixar alterações (revisao.json)</button>

@@ -5,12 +5,11 @@
      atualizações do site (só a casca é trocada).
    Rode "python3 tools/validar.py --indexar" depois de mudar arquivos: ele atualiza a lista abaixo.
    Troque VERSAO para os aparelhos pegarem a versão nova da casca. */
-var VERSAO = "treineiros-75f2faff23";
+var VERSAO = "treineiros-672698518c";
 var DADOS = "treineiros-dados";
 /* ARQUIVOS:INICIO */
 var ARQUIVOS = [
   "./",
-  ".gitignore",
   "404.html",
   "apoie.html",
   "assets/apoio/pix-qr.png",
@@ -120,6 +119,7 @@ var ARQUIVOS = [
   "js/vestibulares.js",
   "lista.html",
   "manifest.webmanifest",
+  "privacidade.html",
   "provas.html",
   "questao.html",
   "redacao.html",

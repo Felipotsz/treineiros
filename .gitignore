@@ -1,2 +1,11 @@
 node_modules/
 tools/__pycache__/
+**/__pycache__/
+# arquivos de trabalho da extração que não vão para o repositório (o PDF da prova e o que sai dele)
+tools/extracao/trabalho/fontes/
+tools/extracao/trabalho/*/ver.txt
+tools/extracao/trabalho/*/enem.json
+tools/extracao/trabalho/*/prova.pdf
+tools/extracao/trabalho/*/rascunho/
+tools/extracao/trabalho/*/img/
+tools/extracao/trabalho/*/texto.txt
