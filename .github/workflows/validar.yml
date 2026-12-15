@@ -2,20 +2,20 @@ name: Validar e testar
 on: [push, pull_request]
 jobs:
   validar:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04   # o Playwright 1.56 ainda não roda no ubuntu-latest (26.04)
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Validar as provas (JSON, gabaritos, assuntos)
         run: python3 tools/validar.py
   navegador:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04   # o Playwright 1.56 ainda não roda no ubuntu-latest (26.04)
     needs: validar
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: "22"
       - name: Instalar Playwright e Chromium
