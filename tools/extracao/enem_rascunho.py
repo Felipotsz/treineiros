@@ -5,7 +5,7 @@ Saída: <id>/enem.json  {numero: {paragrafos: [[tipo, html]], alternativas: {A..
 tipo: "p" (texto), "fonte" (referência em letra pequena), "fig" (lugar de uma figura; o índice está em figs)."""
 import json, re, sys, pathlib, pymupdf
 id_, ini, fim = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
-base = pathlib.Path("/home/claude/extracao") / id_
+base = pathlib.Path(__file__).resolve().parent / "trabalho" / id_   # cópia antiga: a usada é trabalho/tools/enem_rascunho.py
 doc = pymupdf.open(base.parent / "fontes" / f"{id_}-prova.pdf")
 LIG = lambda s: s.replace("ﬁ", "fi").replace("ﬂ", "fl").replace("ﬀ", "ff").replace("ﬃ", "ffi")
 CAB = re.compile(r"^(\*[A-Z0-9]+\*|\d{1,2}|20\d\d|CIÊNCIAS (HUMANAS|DA NATUREZA).*|LINGUAGENS.*|MATEMÁTICA.*|Questões de \d+ a \d+.*|.*\| Caderno \d+ - [A-Z]+ - Página \d+|.*\| \dº DIA \| CADERNO \d+ \| [A-Z]+|E SUAS TECNOLOGIAS.*)$", re.I)

@@ -16,12 +16,13 @@ Uso:
 Saída: PASTA_SAIDA/rascunho.json, PASTA_SAIDA/fig/*.webp, PASTA_SAIDA/pag/*.png (páginas para conferência)
 Precisa de: pip install pymupdf pillow
 """
-import argparse, io, json, pathlib, re, statistics
+import argparse, io, json, os, pathlib, re, statistics
 import pymupdf
 from PIL import Image
 
 RE_QUESTAO = re.compile(r"^\s*Quest[ãa]o\s*(\d{1,2})?\s*$", re.I)
 RE_QUESTAO_JUNTA = re.compile(r"^\s*Quest[ãa]o\s+(\d{1,2})\b\s*(.*)$", re.I)
+NUM_PONTO = os.environ.get("NUM_PONTO") == "1"
 RE_ALT = re.compile(r"^\s*\(([A-E])\)\s*")
 RE_COMPARTILHADO = re.compile(r"quest[õo]es\s*(?:de\s*n[úu]meros\s*)?(?:de\s*)?(\d{1,2})\s*(?:a|e|até)\s*(\d{1,2})", re.I)
 RE_RODAPE = re.compile(r"VESTIBULINHO|VESTIBULAR\s|^\s*\d{1,2}\s*$|^\s*•?\s*(Etec|Fatec)\s*$|Página \d+ de|\bSEM\s*\|", re.I)
@@ -175,6 +176,11 @@ def main():
         linhas = linhas_da_pagina(pg)
         caixas = caixas_de_texto(pg)
         figs = figuras(pg, linhas)
+        if os.environ.get("SEM_FIGURAS") == "1":
+            # provas com linhas divisórias e coluna de rascunho (IDECAN, 2025): a detecção de figura engole a página inteira.
+            # Aqui só o texto entra no rascunho; as figuras são recortadas à mão (recortes.json).
+            figs, caixas = [], []
+            linhas = [l for l in linhas if texto_puro(l["html"]).strip().upper() not in ("RASCUNHO", "TIPO A", "TIPO – A")]
         for l in linhas:
             r = pymupdf.Rect(l["bbox"])
             l["apoio"] = any(c.contains(r) or (c & r).get_area() > r.get_area() * 0.8 for c in caixas)
@@ -211,6 +217,13 @@ def main():
             m2 = RE_QUESTAO_JUNTA.match(t)
             if m2 and len(t) < 14:
                 marcados.append({"tipo": "questao", "n": int(m2.group(1)), "pag": it["pag"]}); i += 1; continue
+            # Provas numeradas "1. Texto..." (banca IDECAN, 2025): ligue com NUM_PONTO=1. Só vale o próximo número esperado,
+            # para não confundir com itens numerados dentro dos textos.
+            m3 = NUM_PONTO and re.match(r"^(\d{1,2})\.\s+\S", t)
+            if m3 and int(m3.group(1)) == 1 + max([x["n"] for x in marcados if x["tipo"] == "questao"] or [0]):
+                marcados.append({"tipo": "questao", "n": int(m3.group(1)), "pag": it["pag"]})
+                it = dict(it, html=re.sub(r"^(\s*(?:<[^>]+>)*\s*)\d{1,2}\.\s*", r"\1", it["html"], count=1))
+                marcados.append(it); i += 1; continue
         marcados.append(it); i += 1
 
     # Divide em questões

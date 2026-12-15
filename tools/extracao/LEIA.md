@@ -1,5 +1,7 @@
 # Como uma prova em PDF vira prova no site
 
+> O guia completo e atualizado (ETEC, FATEC e Enem, para pessoas e para IA) está em `ADICIONAR-PROVAS.md`, na raiz do projeto. Este arquivo é o resumo antigo.
+
 Fluxo usado em todas as provas da ETEC e da FATEC. Cada passo deixa um arquivo que dá para conferir.
 
 Precisa de: `pip install pymupdf pillow` (e `pdftotext`, do pacote poppler, para ler os gabaritos).
