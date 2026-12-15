@@ -25,7 +25,7 @@
       return "<tr><th scope=\"row\">" + esc(k) + "<br><span class=\"legenda\">" + b.provas + " provas</span></th><td>" + num(b.q) + "</td><td>" + num(b.rev) + " (" + pct(b.rev, b.q) + "%)</td><td>" + b.anul + "</td></tr>";
     }).join("");
     alvo.innerHTML = "<p><strong>" + num(tot.rev) + "</strong> de <strong>" + num(tot.q) + "</strong> explicações já foram conferidas por uma pessoa (" + pct(tot.rev, tot.q) + "%).</p>" + barra(tot.rev, tot.q, "Explicações revisadas") +
-      '<table class="tabela"><caption class="versalete">Por vestibular</caption><thead><tr><th scope="col">Banca</th><th scope="col">Questões</th><th scope="col">Revisadas</th><th scope="col">Anuladas</th></tr></thead><tbody>' + linhas + "</tbody></table>" +
+      '<table class="tabela" tabindex="0"><caption class="versalete">Por vestibular</caption><thead><tr><th scope="col">Banca</th><th scope="col">Questões</th><th scope="col">Revisadas</th><th scope="col">Anuladas</th></tr></thead><tbody>' + linhas + "</tbody></table>" +
       (tot.anA ? "<p>Das " + tot.anul + " questões anuladas, " + tot.anA + " foram anuladas pela banca sem motivo publicado; nelas, a explicação traz a análise do Treineiros, identificada como tal.</p>" : "") +
       '<p class="legenda">Atualizado sempre que uma prova entra ou muda no site.</p>';
     if (!cred) return;
