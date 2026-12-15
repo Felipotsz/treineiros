@@ -1,0 +1,1208 @@
+{
+  "id": "etec-2025-2sem",
+  "banca": "ETEC",
+  "ano": 2025,
+  "semestre": 2,
+  "titulo": "Vestibulinho ETEC, 2º semestre de 2025",
+  "fonte": "Centro Paula Souza",
+  "dataExame": "2025-07-06",
+  "duracaoMinutos": 240,
+  "questoes": [
+    {
+      "numero": 1,
+      "materia": "Português",
+      "assunto": "Linguagem verbal e não verbal",
+      "origem": {
+        "numeroOriginal": 1
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto abaixo para responder às questões de 1 a 5.</p>[[fig:1]]<p class=\"apoio\"><strong>Descompasso.</strong> A adolescência é um período de intenso amadurecimento cerebral. Mas a mielinização, que turbina o processamento do órgão, não acontece de maneira uniforme – o que explica a impulsividade e a tendência a se arriscar.</p><p class=\"apoio\"><strong>Córtex pré-frontal.</strong> É o responsável pelo planejamento de longo prazo, tomada de decisões, raciocínio lógico e todo o resto que você chama de “noção”. Ele só amadurece totalmente, completando o processo de mielinização, por volta dos 25 anos.</p><p class=\"apoio\"><strong>Sistema límbico.</strong> Em linhas gerais, essa é a parte mais raiz do seu cérebro, que lida com impulsos básicos como fome, libido e medo. Na adolescência, os sentimentos ficam mais vívidos e caóticos – essa é a primeira área a amadurecer.</p><p class=\"apoio\"><strong>Interconexão.</strong> Muito mais importante do que o mero crescimento do cérebro na adolescência é a maior interconexão entre diferentes áreas do órgão, que se acentua nesse período da vida. Isso permite aprendizados complexos e a adaptação às regras sociais.</p><p class=\"fonte\">Revista <em>Superinteressante</em> – Ed. 475 – maio de 2025. p.25. Ícone Getty Images.</p><p>A imagem apresentada no texto é uma representação</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2025-2sem/q01.webp",
+          "alt": "Infográfico “Descompasso”, sobre fundo amarelo: desenho de um cérebro humano cortado ao meio, visto de lado, com o córtex pré-frontal pintado de vermelho na parte da frente e o sistema límbico pintado de azul no centro. Embaixo, um gráfico de barras com idades de 5 a 30 anos: a barra do córtex pré-frontal fica vermelha a partir dos 15 anos, a do sistema límbico fica azul a partir dos 25, e o intervalo entre 15 e 25 anos está marcado como “descompasso”. Os textos do infográfico estão transcritos ao lado."
+        }
+      ],
+      "alternativas": {
+        "A": "de um neurônio em processo de mielinização.",
+        "B": "das diferentes fases do desenvolvimento infantil.",
+        "C": "de um comparativo do tamanho do cérebro humano em diferentes idades.",
+        "D": "de um cérebro humano, cortado, destacando regiões específicas.",
+        "E": "da estrutura interna de um nervo craniano."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O desenho mostra um cérebro humano cortado ao meio, visto de lado, com duas regiões pintadas e nomeadas: o córtex pré-frontal, em vermelho, e o sistema límbico, em azul. Alternativa <strong>D</strong>.</p><p>Não é um neurônio, que é uma célula (A), nem uma sequência de fases da infância (B). O gráfico embaixo compara a maturação de duas regiões, não o tamanho do cérebro em idades diferentes (C). E nenhum nervo craniano aparece destacado (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "infográfico"
+      ]
+    },
+    {
+      "numero": 2,
+      "materia": "Português",
+      "assunto": "Interpretação de texto",
+      "origem": {
+        "numeroOriginal": 2
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto abaixo para responder às questões de 1 a 5.</p>[[fig:1]]<p class=\"apoio\"><strong>Descompasso.</strong> A adolescência é um período de intenso amadurecimento cerebral. Mas a mielinização, que turbina o processamento do órgão, não acontece de maneira uniforme – o que explica a impulsividade e a tendência a se arriscar.</p><p class=\"apoio\"><strong>Córtex pré-frontal.</strong> É o responsável pelo planejamento de longo prazo, tomada de decisões, raciocínio lógico e todo o resto que você chama de “noção”. Ele só amadurece totalmente, completando o processo de mielinização, por volta dos 25 anos.</p><p class=\"apoio\"><strong>Sistema límbico.</strong> Em linhas gerais, essa é a parte mais raiz do seu cérebro, que lida com impulsos básicos como fome, libido e medo. Na adolescência, os sentimentos ficam mais vívidos e caóticos – essa é a primeira área a amadurecer.</p><p class=\"apoio\"><strong>Interconexão.</strong> Muito mais importante do que o mero crescimento do cérebro na adolescência é a maior interconexão entre diferentes áreas do órgão, que se acentua nesse período da vida. Isso permite aprendizados complexos e a adaptação às regras sociais.</p><p class=\"fonte\">Revista <em>Superinteressante</em> – Ed. 475 – maio de 2025. p.25. Ícone Getty Images.</p><p>De acordo com o texto, a impulsividade e a tendência a se arriscar, características do período da adolescência, ocorrem porque</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2025-2sem/q01.webp",
+          "alt": "Infográfico “Descompasso”, sobre fundo amarelo: desenho de um cérebro humano cortado ao meio, visto de lado, com o córtex pré-frontal pintado de vermelho na parte da frente e o sistema límbico pintado de azul no centro. Embaixo, um gráfico de barras com idades de 5 a 30 anos: a barra do córtex pré-frontal fica vermelha a partir dos 15 anos, a do sistema límbico fica azul a partir dos 25, e o intervalo entre 15 e 25 anos está marcado como “descompasso”. Os textos do infográfico estão transcritos ao lado."
+        }
+      ],
+      "alternativas": {
+        "A": "o processo de amadurecimento cerebral acontece de maneira irregular.",
+        "B": "o córtex pré-frontal possui um processo de mielinização mais rápido que o do sistema límbico.",
+        "C": "o córtex pré-frontal cresce mais rápido que o sistema límbico.",
+        "D": "o sistema límbico inibe a mielinização do córtex pré-frontal.",
+        "E": "é neste período que a interconexão entre diferentes áreas do cérebro se intensifica."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>O texto diz que a mielinização “não acontece de maneira uniforme – o que explica a impulsividade e a tendência a se arriscar”: o amadurecimento é irregular, com o sistema límbico (emoções) pronto antes do córtex pré-frontal (decisões). Alternativa <strong>A</strong>.</p><p>É o contrário de (B) e (C): o córtex pré-frontal é o último a amadurecer, por volta dos 25 anos. O texto não diz que o sistema límbico inibe a mielinização do córtex (D). A interconexão entre áreas (E) aparece como algo bom, que permite aprendizados complexos, e não como causa da impulsividade.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "infográfico"
+      ]
+    },
+    {
+      "numero": 3,
+      "materia": "Português",
+      "assunto": "Interpretação de texto",
+      "origem": {
+        "numeroOriginal": 3
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto abaixo para responder às questões de 1 a 5.</p>[[fig:1]]<p class=\"apoio\"><strong>Descompasso.</strong> A adolescência é um período de intenso amadurecimento cerebral. Mas a mielinização, que turbina o processamento do órgão, não acontece de maneira uniforme – o que explica a impulsividade e a tendência a se arriscar.</p><p class=\"apoio\"><strong>Córtex pré-frontal.</strong> É o responsável pelo planejamento de longo prazo, tomada de decisões, raciocínio lógico e todo o resto que você chama de “noção”. Ele só amadurece totalmente, completando o processo de mielinização, por volta dos 25 anos.</p><p class=\"apoio\"><strong>Sistema límbico.</strong> Em linhas gerais, essa é a parte mais raiz do seu cérebro, que lida com impulsos básicos como fome, libido e medo. Na adolescência, os sentimentos ficam mais vívidos e caóticos – essa é a primeira área a amadurecer.</p><p class=\"apoio\"><strong>Interconexão.</strong> Muito mais importante do que o mero crescimento do cérebro na adolescência é a maior interconexão entre diferentes áreas do órgão, que se acentua nesse período da vida. Isso permite aprendizados complexos e a adaptação às regras sociais.</p><p class=\"fonte\">Revista <em>Superinteressante</em> – Ed. 475 – maio de 2025. p.25. Ícone Getty Images.</p><p>O processo de mielinização mencionado no texto está diretamente relacionado com</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2025-2sem/q01.webp",
+          "alt": "Infográfico “Descompasso”, sobre fundo amarelo: desenho de um cérebro humano cortado ao meio, visto de lado, com o córtex pré-frontal pintado de vermelho na parte da frente e o sistema límbico pintado de azul no centro. Embaixo, um gráfico de barras com idades de 5 a 30 anos: a barra do córtex pré-frontal fica vermelha a partir dos 15 anos, a do sistema límbico fica azul a partir dos 25, e o intervalo entre 15 e 25 anos está marcado como “descompasso”. Os textos do infográfico estão transcritos ao lado."
+        }
+      ],
+      "alternativas": {
+        "A": "o aumento da massa cinzenta no cérebro.",
+        "B": "a aceleração e aprimoramento da comunicação entre os neurônios.",
+        "C": "a diminuição da velocidade de transmissão dos impulsos nervosos.",
+        "D": "a redução da atividade metabólica cerebral.",
+        "E": "a divisão de tarefas que cada área cerebral realiza."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O texto diz que a mielinização “turbina o processamento do órgão”. A mielina é uma camada que envolve os neurônios e acelera a passagem do impulso nervoso, deixando a comunicação entre eles mais rápida e eficiente. Alternativa <strong>B</strong>.</p><p>A mielinização não aumenta a massa cinzenta (A), não diminui a velocidade dos impulsos, faz o contrário (C), e não reduz a atividade do cérebro (D). A divisão de tarefas entre áreas (E) existe, mas não é o que a mielinização faz.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "infográfico",
+        "sistema nervoso"
+      ]
+    },
+    {
+      "numero": 4,
+      "materia": "Português",
+      "assunto": "Argumentação",
+      "origem": {
+        "numeroOriginal": 4
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto abaixo para responder às questões de 1 a 5.</p>[[fig:1]]<p class=\"apoio\"><strong>Descompasso.</strong> A adolescência é um período de intenso amadurecimento cerebral. Mas a mielinização, que turbina o processamento do órgão, não acontece de maneira uniforme – o que explica a impulsividade e a tendência a se arriscar.</p><p class=\"apoio\"><strong>Córtex pré-frontal.</strong> É o responsável pelo planejamento de longo prazo, tomada de decisões, raciocínio lógico e todo o resto que você chama de “noção”. Ele só amadurece totalmente, completando o processo de mielinização, por volta dos 25 anos.</p><p class=\"apoio\"><strong>Sistema límbico.</strong> Em linhas gerais, essa é a parte mais raiz do seu cérebro, que lida com impulsos básicos como fome, libido e medo. Na adolescência, os sentimentos ficam mais vívidos e caóticos – essa é a primeira área a amadurecer.</p><p class=\"apoio\"><strong>Interconexão.</strong> Muito mais importante do que o mero crescimento do cérebro na adolescência é a maior interconexão entre diferentes áreas do órgão, que se acentua nesse período da vida. Isso permite aprendizados complexos e a adaptação às regras sociais.</p><p class=\"fonte\">Revista <em>Superinteressante</em> – Ed. 475 – maio de 2025. p.25. Ícone Getty Images.</p><p>Sobre o córtex pré-frontal, o texto afirma que “ele só amadurece totalmente, completando o processo de mielinização, por volta dos 25 anos”. Sabendo disso, quando alguém afirma que adolescentes são tão capazes quanto adultos para todas as suas tomadas de decisão, esta afirmação</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2025-2sem/q01.webp",
+          "alt": "Infográfico “Descompasso”, sobre fundo amarelo: desenho de um cérebro humano cortado ao meio, visto de lado, com o córtex pré-frontal pintado de vermelho na parte da frente e o sistema límbico pintado de azul no centro. Embaixo, um gráfico de barras com idades de 5 a 30 anos: a barra do córtex pré-frontal fica vermelha a partir dos 15 anos, a do sistema límbico fica azul a partir dos 25, e o intervalo entre 15 e 25 anos está marcado como “descompasso”. Os textos do infográfico estão transcritos ao lado."
+        }
+      ],
+      "alternativas": {
+        "A": "é totalmente corroborada pelo texto.",
+        "B": "ignora a informação sobre o desenvolvimento tardio do córtex pré-frontal.",
+        "C": "está focada principalmente no desenvolvimento do córtex pré-frontal.",
+        "D": "está destacando a importância da experiência de vida, que não é mencionada no texto.",
+        "E": "apresenta uma visão análoga à que o texto nos traz, diferenciando-se apenas no que diz respeito à maior interconexão entre as diferentes áreas cerebrais que ocorre no período da adolescência."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O córtex pré-frontal é a área responsável pela tomada de decisões, e o texto diz que ela só amadurece por volta dos 25 anos. Quem afirma que adolescentes decidem tão bem quanto adultos em tudo deixa de lado essa informação. Alternativa <strong>B</strong>.</p><p>A afirmação contraria o texto, não é confirmada por ele (A), e não leva em conta o córtex pré-frontal, justamente o que ela ignora (C). Ela não fala de experiência de vida (D). E não é parecida com a visão do texto (E): o texto mostra que o adolescente ainda está amadurecendo.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "infográfico"
+      ]
+    },
+    {
+      "numero": 5,
+      "materia": "Português",
+      "assunto": "Linguagem verbal e não verbal",
+      "origem": {
+        "numeroOriginal": 5
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto abaixo para responder às questões de 1 a 5.</p>[[fig:1]]<p class=\"apoio\"><strong>Descompasso.</strong> A adolescência é um período de intenso amadurecimento cerebral. Mas a mielinização, que turbina o processamento do órgão, não acontece de maneira uniforme – o que explica a impulsividade e a tendência a se arriscar.</p><p class=\"apoio\"><strong>Córtex pré-frontal.</strong> É o responsável pelo planejamento de longo prazo, tomada de decisões, raciocínio lógico e todo o resto que você chama de “noção”. Ele só amadurece totalmente, completando o processo de mielinização, por volta dos 25 anos.</p><p class=\"apoio\"><strong>Sistema límbico.</strong> Em linhas gerais, essa é a parte mais raiz do seu cérebro, que lida com impulsos básicos como fome, libido e medo. Na adolescência, os sentimentos ficam mais vívidos e caóticos – essa é a primeira área a amadurecer.</p><p class=\"apoio\"><strong>Interconexão.</strong> Muito mais importante do que o mero crescimento do cérebro na adolescência é a maior interconexão entre diferentes áreas do órgão, que se acentua nesse período da vida. Isso permite aprendizados complexos e a adaptação às regras sociais.</p><p class=\"fonte\">Revista <em>Superinteressante</em> – Ed. 475 – maio de 2025. p.25. Ícone Getty Images.</p><p>O texto combina linguagem verbal e não-verbal para nos passar informações. Esta combinação tem como principal objetivo</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2025-2sem/q01.webp",
+          "alt": "Infográfico “Descompasso”, sobre fundo amarelo: desenho de um cérebro humano cortado ao meio, visto de lado, com o córtex pré-frontal pintado de vermelho na parte da frente e o sistema límbico pintado de azul no centro. Embaixo, um gráfico de barras com idades de 5 a 30 anos: a barra do córtex pré-frontal fica vermelha a partir dos 15 anos, a do sistema límbico fica azul a partir dos 25, e o intervalo entre 15 e 25 anos está marcado como “descompasso”. Os textos do infográfico estão transcritos ao lado."
+        }
+      ],
+      "alternativas": {
+        "A": "simplificar excessivamente a complexidade do desenvolvimento cerebral.",
+        "B": "enfatizar a beleza estética da anatomia cerebral.",
+        "C": "apresentar dados estatísticos sobre o crescimento do cérebro.",
+        "D": "confundir o leitor com o excesso de informações irrelevantes.",
+        "E": "tornar a explicação mais acessível e didática."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>O infográfico junta textos curtos, desenho e gráfico para que o leitor veja onde fica cada região do cérebro e quando ela amadurece. A imagem ajuda a entender o que o texto explica: a ideia é deixar o assunto mais acessível e didático. Alternativa <strong>E</strong>.</p><p>Simplificar não é “simplificar excessivamente” (A), e o objetivo não é a beleza do desenho (B). O gráfico não traz dados estatísticos de crescimento do cérebro, só a idade de maturação de duas áreas (C). E não há excesso de informação irrelevante para confundir o leitor (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "infográfico"
+      ]
+    },
+    {
+      "numero": 6,
+      "materia": "História",
+      "assunto": "Brasil República",
+      "origem": {
+        "numeroOriginal": 6
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto abaixo para responder às questões de 6 a 10.</p><p class=\"apoio\"><strong>Sistema Eleitoral na Primeira República</strong></p><p class=\"apoio\">No início da primeira república foi instituído o voto aberto para maiores de 21 anos aos cidadãos que sabiam ler e escrever. No entanto, soldados e religiosos estavam excluídos do processo eleitoral. Já as mulheres viviam uma situação ambígua, pois a Constituição brasileira especificava que somente os homens podiam votar, mas não proibia explicitamente o voto feminino. Esta brecha foi aproveitada para que algumas mulheres solicitassem seu direito ao voto.</p><p class=\"apoio\">No entanto, a maioria da população era analfabeta e dos 12 milhões de habitantes, somente 10% conseguia participar do processo eleitoral. As eleições eram marcadas por fraudes e os coronéis indicavam em quem o eleitor pobre deveria votar, o chamado voto de cabresto.</p><p class=\"apoio\">O resultado das eleições estava a cargo da Comissão Verificadora. Essa comissão era favorável ao presidente e, não raro, distorcia resultados aprovando nomes de deputados e senadores aliados.</p><p class=\"fonte\">Disponível em: https://www.todamateria.com.br/primeira-republica/ Acesso em: 18/05/2025.</p><p>Vimos no texto que somente quem sabia ler e escrever tinha direito a votar durante o período da primeira república. Esta exigência excluía grande parte da população. De acordo com o texto e com os conhecimentos que você adquiriu ao longo de sua formação escolar, podemos afirmar que esta exclusão estava relacionada principalmente com a</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "falta de interesse da população pela política.",
+        "B": "dificuldade de acesso aos locais de votação.",
+        "C": "proibição legal da participação das pessoas que viviam no meio rural.",
+        "D": "exclusão da parcela mais pobre da população das decisões políticas do país.",
+        "E": "influência da Igreja Católica nas eleições."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Na Primeira República, a maioria da população era analfabeta, e o analfabetismo atingia sobretudo os mais pobres, sem acesso à escola. Exigir que o eleitor soubesse ler e escrever deixava essa parcela da população fora das decisões políticas. Alternativa <strong>D</strong>.</p><p>A exclusão vinha da lei, não da falta de interesse (A) nem da distância dos locais de votação (B). Não havia proibição específica para quem vivia no campo (C). E o texto não fala de influência da Igreja nas eleições; ele cita, aliás, que os religiosos estavam excluídos do voto (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Primeira República",
+        "voto"
+      ]
+    },
+    {
+      "numero": 7,
+      "materia": "História",
+      "assunto": "Brasil República",
+      "origem": {
+        "numeroOriginal": 7
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto abaixo para responder às questões de 6 a 10.</p><p class=\"apoio\"><strong>Sistema Eleitoral na Primeira República</strong></p><p class=\"apoio\">No início da primeira república foi instituído o voto aberto para maiores de 21 anos aos cidadãos que sabiam ler e escrever. No entanto, soldados e religiosos estavam excluídos do processo eleitoral. Já as mulheres viviam uma situação ambígua, pois a Constituição brasileira especificava que somente os homens podiam votar, mas não proibia explicitamente o voto feminino. Esta brecha foi aproveitada para que algumas mulheres solicitassem seu direito ao voto.</p><p class=\"apoio\">No entanto, a maioria da população era analfabeta e dos 12 milhões de habitantes, somente 10% conseguia participar do processo eleitoral. As eleições eram marcadas por fraudes e os coronéis indicavam em quem o eleitor pobre deveria votar, o chamado voto de cabresto.</p><p class=\"apoio\">O resultado das eleições estava a cargo da Comissão Verificadora. Essa comissão era favorável ao presidente e, não raro, distorcia resultados aprovando nomes de deputados e senadores aliados.</p><p class=\"fonte\">Disponível em: https://www.todamateria.com.br/primeira-republica/ Acesso em: 18/05/2025.</p><p>Apesar das muitas diferenças contextuais, o “voto de cabresto” mencionado no texto pode ser comparado, em termos de manipulação eleitoral, com a seguinte prática contemporânea:</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "o debate público de ideias entre os candidatos.",
+        "B": "a propaganda eleitoral gratuita nos meios de comunicação.",
+        "C": "a compra de votos ou a pressão de patrões sobre seus empregados eleitores.",
+        "D": "a fiscalização da votação realizada por partidos políticos.",
+        "E": "a divulgação de pesquisas de intenção de votos."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>No voto de cabresto, o coronel dizia em quem o eleitor pobre devia votar, usando seu poder econômico sobre ele. Hoje, a prática mais parecida é a compra de votos ou a pressão de patrões sobre empregados: alguém usa dinheiro ou poder para controlar o voto de outra pessoa. Alternativa <strong>C</strong>.</p><p>Debate entre candidatos (A), propaganda eleitoral gratuita (B), fiscalização pelos partidos (D) e pesquisas de intenção de voto (E) são práticas legais da democracia, não formas de manipular o eleitor.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Primeira República",
+        "voto de cabresto"
+      ]
+    },
+    {
+      "numero": 8,
+      "materia": "Português",
+      "assunto": "Semântica",
+      "origem": {
+        "numeroOriginal": 8
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto abaixo para responder às questões de 6 a 10.</p><p class=\"apoio\"><strong>Sistema Eleitoral na Primeira República</strong></p><p class=\"apoio\">No início da primeira república foi instituído o voto aberto para maiores de 21 anos aos cidadãos que sabiam ler e escrever. No entanto, soldados e religiosos estavam excluídos do processo eleitoral. Já as mulheres viviam uma situação ambígua, pois a Constituição brasileira especificava que somente os homens podiam votar, mas não proibia explicitamente o voto feminino. Esta brecha foi aproveitada para que algumas mulheres solicitassem seu direito ao voto.</p><p class=\"apoio\">No entanto, a maioria da população era analfabeta e dos 12 milhões de habitantes, somente 10% conseguia participar do processo eleitoral. As eleições eram marcadas por fraudes e os coronéis indicavam em quem o eleitor pobre deveria votar, o chamado voto de cabresto.</p><p class=\"apoio\">O resultado das eleições estava a cargo da Comissão Verificadora. Essa comissão era favorável ao presidente e, não raro, distorcia resultados aprovando nomes de deputados e senadores aliados.</p><p class=\"fonte\">Disponível em: https://www.todamateria.com.br/primeira-republica/ Acesso em: 18/05/2025.</p><p>A menção à “Comissão Verificadora favorável ao presidente” e que “não raro, distorcia resultados” utiliza uma linguagem que denota</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "imparcialidade e transparência no processo eleitoral.",
+        "B": "confiança nas instituições da República.",
+        "C": "uma crítica à manipulação dos resultados eleitorais.",
+        "D": "uma defesa da atuação do presidente na época.",
+        "E": "uma descrição neutra do funcionamento da comissão."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Dizer que a comissão era “favorável ao presidente” e que “não raro, distorcia resultados” é apontar parcialidade e fraude: a linguagem critica a manipulação das eleições. Alternativa <strong>C</strong>.</p><p>O trecho mostra o oposto de imparcialidade e transparência (A) e de confiança nas instituições (B). Não defende o presidente (D). E não é neutro (E): “distorcia resultados” é uma acusação.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Primeira República"
+      ]
+    },
+    {
+      "numero": 9,
+      "materia": "História",
+      "assunto": "Brasil República",
+      "origem": {
+        "numeroOriginal": 9
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto abaixo para responder às questões de 6 a 10.</p><p class=\"apoio\"><strong>Sistema Eleitoral na Primeira República</strong></p><p class=\"apoio\">No início da primeira república foi instituído o voto aberto para maiores de 21 anos aos cidadãos que sabiam ler e escrever. No entanto, soldados e religiosos estavam excluídos do processo eleitoral. Já as mulheres viviam uma situação ambígua, pois a Constituição brasileira especificava que somente os homens podiam votar, mas não proibia explicitamente o voto feminino. Esta brecha foi aproveitada para que algumas mulheres solicitassem seu direito ao voto.</p><p class=\"apoio\">No entanto, a maioria da população era analfabeta e dos 12 milhões de habitantes, somente 10% conseguia participar do processo eleitoral. As eleições eram marcadas por fraudes e os coronéis indicavam em quem o eleitor pobre deveria votar, o chamado voto de cabresto.</p><p class=\"apoio\">O resultado das eleições estava a cargo da Comissão Verificadora. Essa comissão era favorável ao presidente e, não raro, distorcia resultados aprovando nomes de deputados e senadores aliados.</p><p class=\"fonte\">Disponível em: https://www.todamateria.com.br/primeira-republica/ Acesso em: 18/05/2025.</p><p>Considerando que o objetivo de um sistema eleitoral é garantir a representatividade da população, é correto afirmar que o modelo da Primeira República</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "atingiu esse objetivo, plenamente, pois a maioria dos cidadãos votava.",
+        "B": "atingiu esse objetivo, embora em parte, pois alguns grupos puderam participar.",
+        "C": "não atingiu esse objetivo, pois a elite da população, por ser menos numerosa, não se sentia representada.",
+        "D": "provavelmente atingiu esse objetivo, mas não há informações suficientes para avaliar.",
+        "E": "não atingiu esse objetivo, pois a participação era restrita e os resultados eram manipulados."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Pelo texto, só cerca de 10% dos 12 milhões de habitantes votavam, havia fraude, voto de cabresto e uma comissão que distorcia resultados. A participação era restrita e os resultados, manipulados: o sistema não representava a população. Alternativa <strong>E</strong>.</p><p>A maioria não votava (A). A participação de alguns grupos não basta para dizer que o objetivo foi atingido, nem em parte, com fraude no resultado (B). Quem ficava sem representação era a maioria pobre, não a elite (C). E o texto traz informações suficientes para avaliar (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Primeira República",
+        "cidadania"
+      ]
+    },
+    {
+      "numero": 10,
+      "materia": "História",
+      "assunto": "Brasil República",
+      "origem": {
+        "numeroOriginal": 10
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto abaixo para responder às questões de 6 a 10.</p><p class=\"apoio\"><strong>Sistema Eleitoral na Primeira República</strong></p><p class=\"apoio\">No início da primeira república foi instituído o voto aberto para maiores de 21 anos aos cidadãos que sabiam ler e escrever. No entanto, soldados e religiosos estavam excluídos do processo eleitoral. Já as mulheres viviam uma situação ambígua, pois a Constituição brasileira especificava que somente os homens podiam votar, mas não proibia explicitamente o voto feminino. Esta brecha foi aproveitada para que algumas mulheres solicitassem seu direito ao voto.</p><p class=\"apoio\">No entanto, a maioria da população era analfabeta e dos 12 milhões de habitantes, somente 10% conseguia participar do processo eleitoral. As eleições eram marcadas por fraudes e os coronéis indicavam em quem o eleitor pobre deveria votar, o chamado voto de cabresto.</p><p class=\"apoio\">O resultado das eleições estava a cargo da Comissão Verificadora. Essa comissão era favorável ao presidente e, não raro, distorcia resultados aprovando nomes de deputados e senadores aliados.</p><p class=\"fonte\">Disponível em: https://www.todamateria.com.br/primeira-republica/ Acesso em: 18/05/2025.</p><p>Observe a imagem:</p>[[fig:1]]<p class=\"fonte\">O equilíbrio de poder entre os estados de São Paulo e Minas Gerais na Primeira República.</p><p class=\"fonte\">Disponível em: https://www.todamateria.com.br/primeira-republica/ Acesso em: 18/05/2025.</p><p>Considerando o contexto apresentado pelo texto, e relacionando-o com a charge acima, podemos afirmar que a charge</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2025-2sem/q10.webp",
+          "alt": "Charge: dois políticos de chapéu, bigode e botas sentados numa gangorra. O da esquerda, de roupa preta, está sobre a palavra SP; o da direita, de roupa branca, está sobre a palavra MG. Os dois fazem o sinal de V de vitória com a mão."
+        }
+      ],
+      "alternativas": {
+        "A": "ironiza um sistema de alianças baseado na troca de favores políticos que foi estabelecido no período da Primeira República e que ficou conhecido também como “política do café com leite”.",
+        "B": "representa a seriedade dos políticos paulistas e mineiros, os mais respeitados durante o período da Primeira República.",
+        "C": "faz referência à alternância entre o bem e o mal, associados às cores branca e preta das roupas dos personagens políticos.",
+        "D": "ilustra a alternância de poder entre políticos com ideologias de direita e de esquerda, que permanece até hoje na política brasileira.",
+        "E": "demonstra a busca pelo equilíbrio na representatividade política dos diversos grupos sociais que formavam a sociedade brasileira na época da Primeira República."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>A gangorra mostra São Paulo e Minas Gerais subindo e descendo, um de cada vez, ambos comemorando: é a “política do café com leite”, o acordo em que as oligarquias paulista (café) e mineira (leite) se revezavam na Presidência da República, trocando apoio político. A charge ironiza esse arranjo. Alternativa <strong>A</strong>.</p><p>A charge não elogia a seriedade dos políticos (B). As cores das roupas distinguem os dois estados, não o bem e o mal (C). Não se trata de direita e esquerda, divisão que não organizava a política da época (D). E o acordo excluía os demais grupos sociais e estados, em vez de buscar equilíbrio na representação (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Primeira República",
+        "charge",
+        "política do café com leite"
+      ]
+    },
+    {
+      "numero": 11,
+      "materia": "Matemática",
+      "assunto": "Porcentagem",
+      "origem": {
+        "numeroOriginal": 11
+      },
+      "enunciado": "<p>Um comerciante compra um produto por R$120,00 e o vende por R$150,00. Assinale a porcentagem de lucro (ganho) que este comerciante obtém nesta venda.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "15%",
+        "B": "22%",
+        "C": "14%",
+        "D": "25%",
+        "E": "18%"
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O lucro é 150 − 120 = 30 reais. Em relação ao preço de compra, isso é 30 ÷ 120 = 0,25, ou seja, 25%. Alternativa <strong>D</strong>.</p><p>15%, 22%, 14% e 18% de 120 dariam 18, 26,40, 16,80 e 21,60 reais de lucro, valores diferentes dos 30 reais da venda (A, B, C, E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "lucro"
+      ]
+    },
+    {
+      "numero": 12,
+      "materia": "Matemática",
+      "assunto": "Expressões algébricas",
+      "origem": {
+        "numeroOriginal": 12
+      },
+      "enunciado": "<p>A expressão algébrica \\(-3x + 4y^2 - \\dfrac{6xy}{5} - 2x^2\\) possui, para x = 1 e y = 0, um valor numérico igual a</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "−5.",
+        "B": "4.",
+        "C": "−3.",
+        "D": "2.",
+        "E": "−1."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Com x = 1 e y = 0: −3·1 + 4·0² − (6·1·0)/5 − 2·1² = −3 + 0 − 0 − 2 = −5. Alternativa <strong>A</strong>.</p><p>Os outros valores aparecem quando se erra um sinal ou se esquece um termo: −3 é só o primeiro termo (C), e −1 ou 2 surgem trocando o sinal de −2x² (E, D). O 4 viria de calcular 4y² como se y valesse 1 (B).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "valor numérico"
+      ]
+    },
+    {
+      "numero": 13,
+      "materia": "Matemática",
+      "assunto": "Geometria espacial",
+      "origem": {
+        "numeroOriginal": 13
+      },
+      "enunciado": "<p>Num condomínio, foi criada uma cisterna para captar a água da chuva. Esta cisterna tem a forma de um prisma de base retangular (bloco retangular) com medidas 8 m de comprimento, 5 m de largura e 1 m de altura. A capacidade (volume) máxima de água que esta cisterna poderá armazenar é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "30.000 litros.",
+        "B": "40.000 litros.",
+        "C": "300 litros.",
+        "D": "40 litros.",
+        "E": "400 litros."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O volume do bloco é 8 × 5 × 1 = 40 m³. Como 1 m³ = 1.000 litros, a cisterna guarda 40 × 1.000 = 40.000 litros. Alternativa <strong>B</strong>.</p><p>30.000 litros corresponderiam a 30 m³ (A). 300, 40 e 400 litros vêm de errar a conversão de metro cúbico para litro (C, D, E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "volume",
+        "unidades de medida"
+      ]
+    },
+    {
+      "numero": 14,
+      "materia": "Matemática",
+      "assunto": "Média",
+      "origem": {
+        "numeroOriginal": 14
+      },
+      "enunciado": "<p>Em uma escola, foram escolhidos alguns alunos para um recital de flauta. Abaixo, está a tabela com os nomes e respectivas idades:</p><div class=\"tabela-rola\"><table><thead><tr><th scope=\"col\">Nome</th><th scope=\"col\">Idade (em anos)</th></tr></thead><tbody><tr><td>Paula</td><td>14</td></tr><tr><td>Camila</td><td>12</td></tr><tr><td>Pedro</td><td>16</td></tr><tr><td>Sílvio</td><td>12</td></tr><tr><td>Eduardo</td><td>14</td></tr><tr><td>Maria</td><td>10</td></tr></tbody></table></div><p>Desta forma, podemos afirmar que a média aritmética das idades destes alunos é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "12 anos.",
+        "B": "14 anos.",
+        "C": "11 anos.",
+        "D": "15 anos.",
+        "E": "13 anos."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Soma das idades: 14 + 12 + 16 + 12 + 14 + 10 = 78. Dividindo pelos 6 alunos: 78 ÷ 6 = 13 anos. Alternativa <strong>E</strong>.</p><p>12 anos é a idade que mais se repete junto com 14, e não a média (A, B). 11 e 15 anos não saem da conta (C, D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "estatística"
+      ]
+    },
+    {
+      "numero": 15,
+      "materia": "Matemática",
+      "assunto": "Probabilidade",
+      "origem": {
+        "numeroOriginal": 15
+      },
+      "enunciado": "<p>Em uma cesta há 18 frutas, sendo 3 maçãs, 9 peras e 6 laranjas. Se uma fruta for retirada aleatoriamente da cesta, a probabilidade da fruta retirada ser uma pera é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "\\(\\dfrac{1}{2}\\).",
+        "B": "\\(\\dfrac{4}{5}\\).",
+        "C": "\\(\\dfrac{1}{4}\\).",
+        "D": "\\(\\dfrac{2}{3}\\).",
+        "E": "\\(\\dfrac{1}{6}\\)."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Há 9 peras entre 18 frutas: a probabilidade é \\(\\dfrac{9}{18} = \\dfrac{1}{2}\\). Alternativa <strong>A</strong>.</p><p>\\(\\dfrac{1}{6}\\) seria a chance de tirar uma maçã (3 em 18) (E), e \\(\\dfrac{1}{3}\\), a de tirar uma laranja (6 em 18). \\(\\dfrac{4}{5}\\), \\(\\dfrac{1}{4}\\) e \\(\\dfrac{2}{3}\\) não correspondem a nenhuma fruta da cesta (B, C, D).</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 16,
+      "materia": "Matemática",
+      "assunto": "Polígonos",
+      "origem": {
+        "numeroOriginal": 16
+      },
+      "enunciado": "<p>A soma dos ângulos internos, ângulo interno, ângulo externo e número de diagonais de um pentágono regular são, respectivamente:</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "540°, 102°, 72°, 7.",
+        "B": "580°, 108°, 72°, 5.",
+        "C": "540°, 108°, 72°, 5.",
+        "D": "540°, 102°, 72°, 5.",
+        "E": "580°, 102°, 72°, 7."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Para o pentágono (n = 5): soma dos ângulos internos = (5 − 2) × 180° = 540°; cada ângulo interno = 540° ÷ 5 = 108°; ângulo externo = 180° − 108° = 72°; diagonais = 5 × (5 − 3) ÷ 2 = 5. Alternativa <strong>C</strong>.</p><p>580° não é a soma dos ângulos de nenhum polígono, porque não é múltiplo de 180° (B, E). 102° não é o ângulo interno do pentágono regular (A, D, E), e 7 não é o número de diagonais (A, E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "geometria plana"
+      ]
+    },
+    {
+      "numero": 17,
+      "materia": "Matemática",
+      "assunto": "Função afim",
+      "origem": {
+        "numeroOriginal": 17
+      },
+      "enunciado": "<p>Camila trabalha numa cooperativa de artesanato onde se produzem caixas feitas de capim dourado e recebe, por dia de trabalho, R$ 25,00, e mais R$ 1,50 por cada caixa que ela produz. O valor V que Camila ganha num dia de trabalho, sendo <em>c</em> a quantidade de caixas que produz, é dado pela fórmula:</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "\\(V = \\dfrac{25{,}00}{c} + 1{,}50\\)",
+        "B": "\\(V = \\dfrac{25{,}00 \\cdot c}{1{,}50}\\)",
+        "C": "\\(V = 25{,}00 \\cdot c + 1{,}50\\)",
+        "D": "\\(V = 1{,}50 \\cdot 25{,}00 \\cdot c\\)",
+        "E": "\\(V = 1{,}50 \\cdot c + 25{,}00\\)"
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Camila ganha um valor fixo de R$ 25,00 por dia, mais R$ 1,50 por caixa. Com c caixas, a parte variável é 1,50 · c, e o total é V = 1,50 · c + 25,00. Alternativa <strong>E</strong>.</p><p>Em (C), os valores estão trocados: R$ 25,00 por caixa e R$ 1,50 fixo. (A) e (B) dividem em vez de multiplicar, e (D) multiplica tudo, sem a parte fixa.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "fórmula"
+      ]
+    },
+    {
+      "numero": 18,
+      "materia": "Matemática",
+      "assunto": "Grandezas e medidas",
+      "origem": {
+        "numeroOriginal": 18
+      },
+      "enunciado": "<p>Eduardo trabalha com envelopamento e vai envelopar a tampa de um freezer que tem o formato de um quadrado de área 9 m<sup>2</sup>. Podemos afirmar que o lado da tampa deste freezer, em cm e em mm, é respectivamente:</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "300 cm e 3 mm.",
+        "B": "30 cm e 3 mm.",
+        "C": "300 cm e 3000 mm.",
+        "D": "300 cm e 30000 mm.",
+        "E": "30 cm e 3000 mm."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Se a área do quadrado é 9 m², o lado mede √9 = 3 m. Como 1 m = 100 cm = 1.000 mm, o lado tem 300 cm e 3.000 mm. Alternativa <strong>C</strong>.</p><p>3 mm e 30.000 mm são conversões erradas de 3 m (A, B, D), e 30 cm também (B, E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "área",
+        "unidades de medida"
+      ]
+    },
+    {
+      "numero": 19,
+      "materia": "Matemática",
+      "assunto": "Potenciação",
+      "origem": {
+        "numeroOriginal": 19
+      },
+      "enunciado": "<p>A alternativa que contém somente números que possuem raiz quadrada exata é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "1, 4, 16, 18, 36.",
+        "B": "36, 49, 81, 100, 144.",
+        "C": "25, 36, 47, 64, 121.",
+        "D": "1, 25, 64, 81, 136.",
+        "E": "36, 49, 64, 82, 100."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>36 = 6², 49 = 7², 81 = 9², 100 = 10² e 144 = 12²: todos são quadrados perfeitos. Alternativa <strong>B</strong>.</p><p>Cada uma das outras tem um intruso sem raiz exata: 18 (A), 47 (C), 136 (D) e 82 (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "raiz quadrada"
+      ]
+    },
+    {
+      "numero": 20,
+      "materia": "Matemática",
+      "assunto": "Potenciação",
+      "origem": {
+        "numeroOriginal": 20
+      },
+      "enunciado": "<p>A expressão que têm como resultado o número 4 é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "(2 ⋅ 4)<sup>2</sup> ÷ 64",
+        "B": "32 ÷ (2<sup>2</sup>)",
+        "C": "(16 ÷ 4)<sup>2</sup> ÷ 16",
+        "D": "(9 − 5)<sup>2</sup> ÷ 4<sup>1</sup>",
+        "E": "64 ÷ 2<sup>3</sup>"
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Resolvendo primeiro o parêntese, depois a potência e por fim a divisão, em (D): (9 − 5)² ÷ 4¹ = 4² ÷ 4 = 16 ÷ 4 = 4. Alternativa <strong>D</strong>.</p><p>Fazendo as contas das outras na mesma ordem: (A) (2 · 4)² ÷ 64 = 8² ÷ 64 = 64 ÷ 64 = 1; (B) 32 ÷ 2² = 32 ÷ 4 = 8; (C) (16 ÷ 4)² ÷ 16 = 4² ÷ 16 = 16 ÷ 16 = 1; (E) 64 ÷ 2³ = 64 ÷ 8 = 8. Nenhuma dá 4.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "expressões numéricas"
+      ]
+    },
+    {
+      "numero": 21,
+      "materia": "Geografia",
+      "assunto": "Amazônia",
+      "origem": {
+        "numeroOriginal": 21
+      },
+      "enunciado": "<p class=\"apoio\">“A floresta amazônica é a maior floresta tropical do mundo. Ela abriga milhares de espécies de plantas e animais e tem papel fundamental na regulação do clima global. A destruição da floresta pode agravar o aquecimento do planeta.”</p><p class=\"fonte\">(Adaptado de matéria da revista “Ciência Hoje das Crianças”.)</p><p>De acordo com o texto, uma das consequências do desmatamento da Amazônia é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "a intensificação do aquecimento global.",
+        "B": "o aumento da diversidade biológica.",
+        "C": "a diminuição da produção industrial.",
+        "D": "o crescimento das áreas urbanas.",
+        "E": "a melhora na qualidade do ar."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>O texto diz que a floresta tem papel fundamental na regulação do clima e que sua destruição “pode agravar o aquecimento do planeta”. Alternativa <strong>A</strong>.</p><p>O desmatamento diminui a diversidade biológica, em vez de aumentá-la (B), e piora a qualidade do ar (E). O texto não relaciona o desmatamento à produção industrial (C) nem ao crescimento das cidades (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "desmatamento",
+        "aquecimento global"
+      ]
+    },
+    {
+      "numero": 22,
+      "materia": "Geografia",
+      "assunto": "Cartografia",
+      "origem": {
+        "numeroOriginal": 22
+      },
+      "enunciado": "<p>Os mapas são representações reduzidas da superfície terrestre. Eles servem para orientar, localizar e apresentar informações sobre o espaço geográfico, como o relevo, o clima ou a população.</p><p>O principal objetivo de um mapa, segundo o texto, é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "exibir imagens em escala real.",
+        "B": "representar fenômenos históricos.",
+        "C": "registrar apenas acidentes naturais.",
+        "D": "registrar eventos naturais em tempo real.",
+        "E": "mostrar a localização e informações do espaço geográfico."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>O texto diz que os mapas servem “para orientar, localizar e apresentar informações sobre o espaço geográfico”. Alternativa <strong>E</strong>.</p><p>Mapas são representações reduzidas, não em escala real (A). Não se limitam a acidentes naturais, já que mostram também a população (C), nem registram eventos em tempo real (D). Fenômenos históricos não aparecem no texto como objetivo do mapa (B).</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 23,
+      "materia": "Geografia",
+      "assunto": "Urbanização",
+      "origem": {
+        "numeroOriginal": 23
+      },
+      "enunciado": "<p class=\"apoio\">“Com o aumento da urbanização no Brasil, muitas cidades cresceram rapidamente, mas sem planejamento. Isso causou problemas como a falta de moradia adequada, o aumento do trânsito e a poluição do ar e da água.”</p><p class=\"fonte\">(Texto adaptado de reportagem do IBGE Teen.)</p><p>Segundo o texto, um dos principais desafios das cidades brasileiras está relacionado à</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "construção de ferrovias.",
+        "B": "ausência de rios navegáveis.",
+        "C": "expansão das áreas agrícolas.",
+        "D": "urbanização acelerada e desordenada.",
+        "E": "escassez de população rural e à migração para as áreas urbanas."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O texto diz que as cidades “cresceram rapidamente, mas sem planejamento”, o que gerou falta de moradia, trânsito e poluição: o desafio é a urbanização acelerada e desordenada. Alternativa <strong>D</strong>.</p><p>O texto não fala de ferrovias (A), rios navegáveis (B) nem expansão agrícola (C). A migração para as cidades está por trás da urbanização, mas a falta de população rural não é o problema apontado (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "espaço urbano"
+      ]
+    },
+    {
+      "numero": 24,
+      "materia": "Geografia",
+      "assunto": "Biomas brasileiros",
+      "origem": {
+        "numeroOriginal": 24
+      },
+      "enunciado": "<p class=\"apoio\">“A desertificação é um processo de degradação do solo em regiões secas. Ela pode ser causada pela retirada da vegetação, queimadas e uso incorreto da terra. No Brasil, a Caatinga é um dos biomas mais ameaçados.”</p><p class=\"fonte\">(Fonte: MMA – Ministério do Meio Ambiente.)</p><p>De acordo com o texto, o processo de desertificação:</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "está limitado à Floresta Amazônica.",
+        "B": "acontece apenas em áreas urbanas.",
+        "C": "está diretamente relacionado à ação humana.",
+        "D": "é causado por fenômenos naturais inevitáveis.",
+        "E": "é irrelevante para o clima das regiões afetadas."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>O texto aponta como causas a retirada da vegetação, as queimadas e o uso incorreto da terra: ações humanas. Alternativa <strong>C</strong>.</p><p>A desertificação ocorre em regiões secas, como a Caatinga, e não na Amazônia (A) nem em áreas urbanas (B). Não é inevitável, porque depende do manejo humano (D), e afeta o clima e a vida das regiões atingidas (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "desertificação",
+        "Caatinga"
+      ]
+    },
+    {
+      "numero": 25,
+      "materia": "Geografia",
+      "assunto": "Recursos hídricos",
+      "origem": {
+        "numeroOriginal": 25
+      },
+      "enunciado": "<p class=\"apoio\">“A desigualdade no acesso à água no Brasil é evidente. Em muitas comunidades, o abastecimento é irregular ou até inexistente. A água é um direito de todos, mas seu uso consciente e sua distribuição justa são grandes desafios.”</p><p class=\"fonte\">(Fonte: Relatório da ONU sobre água e desenvolvimento.)</p><p>A partir do texto, é possível concluir que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "a água no Brasil é abundante e bem distribuída.",
+        "B": "a desigualdade no acesso à água é um problema social.",
+        "C": "o uso da água está restrito ao setor agrícola.",
+        "D": "o consumo de água não precisa de controle.",
+        "E": "a água é usada apenas para fins industriais."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O texto diz que o acesso à água é desigual, que muitas comunidades não têm abastecimento regular e que a água é um direito de todos: a desigualdade no acesso é um problema social. Alternativa <strong>B</strong>.</p><p>O texto mostra o contrário de uma água bem distribuída (A) e de um consumo sem necessidade de controle (D), já que fala em uso consciente. Não diz que a água é usada só na agricultura (C) ou só na indústria (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "desigualdade",
+        "água"
+      ]
+    },
+    {
+      "numero": 26,
+      "materia": "Geografia",
+      "assunto": "Agricultura familiar",
+      "origem": {
+        "numeroOriginal": 26
+      },
+      "enunciado": "<p class=\"apoio\">“A agricultura familiar é responsável por grande parte dos alimentos que chegam à mesa dos brasileiros. Ela preserva práticas tradicionais, gera empregos e está presente principalmente nas pequenas propriedades rurais.”</p><p class=\"fonte\">(Fonte: MDA – Ministério do Desenvolvimento Agrário.)</p><p>Segundo o texto, uma característica da agricultura familiar é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "a presença exclusiva em áreas urbanas.",
+        "B": "a produção em larga escala para exportação.",
+        "C": "o uso intensivo de agrotóxicos e mecanização.",
+        "D": "a preservação de práticas tradicionais e geração de emprego.",
+        "E": "a ausência de importância econômica para a economia brasileira."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O texto diz que a agricultura familiar “preserva práticas tradicionais, gera empregos e está presente principalmente nas pequenas propriedades rurais”. Alternativa <strong>D</strong>.</p><p>Ela é rural, não urbana (A). Produção em larga escala para exportação e uso intensivo de agrotóxicos e máquinas são marcas do agronegócio (B, C). E ela tem importância econômica, porque produz boa parte dos alimentos do país (E).</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 27,
+      "materia": "Geografia",
+      "assunto": "Espaço urbano",
+      "origem": {
+        "numeroOriginal": 27
+      },
+      "enunciado": "<p class=\"apoio\">“O transporte público de qualidade é essencial para garantir o direito de ir e vir. Nas cidades onde ele é eficiente, há menos carros nas ruas, menos poluição e mais mobilidade para todos.”</p><p class=\"fonte\">(Fonte: Observatório das Metrópoles.)</p><p>Segundo o texto, o transporte público eficiente contribui para</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "aumentar o uso de automóveis particulares.",
+        "B": "reduzir problemas de trânsito e poluição.",
+        "C": "intensificar a poluição atmosférica.",
+        "D": "diminuir a mobilidade urbana.",
+        "E": "prejudicar o comércio local."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O texto diz que, onde o transporte público é eficiente, “há menos carros nas ruas, menos poluição e mais mobilidade”. Alternativa <strong>B</strong>.</p><p>As alternativas (A), (C) e (D) dizem o contrário do texto. O comércio local não é citado (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "mobilidade urbana"
+      ]
+    },
+    {
+      "numero": 28,
+      "materia": "Geografia",
+      "assunto": "Globalização",
+      "origem": {
+        "numeroOriginal": 28
+      },
+      "enunciado": "<p class=\"apoio\">“A globalização intensificou as trocas entre países, mas também aumentou a concentração da produção industrial em regiões mais desenvolvidas. Isso gerou dependência econômica e desigualdade entre os países periféricos e centrais.”</p><p class=\"fonte\">(Fonte: Geografia Crítica – Editora Scipione.)</p><p>O texto permite concluir que a globalização</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "eliminará as fronteiras entre os países.",
+        "B": "garantiu a igualdade econômica global.",
+        "C": "tornou todos os países autossuficientes.",
+        "D": "diminuiu a concentração da produção industrial.",
+        "E": "aumentou a desigualdade entre países centrais e periféricos."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>O texto diz que a globalização concentrou a produção industrial nos países desenvolvidos e “gerou dependência econômica e desigualdade entre os países periféricos e centrais”. Alternativa <strong>E</strong>.</p><p>O texto não fala no fim das fronteiras (A) e mostra o oposto de igualdade (B), de autossuficiência (C) e de desconcentração da indústria (D).</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 29,
+      "materia": "Geografia",
+      "assunto": "Espaço urbano",
+      "origem": {
+        "numeroOriginal": 29
+      },
+      "enunciado": "<p>Em um bairro da zona leste de uma grande cidade, moradores se uniram para transformar um terreno abandonado em um espaço coletivo com horta comunitária, reciclagem e oficinas. A ideia é melhorar a qualidade de vida e fortalecer a cidadania.</p><p>Diante disso, a ação dos moradores é exemplo de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "prática de cidadania ativa e sustentável.",
+        "B": "ocupação ilegal de território.",
+        "C": "crescimento urbano desordenado.",
+        "D": "desvalorização dos espaços públicos.",
+        "E": "negligência e até um certo “preconceito” ambiental."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Os moradores se organizaram para transformar um terreno abandonado em espaço coletivo, com horta, reciclagem e oficinas, para melhorar a vida do bairro: é cidadania ativa e sustentável. Alternativa <strong>A</strong>.</p><p>O texto não indica ocupação ilegal (B), crescimento desordenado (C) ou desvalorização do espaço público (D), que foi valorizado. E a reciclagem e a horta mostram cuidado ambiental, não negligência (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "cidadania",
+        "sustentabilidade"
+      ]
+    },
+    {
+      "numero": 30,
+      "materia": "Geografia",
+      "assunto": "Espaço urbano",
+      "origem": {
+        "numeroOriginal": 30
+      },
+      "enunciado": "<p class=\"apoio\">“A maior parte da população brasileira vive em áreas urbanas, mas isso não significa que todas tenham acesso igual aos serviços básicos. A desigualdade social ainda marca o espaço urbano com áreas mais favorecidas e outras mais vulneráveis.”</p><p class=\"fonte\">(Fonte: Atlas da Vulnerabilidade Social no Brasil.)</p><p>De acordo com o texto, o espaço urbano no Brasil é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "livre de desigualdades sociais.",
+        "B": "totalmente homogêneo e bem distribuído.",
+        "C": "marcado por contrastes sociais e desiguais acessos.",
+        "D": "composto apenas por moradias de alto padrão.",
+        "E": "uniformemente urbanizado, mas com elementos suburbanos em poucas cidades."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>O texto diz que nem todos têm acesso igual aos serviços e que a desigualdade “marca o espaço urbano com áreas mais favorecidas e outras mais vulneráveis”. Alternativa <strong>C</strong>.</p><p>As alternativas (A), (B) e (D) contrariam o texto, que fala em desigualdade e em áreas vulneráveis. O texto também não trata de elementos suburbanos (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "desigualdade social"
+      ]
+    },
+    {
+      "numero": 31,
+      "materia": "História",
+      "assunto": "Brasil República",
+      "origem": {
+        "numeroOriginal": 31
+      },
+      "enunciado": "<p>Leia o trecho de um anúncio publicitário de 1927:</p>[[fig:1]]<p class=\"fonte\">Fonte: https://www.propagandashistoricas.com.br/2021/11/sabonete-santelmo-1927.html</p><p>O anúncio acima revela aspectos da sociedade da Primeira República. Assinale a alternativa que melhor interpreta esse contexto.</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2025-2sem/q31.webp",
+          "alt": "Anúncio antigo do Sabonete Santelmo, com a grafia da época. Começa com “Exma. senhora!...” e diz que o sabonete dá à pele “aquelle tom caracteristico de um rosado”, chamando-o de “o rei dos sabonetes e o sabonete dos reis e de todos aquelles, de elevada distincção”. Indica também a Agua de Colonia das Damas e o Pó de Arroz Meiguice, “usados em larga escala pela Elite carioca e paulista”. O desenho mostra um homem de terno oferecendo o sabonete a uma mulher branca de cabelo curto, vestida na moda dos anos 1920. No rodapé: à venda em todo o Brasil, Cia. Fabrica de Sabonetes Santelmo, Rio de Janeiro."
+        }
+      ],
+      "alternativas": {
+        "A": "O consumo era incentivado por meio de discursos voltados à igualdade racial.",
+        "B": "A publicidade valorizava a elite e o padrão europeu como ideal de beleza e status.",
+        "C": "A industrialização impediu a existência de propagandas com estereótipos sociais.",
+        "D": "O público-alvo dos anúncios era o operariado fabril.",
+        "E": "As propagandas daquela época incentivavam o consumo consciente e ecológico."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O anúncio fala em “elevada distincção”, cita a “Elite carioca e paulista”, mostra personagens brancos vestidos à moda europeia e valoriza a pele “rosada”: a propaganda associava o produto à elite e a um padrão de beleza europeu. Alternativa <strong>B</strong>.</p><p>O anúncio não fala em igualdade racial: ao contrário, valoriza a pele clara (A). A industrialização não impediu estereótipos, como o próprio anúncio mostra (C). O público era a elite, não o operariado (D). E não há preocupação com consumo consciente ou ecológico (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "publicidade",
+        "Primeira República"
+      ]
+    },
+    {
+      "numero": 32,
+      "materia": "História",
+      "assunto": "Brasil contemporâneo",
+      "origem": {
+        "numeroOriginal": 32
+      },
+      "enunciado": "<p>Leia o trecho da Constituição Federal de 1988: “Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos desta Constituição. ” (Art. 1º, parágrafo único)</p><p>Essa afirmação está relacionada ao processo histórico de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "estabelecimento de um governo parlamentarista no Brasil no final do século XX.",
+        "B": "fortalecimento da cidadania durante as ditaduras militares latino-americanas.",
+        "C": "ampliação da democracia no Brasil após o Regime Militar, garantindo o direito ao voto e à participação popular.",
+        "D": "imposição do poder monárquico nas colônias portuguesas e espanholas da América.",
+        "E": "centralização do poder no Brasil Império, impedindo qualquer tipo de participação cidadã."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>A Constituição de 1988 foi feita depois do fim do Regime Militar (1964–1985). Ao dizer que “todo o poder emana do povo”, ela marca a redemocratização: voto direto, participação popular e direitos garantidos. Alternativa <strong>C</strong>.</p><p>O Brasil continuou presidencialista: o plebiscito de 1993 manteve o sistema (A). As ditaduras restringiram a cidadania, não a fortaleceram (B). O trecho não tem relação com o poder monárquico nas colônias (D) nem com o Império (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Constituição de 1988",
+        "redemocratização"
+      ]
+    },
+    {
+      "numero": 33,
+      "materia": "História",
+      "assunto": "Brasil Colônia",
+      "origem": {
+        "numeroOriginal": 33
+      },
+      "enunciado": "<p>Durante o século XVIII, a descoberta de ouro em Minas Gerais impulsionou o crescimento das vilas, o surgimento de novas rotas internas e a mudança do eixo econômico da colônia. Ao mesmo tempo, a exploração intensa dos recursos naturais gerou impactos ambientais e conflitos sociais, especialmente com os povos indígenas e escravizados. Sobre o período colonial brasileiro, marque a alternativa correta.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "O ciclo do ouro concentrou-se no litoral nordestino e fortaleceu as rotas marítimas do açúcar.",
+        "B": "A urbanização das vilas mineradoras ocorreu com planejamento higienista e preservação ambiental.",
+        "C": "A exploração do ouro provocou novas dinâmicas populacionais e ampliou as fronteiras do território colonial.",
+        "D": "As atividades mineradoras foram exclusivamente realizadas por colonos livres, sem utilização de mão de obra escravizada.",
+        "E": "A mineração reduziu os conflitos territoriais e garantiu estabilidade às populações indígenas da região."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>A mineração atraiu migrantes de Portugal e de outras regiões da colônia, fez surgir vilas e caminhos no interior e levou a ocupação para além do litoral, ampliando o território colonial. Alternativa <strong>C</strong>.</p><p>O ouro foi encontrado em Minas Gerais, no interior, não no litoral nordestino (A). As vilas cresceram sem planejamento e com destruição ambiental (B). A mineração usou intensamente a mão de obra escravizada (D) e aumentou os conflitos com os povos indígenas (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "mineração",
+        "ciclo do ouro"
+      ]
+    },
+    {
+      "numero": 34,
+      "materia": "História",
+      "assunto": "Ditadura Militar",
+      "origem": {
+        "numeroOriginal": 34
+      },
+      "enunciado": "<p>Leia o trecho da canção “Cálice”, de Chico Buarque e Gilberto Gil (1973):</p>[[fig:1]]<p>A metáfora presente na música dialoga com</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2025-2sem/q34.webp",
+          "alt": "Verso de abertura do refrão de “Cálice”: um pedido ao pai para afastar um cálice cheio de vinho tinto, comparado a sangue. O verso faz referência à oração de Jesus no Getsêmani."
+        }
+      ],
+      "alternativas": {
+        "A": "a repressão política vivida durante a Ditadura Militar, representando o desejo de calar as vozes dissidentes.",
+        "B": "o simbolismo religioso na luta pela redemocratização da Idade Média.",
+        "C": "a crítica ao consumo de bebidas alcoólicas nas periferias urbanas.",
+        "D": "o confronto direto contra a participação das igrejas nas eleições.",
+        "E": "a idealização dos militares enquanto salvadores da nação."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>“Cálice” foi composta em 1973, durante a Ditadura Militar, e foi censurada. A palavra soa como “cale-se”: pedir que se afaste o cálice “de vinho tinto de sangue” é falar da violência e da censura que calavam quem discordava do regime. Alternativa <strong>A</strong>.</p><p>A imagem religiosa é usada para falar do Brasil dos anos 1970, não da Idade Média (B). A canção não trata de bebida alcoólica (C) nem de igrejas nas eleições (D). E ela critica os militares, em vez de idealizá-los (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "música",
+        "censura"
+      ]
+    },
+    {
+      "numero": 35,
+      "materia": "História",
+      "assunto": "Escravidão",
+      "origem": {
+        "numeroOriginal": 35
+      },
+      "enunciado": "<p>Observe o gráfico abaixo com os dados de escravizados trazidos para o Brasil no século XVIII:</p><div class=\"tabela-rola\"><table><thead><tr><th scope=\"col\">Período</th><th scope=\"col\">Número Estimado de Escravizados</th></tr></thead><tbody><tr><td>1701–1720</td><td>150.000</td></tr><tr><td>1721–1740</td><td>180.000</td></tr><tr><td>1741–1760</td><td>210.000</td></tr><tr><td>1761–1780</td><td>240.000</td></tr><tr><td>1781–1800</td><td>270.000</td></tr></tbody></table></div><p class=\"fonte\">Fonte: MORAES, Cristina de Cássia Pereira. O Tráfico de Escravos para o Brasil no Século XVIII. <em>Revista Brasileira do Caribe</em>, vol. VIII, n. 15, jul./dez. 2007, p. 197–243.</p><p>Com base no gráfico e no contexto da época, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "houve uma redução no número de escravizados ao longo do século XVIII.",
+        "B": "o tráfico aumentou devido à maior demanda de mão de obra nas plantações e mineração.",
+        "C": "a escravidão foi substituída por trabalho assalariado ainda no século XVIII.",
+        "D": "a Lei Áurea foi o principal motivo para o aumento registrado nos dados.",
+        "E": "o tráfico foi proibido durante o século XVIII, mas não impediu o aumento da escravização."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>Os números crescem a cada período, de 150 mil para 270 mil. No século XVIII, a mineração em Minas Gerais e as lavouras exigiam cada vez mais mão de obra escravizada. Alternativa <strong>B</strong>.</p><p>Os dados mostram aumento, não redução (A). A escravidão só acabou em 1888, com a Lei Áurea, no século XIX: ela não foi substituída por trabalho assalariado no século XVIII (C) e não pode explicar dados do século anterior (D). O tráfico só foi proibido em 1850 (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "tráfico de escravizados",
+        "leitura de tabela"
+      ]
+    },
+    {
+      "numero": 36,
+      "materia": "História",
+      "assunto": "Brasil Império",
+      "origem": {
+        "numeroOriginal": 36
+      },
+      "enunciado": "<p>Durante o século XIX, epidemias como a varíola e a cólera afetaram profundamente as populações urbanas no Brasil, principalmente nas áreas mais pobres. Naquele período, os cortiços e a falta de saneamento básico eram comuns.</p><p>Com base nesse contexto, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "o acesso universal à saúde foi aprovado enquanto política pública ainda no início do século XX.",
+        "B": "as desigualdades sociais influenciavam diretamente na vulnerabilidade às doenças.",
+        "C": "a elite urbana liderava os movimentos por melhorias sanitárias nas periferias.",
+        "D": "os indígenas foram os únicos atingidos pelas epidemias nas cidades.",
+        "E": "a medicina era totalmente eficaz no combate a essas doenças, mas ainda não acessível aos mais pobres."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>As epidemias atingiam mais as áreas pobres, com cortiços e sem saneamento: a desigualdade social deixava essas pessoas mais expostas às doenças. Alternativa <strong>B</strong>.</p><p>O acesso universal à saúde só veio com o SUS, criado pela Constituição de 1988 (A). As reformas sanitárias foram impostas de cima, muitas vezes contra os pobres, como na Revolta da Vacina, sem liderança da elite em favor das periferias (C). As epidemias atingiam toda a população urbana, não só indígenas (D). E a medicina da época não era eficaz contra essas doenças (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "epidemias",
+        "saúde pública"
+      ]
+    },
+    {
+      "numero": 37,
+      "materia": "História",
+      "assunto": "Era Vargas",
+      "origem": {
+        "numeroOriginal": 37
+      },
+      "enunciado": "<p>Leia o trecho da Declaração Universal dos Direitos Humanos (1948, Art. 23):</p><p>“Toda a pessoa tem direito ao trabalho, à livre escolha do trabalho, a condições equitativas e satisfatórias de trabalho e à proteção contra o desemprego.”</p><p>Sobre a história do trabalho no Brasil, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "desde o período colonial, os trabalhadores tinham garantia de salário, mas sem direitos trabalhistas.",
+        "B": "a abolição da escravidão veio acompanhada de políticas públicas de longo prazo para inserção dos ex-escravizados no mercado formal.",
+        "C": "a Revolução Industrial impediu que direitos trabalhistas fossem aplicados na América Latina.",
+        "D": "o Brasil passou diretamente do trabalho escravo ao trabalho automatizado e informal.",
+        "E": "a legislação trabalhista brasileira começou a se organizar durante a Era Vargas com a CLT."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>A Consolidação das Leis do Trabalho (CLT), de 1943, reuniu as leis trabalhistas criadas no governo de Getúlio Vargas: salário mínimo, jornada de oito horas, férias e carteira de trabalho. Alternativa <strong>E</strong>.</p><p>No período colonial, o trabalho era principalmente escravo, sem salário (A). A abolição de 1888 não veio acompanhada de políticas de inclusão dos libertos (B). A Revolução Industrial não impediu direitos trabalhistas na América Latina (C). E o Brasil não passou direto da escravidão ao trabalho automatizado (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "trabalho",
+        "CLT"
+      ]
+    },
+    {
+      "numero": 38,
+      "materia": "História",
+      "assunto": "Brasil contemporâneo",
+      "origem": {
+        "numeroOriginal": 38
+      },
+      "enunciado": "<p>Leia o trecho:</p><p class=\"apoio\">“No começo pensei que estivesse lutando para salvar seringueiras, depois pensei que estava lutando para salvar a Floresta Amazônica. Agora, percebo que estou lutando pela humanidade. ”</p><p class=\"fonte\">Fonte:https://www.gov.br/icmbio/pt-br/acesso-a-informacao/institucional/ quem-foi-chico-mendes</p><p>A frase de Chico Mendes remete à seguinte ideia:</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "O crescimento econômico sustentável só se realiza por meio da urbanização agressiva.",
+        "B": "O extrativismo ilegal foi legalizado para beneficiar comunidades tradicionais.",
+        "C": "Os defensores da floresta atuam em favor da preservação ambiental e dos modos de vida locais.",
+        "D": "Os movimentos sociais não têm papel histórico relevante na proteção da Amazônia.",
+        "E": "A luta por terra no Brasil sempre esteve desvinculada da pauta ambiental."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Chico Mendes era seringueiro e liderou a luta dos povos da floresta. A frase mostra que defender as seringueiras era defender ao mesmo tempo a floresta, o modo de vida de quem vive dela e, por fim, a humanidade. Alternativa <strong>C</strong>.</p><p>A frase não defende urbanização agressiva (A) nem extrativismo ilegal (B). Ela mostra que os movimentos sociais tiveram papel importante (D) e que a luta pela terra e a causa ambiental estavam unidas (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Chico Mendes",
+        "Amazônia",
+        "movimentos sociais"
+      ]
+    },
+    {
+      "numero": 39,
+      "materia": "História",
+      "assunto": "Cultura",
+      "origem": {
+        "numeroOriginal": 39
+      },
+      "enunciado": "<p>Leia o texto:</p><p>As pinturas corporais indígenas não são meramente decorativas. Elas expressam pertencimento étnico, função social, ritos de passagem e visões de mundo que dialogam com o coletivo.</p><p>Sobre esse tema, assinale o item correto.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "As pinturas indígenas têm importante função estética, mas não carregam significado simbólico.",
+        "B": "As marcas corporais foram abandonadas após o contato com a sociedade não indígena.",
+        "C": "A pintura corporal só existe nas etnias do Sul do Brasil.",
+        "D": "A arte corporal indígena revela saberes ancestrais e valores sociais fundamentais.",
+        "E": "A prática foi imposta aos indígenas pelas religiões monoteístas."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O texto diz que as pinturas corporais expressam pertencimento, função social, ritos e visões de mundo: elas carregam saberes ancestrais e valores do grupo. Alternativa <strong>D</strong>.</p><p>O texto afirma que elas não são só decorativas (A). A prática continua viva em muitos povos (B), existe em várias regiões do país, não só no Sul (C), e é anterior à chegada das religiões monoteístas (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "povos indígenas",
+        "arte indígena"
+      ]
+    },
+    {
+      "numero": 40,
+      "materia": "História",
+      "assunto": "Escravidão",
+      "origem": {
+        "numeroOriginal": 40
+      },
+      "enunciado": "<p>A história dos africanos e afrodescendentes no Brasil é marcada por resistência, cultura e ancestralidade. Os quilombos, como o de Palmares, não foram apenas refúgios, mas também espaços de construção de novas sociabilidades. Sobre esse assunto, identifique a alternativa correta.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Os quilombos eram espaços importantes no período colonial, mas isolados, sem organização política ou social.",
+        "B": "A resistência negra é recente e pouco influente na cultura brasileira.",
+        "C": "A existência dos quilombos representa formas de luta e autonomia frente à escravidão.",
+        "D": "As comunidades quilombolas são espaços de identidade e memória, apesar de ainda não reconhecidas legalmente no Brasil.",
+        "E": "Os quilombos são espaços importantes para ex-escravizados, mas foram extintos por serem contrários à Igreja e à Coroa portuguesa."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Os quilombos, como Palmares, foram formas de resistência: lugares onde pessoas escravizadas fugidas viviam com autonomia e organizavam a própria vida. Alternativa <strong>C</strong>.</p><p>Os quilombos tinham organização política e social e se relacionavam com a região (A). A resistência negra existe desde o início da escravidão e marca a cultura brasileira (B). As comunidades quilombolas são reconhecidas pela Constituição de 1988, que garante a elas a propriedade das terras (D). E elas não foram extintas: existem milhares no país hoje (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "quilombos",
+        "resistência negra"
+      ]
+    },
+    {
+      "numero": 41,
+      "materia": "Biologia",
+      "assunto": "Ciclo da água",
+      "origem": {
+        "numeroOriginal": 41
+      },
+      "enunciado": "<p>Durante uma atividade interdisciplinar, estudantes observaram os diferentes estágios do ciclo da água. Eles notaram que a água evapora dos rios, lagos e oceanos, condensa na atmosfera e retorna à superfície em forma de chuva. A importância desse processo natural está diretamente relacionada à(ao)</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "redução da velocidade dos ventos.",
+        "B": "interrupção da formação de rios.",
+        "C": "remoção total de impurezas da água.",
+        "D": "renovação constante dos recursos hídricos.",
+        "E": "impedimento do crescimento vegetal."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Pelo ciclo da água, a água que evapora volta à superfície como chuva e reabastece rios, lagos e lençóis subterrâneos: os recursos hídricos se renovam o tempo todo. Alternativa <strong>D</strong>.</p><p>O ciclo não tem relação com a velocidade dos ventos (A). Ele alimenta os rios, em vez de interromper sua formação (B), e permite o crescimento das plantas (E). A evaporação deixa parte das impurezas para trás, mas não remove todas (C).</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 42,
+      "materia": "Física",
+      "assunto": "Fontes de energia",
+      "origem": {
+        "numeroOriginal": 42
+      },
+      "enunciado": "<p>Em uma exposição científica escolar, alunos demonstraram como a luz solar pode ser transformada em energia elétrica por meio de placas fotovoltaicas. Essa forma de obtenção de energia é classificada como sustentável porque</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "depende da queima de combustíveis fósseis.",
+        "B": "libera gases tóxicos no meio ambiente.",
+        "C": "exige grande consumo de água potável.",
+        "D": "é renovável e não poluente.",
+        "E": "demanda desmatamento em larga escala."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>A energia solar vem de uma fonte que não se esgota e as placas não emitem poluentes enquanto produzem eletricidade. Alternativa <strong>D</strong>.</p><p>Ela não queima combustíveis fósseis (A) e não libera gases tóxicos ao funcionar (B). As placas não usam água para gerar energia (C) e não exigem desmatamento em larga escala, podendo ficar em telhados (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "energia solar"
+      ]
+    },
+    {
+      "numero": 43,
+      "materia": "Física",
+      "assunto": "Acústica",
+      "origem": {
+        "numeroOriginal": 43
+      },
+      "enunciado": "<p>Ao investigar os sons produzidos por diferentes instrumentos musicais, um grupo de estudantes percebeu que variavam em altura e intensidade. Essas diferenças são explicadas por:</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Massa dos objetos.",
+        "B": "Pressão atmosférica.",
+        "C": "Frequência e amplitude das ondas sonoras.",
+        "D": "Natureza do material sonoro.",
+        "E": "Presença de luz no ambiente."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>A altura do som (grave ou agudo) depende da frequência da onda, e a intensidade (forte ou fraco) depende da amplitude. Alternativa <strong>C</strong>.</p><p>A massa e o material do instrumento influenciam o som que ele produz, mas o que define altura e intensidade são a frequência e a amplitude (A, D). Pressão atmosférica (B) e luz (E) não explicam essas diferenças.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "ondas sonoras"
+      ]
+    },
+    {
+      "numero": 44,
+      "materia": "Biologia",
+      "assunto": "Nutrição e saúde",
+      "origem": {
+        "numeroOriginal": 44
+      },
+      "enunciado": "<p>Durante uma aula de Ciências, foi debatido o impacto dos hábitos alimentares sobre a saúde da população. Discutiu-se a relevância das fibras alimentares e a redução de gorduras saturadas. Tais medidas ajudam na prevenção de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "doenças virais tropicais.",
+        "B": "distúrbios metabólicos como obesidade e diabetes tipo 2.",
+        "C": "doenças respiratórias crônicas.",
+        "D": "degeneração muscular precoce.",
+        "E": "comprometimento da fertilidade."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>Comer mais fibras e menos gordura saturada ajuda a controlar o peso, o colesterol e a glicose no sangue, prevenindo obesidade e diabetes tipo 2. Alternativa <strong>B</strong>.</p><p>Doenças virais tropicais são causadas por vírus (A). Doenças respiratórias crônicas (C), degeneração muscular (D) e problemas de fertilidade (E) não são os efeitos ligados a fibras e gorduras saturadas.</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 45,
+      "materia": "Biologia",
+      "assunto": "Ecologia",
+      "origem": {
+        "numeroOriginal": 45
+      },
+      "enunciado": "<p>Dados de instituições científicas apontam que as temperaturas globais vêm aumentando ao longo das décadas. Esse fenômeno está principalmente relacionado à</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "formação da camada de ozônio.",
+        "B": "diminuição da atividade solar.",
+        "C": "emissão de gases de efeito estufa oriundos de atividades humanas.",
+        "D": "aceleração do movimento de rotação terrestre.",
+        "E": "diminuição da fotossíntese em plantas aquáticas."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>O aquecimento global vem principalmente do aumento dos gases de efeito estufa, como o gás carbônico, liberados pela queima de combustíveis fósseis e pelo desmatamento. Alternativa <strong>C</strong>.</p><p>A camada de ozônio protege contra a radiação ultravioleta e não causa o aquecimento (A). Menos atividade solar esfriaria o planeta (B). A rotação da Terra não está acelerando (D). E a diminuição da fotossíntese não é a causa principal apontada pela ciência (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "aquecimento global",
+        "efeito estufa"
+      ]
+    },
+    {
+      "numero": 46,
+      "materia": "Química",
+      "assunto": "Estudo dos gases",
+      "origem": {
+        "numeroOriginal": 46
+      },
+      "enunciado": "<p>Durante um experimento, um estudante aqueceu um líquido dentro de um recipiente fechado. Ele percebeu que o vapor acumulado exerceu pressão nas paredes do recipiente. Essa observação indica</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "perda de massa do líquido.",
+        "B": "agitação molecular aumentada com o calor.",
+        "C": "absorção de luz pelas moléculas.",
+        "D": "dissolução do recipiente.",
+        "E": "reação química com a água."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O calor aumenta a agitação das moléculas do vapor. Mais agitadas, elas batem com mais força e mais vezes nas paredes do recipiente, o que é a pressão. Alternativa <strong>B</strong>.</p><p>No recipiente fechado, a massa não se perde (A). A pressão não vem de absorção de luz (C), dissolução do recipiente (D) ou reação química (E): é um fenômeno físico.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "pressão",
+        "temperatura"
+      ]
+    },
+    {
+      "numero": 47,
+      "materia": "Biologia",
+      "assunto": "Ecologia",
+      "origem": {
+        "numeroOriginal": 47
+      },
+      "enunciado": "<p>Em atividades de observação com material orgânico, estudantes identificaram fungos e escurecimento das folhas após vários dias em ambiente úmido. Essa mudança indica</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "ação de decompositores na reciclagem da matéria orgânica.",
+        "B": "germinação de sementes.",
+        "C": "perda de nutrientes do solo.",
+        "D": "absorção de luz pelas folhas.",
+        "E": "congelamento dos compostos."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Fungos são decompositores: em ambiente úmido, eles degradam a matéria orgânica, escurecendo as folhas e devolvendo os nutrientes ao solo. Alternativa <strong>A</strong>.</p><p>Não se trata de sementes germinando (B). A decomposição devolve nutrientes ao solo, em vez de tirá-los (C). Absorção de luz (D) e congelamento (E) não têm relação com o que foi observado.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "decompositores"
+      ]
+    },
+    {
+      "numero": 48,
+      "materia": "Biologia",
+      "assunto": "Conservação",
+      "origem": {
+        "numeroOriginal": 48
+      },
+      "enunciado": "<p>Moradores de uma comunidade desenvolveram estratégias para garantir o acesso à água potável, como a captação da água da chuva e a construção de filtros naturais. Essa atitude representa</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "aumento da umidade local.",
+        "B": "substituição da água por energia solar.",
+        "C": "ausência de recursos naturais.",
+        "D": "soluções sustentáveis elaboradas pela própria população.",
+        "E": "dependência de produtos industrializados."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Captar água da chuva e construir filtros naturais são soluções sustentáveis criadas pela própria comunidade para garantir água potável. Alternativa <strong>D</strong>.</p><p>A atitude não aumenta a umidade (A) nem troca água por energia (B). Ela aproveita um recurso natural que existe, a chuva (C), e diminui a dependência de produtos industrializados (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "sustentabilidade",
+        "água"
+      ]
+    },
+    {
+      "numero": 49,
+      "materia": "Biologia",
+      "assunto": "Nutrição e saúde",
+      "origem": {
+        "numeroOriginal": 49
+      },
+      "enunciado": "<p>Estudos demonstram que alimentos ricos em fibras modulam a absorção da glicose no organismo. Um gráfico com diferentes tipos de alimentos indicava que aqueles com maior teor de fibras apresentavam menor pico glicêmico. Esse dado sugere a(o)</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "eliminação do açúcar pelo suor.",
+        "B": "conversão de fibras em glicose.",
+        "C": "acúmulo de glicose nos tecidos com fibras.",
+        "D": "inibição total da absorção intestinal.",
+        "E": "absorção lenta da glicose e melhor controle glicêmico."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>As fibras deixam a digestão mais lenta, então a glicose entra no sangue aos poucos: o pico é menor e o controle glicêmico, melhor. Alternativa <strong>E</strong>.</p><p>O açúcar não sai pelo suor (A). As fibras não viram glicose (B) e não acumulam glicose nos tecidos (C). Elas retardam a absorção, mas não a impedem totalmente (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "glicemia",
+        "fibras"
+      ]
+    },
+    {
+      "numero": 50,
+      "materia": "Biologia",
+      "assunto": "Biodiversidade",
+      "origem": {
+        "numeroOriginal": 50
+      },
+      "enunciado": "<p>Durante uma saída de campo, estudantes compararam duas regiões distintas: uma urbana e outra rural. Observaram maior diversidade de espécies na zona rural. Isso pode ser explicado por:</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "maior presença de redes elétricas no campo.",
+        "B": "elevado índice de poluição rural.",
+        "C": "presença de reflorestamento urbano.",
+        "D": "menor interferência humana nos habitats naturais.",
+        "E": "troca de fauna nativa por animais domésticos."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Na zona rural, os ambientes naturais costumam estar mais preservados, com menos interferência humana, o que permite mais espécies. Alternativa <strong>D</strong>.</p><p>Redes elétricas (A) e poluição (B) prejudicariam a diversidade. O reflorestamento urbano não explica a diferença a favor do campo (C). E trocar a fauna nativa por animais domésticos diminuiria a diversidade (E).</p>",
+      "explicacaoRevisada": false
+    }
+  ]
+}

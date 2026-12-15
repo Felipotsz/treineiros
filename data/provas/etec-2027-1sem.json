@@ -1,0 +1,1293 @@
+{
+  "id": "etec-2027-1sem",
+  "banca": "ETEC",
+  "ano": 2027,
+  "semestre": 1,
+  "titulo": "Vestibulinho ETEC, 1º semestre de 2027",
+  "fonte": "Centro Paula Souza",
+  "dataExame": "2026-12-06",
+  "duracaoMinutos": 240,
+  "tema": "Casa e moradia",
+  "apresentacao": "<p>Casa, lar, domicílio, moradia, residência, habitação… São diversos os termos utilizados para nomear o espaço onde buscamos abrigo e cuja construção representa um marco importante na história das sociedades. Nesta prova, propomos reflexões sobre esse tema central, multidisciplinar e tão presente em nosso cotidiano. <strong>Boa prova!</strong></p>",
+  "imagensProva": {
+    "apresentacao": {
+      "src": "assets/img/etec-2027-1sem/apresentacao.webp",
+      "alt": "Ilustração em preto e branco, em estilo de gravura, com uma linha do tempo das moradias: uma caverna com fogueira, uma oca de palha, uma casa medieval em enxaimel com torre, uma casa de alvenaria com cerca e, à direita, prédios modernos de vários andares."
+    }
+  },
+  "questoes": [
+    {
+      "numero": 1,
+      "materia": "História",
+      "assunto": "Brasil Colônia",
+      "origem": {
+        "numeroOriginal": 1
+      },
+      "enunciado": "<p>No Brasil colonial, a casa-grande era ampla, arejada e construída com materiais nobres. As senzalas, por sua vez, eram precárias, superlotadas e geralmente localizadas em áreas baixas e úmidas.</p><p>Sobre essa diferença habitacional, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "a organização do espaço, nas fazendas, buscava integrar os diferentes grupos sociais, promovendo a cooperação harmoniosa entre senhores e cativos.",
+        "B": "os senhores de escravos organizavam a disposição das moradias visando elevar a qualidade de vida e a produtividade da mão de obra cativa.",
+        "C": "a divisão espacial das edificações garantia autonomia administrativa aos escravizados nas decisões cotidianas do trabalho agrícola.",
+        "D": "a disposição das casas no espaço colonial era aleatória, determinada apenas por exigências geográficas e técnicas do plantio.",
+        "E": "a localização elevada da casa-grande e suas janelas voltadas para o terreiro funcionavam como estratégia de vigilância e controle sobre os escravizados."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>A casa-grande ficava em ponto alto e tinha janelas voltadas para o terreiro e a senzala: a arquitetura da fazenda servia para <strong>vigiar e controlar os escravizados</strong>. Alternativa <strong>E</strong>.</p><p>A organização do espaço reforçava a hierarquia, não promovia cooperação harmoniosa (A). As senzalas eram precárias justamente porque o bem-estar dos cativos não era prioridade (B). Os escravizados não tinham autonomia administrativa (C). E a disposição das casas não era aleatória, mas pensada para o controle (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "escravidão",
+        "casa-grande e senzala"
+      ]
+    },
+    {
+      "numero": 2,
+      "materia": "História",
+      "assunto": "Era Vargas",
+      "origem": {
+        "numeroOriginal": 2
+      },
+      "enunciado": "<p>Em 24 de agosto de 1954, sob forte pressão política e militar, Getúlio Vargas recolheu-se ao quarto, no Palácio do Catete, sua residência oficial, e desferiu um tiro no peito. O suicídio, seguido pela divulgação da “Carta Testamento”, transformou o quarto do presidente em local de memória e símbolo de um desfecho trágico que marcou o fim de uma era na política brasileira.</p><p>Esse episódio final do governo Vargas está diretamente relacionado à</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "ruptura com os Estados Unidos, à adoção de uma política externa independente e à nacionalização do petróleo, decisões que inviabilizaram seu governo.",
+        "B": "derrota militar do Brasil na Segunda Guerra Mundial, que abalou a credibilidade do governo e forçou Vargas a renunciar antes do fim de seu mandato constitucional.",
+        "C": "implantação do Estado Novo em 1937, que centralizou poderes nas mãos de Vargas e tornou o cargo de presidente vitalício, eliminando a possibilidade de sucessão democrática.",
+        "D": "crise desencadeada pelo atentado contra o jornalista Carlos Lacerda, que levou à investigação da guarda pessoal de Vargas e ao acirramento das tensões com a oposição.",
+        "E": "assinatura da Consolidação das Leis do Trabalho (CLT) em 1943, que, embora popular entre os trabalhadores, gerou reação das elites industriais e resultou em um pedido de <em>impeachment</em>."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Em agosto de 1954, o atentado da Rua Tonelero contra o jornalista Carlos Lacerda, opositor de Vargas, foi ligado à guarda pessoal do presidente. A investigação e a pressão da oposição e dos militares levaram à crise que terminou com o suicídio. Alternativa <strong>D</strong>.</p><p>Vargas não rompeu com os Estados Unidos; a Petrobras (1953) não “inviabilizou” o governo por si só (A). O Brasil esteve entre os vencedores da Segunda Guerra (B). O Estado Novo acabou em 1945 e não tornou o cargo vitalício; em 1954 Vargas fora eleito (C). E a CLT, de 1943, não gerou pedido de <em>impeachment</em> que levasse ao fim do governo (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "suicídio de Vargas",
+        "Carlos Lacerda"
+      ]
+    },
+    {
+      "numero": 3,
+      "materia": "Projeto de vida",
+      "assunto": "Ética e cidadania",
+      "origem": {
+        "numeroOriginal": 3
+      },
+      "enunciado": "<p>Ester Carro é uma arquiteta e urbanista brasileira nascida e criada no Jardim Colombo, comunidade integrante do Complexo de Paraisópolis, na zona sul de São Paulo. Filha de uma diarista e de um pedreiro, vivenciou, desde a infância, os problemas de infraestrutura e a vulnerabilidade habitacional da favela. Em 2017, impulsionada por essa realidade, cofundou o Instituto Fazendinhando, uma organização de arquitetura social que promove reformas em moradias precárias e espaços públicos degradados, por meio do reuso de materiais, doações e mutirões comunitários. Seu trabalho ganhou visibilidade nacional em 2023, quando ela transformou uma moradia precária de apenas 4 m². Atualmente, a iniciativa contabiliza centenas de intervenções em territórios periféricos.</p><p>Com base no texto, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "a opção de Ester por atuar em sua própria comunidade revela um propósito construído a partir da superação de suas vivências pessoais, usando sua história como motor para a transformação social.",
+        "B": "o propósito de Ester Carro foca na melhoria estética das fachadas e na valorização da paisagem urbana, não nas condições internas de habitabilidade das famílias.",
+        "C": "a escolha por doações e materiais reaproveitados indica que o Instituto Fazendinhando atua de forma improvisada e sem planejamento técnico, refletindo a falta de preparo da arquiteta.",
+        "D": "a fundação do instituto demonstra que Ester priorizou sua carreira acadêmica e profissional em detrimento do engajamento comunitário.",
+        "E": "o reconhecimento nacional obtido com a reforma da casa de 4 m² desviou o foco do Instituto Fazendinhando, que passou a dedicar-se a ações de visibilidade midiática em detrimento das reformas comunitárias."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Ester cresceu na comunidade, viveu a vulnerabilidade habitacional e, “impulsionada por essa realidade”, cofundou o Instituto Fazendinhando. Ela transformou a própria história em motivo para mudar a realidade local. Alternativa <strong>A</strong>.</p><p>O instituto reforma moradias precárias, ou seja, cuida das condições internas, não só das fachadas (B). O reuso e os mutirões são escolhas de planejamento, não improviso (C). Ela se dedicou à comunidade, não deixou o engajamento de lado (D). E o texto diz que a iniciativa já soma centenas de intervenções, sem desvio de foco (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "moradia",
+        "arquitetura social"
+      ]
+    },
+    {
+      "numero": 4,
+      "materia": "História",
+      "assunto": "Pré-História",
+      "origem": {
+        "numeroOriginal": 4
+      },
+      "enunciado": "<p>Nas paredes de cavernas como Lascaux (França) e Altamira (Espanha), os homens do Paleolítico deixaram registros de suas vidas. Por meio de pigmentos naturais, eles representavam principalmente animais como bisões, cavalos e veados, além de cenas de caça e símbolos abstratos. Essas pinturas, feitas há dezenas de milhares de anos, não eram meramente decorativas, elas carregavam significados profundos para aqueles grupos humanos.</p><p>Sobre o modo de vida e a cultura desses grupos, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "as representações de animais mostram o domínio da criação de gado e da pecuária, atividades que garantiam o sustento fixo das primeiras cidades paleolíticas.",
+        "B": "as cenas retratadas comprovam que os grupos humanos do período viviam de forma isolada, sem desenvolver divisões de tarefas ou rituais comunitários.",
+        "C": "a produção dessas imagens indica que esses grupos já praticavam a agricultura e o comércio de alimentos, utilizando as cavernas como armazéns de grãos.",
+        "D": "a prática da pintura rupestre expressava o universo simbólico e cotidiano de sociedades nômades, que viviam da caça, da coleta e dependiam diretamente dos recursos da natureza.",
+        "E": "os registros nas rochas eram feitos por sociedades sedentárias que já dominavam a escrita, a metalurgia e a construção de grandes templos religiosos."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>No Paleolítico, os grupos humanos eram <strong>nômades</strong>, viviam da caça e da coleta, e as pinturas rupestres expressavam seu universo simbólico e cotidiano. Alternativa <strong>D</strong>.</p><p>A pecuária e a agricultura surgiram no Neolítico, e não havia cidades no Paleolítico (A e C). As cenas de caça mostram atividades coletivas e possíveis rituais, não isolamento (B). E escrita, metalurgia e grandes templos são muito posteriores (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Paleolítico",
+        "arte rupestre"
+      ]
+    },
+    {
+      "numero": 5,
+      "materia": "História",
+      "assunto": "Revolução Industrial",
+      "origem": {
+        "numeroOriginal": 5
+      },
+      "enunciado": "<p>Na Inglaterra do século XIX, as moradias dos operários eram construídas em fileiras apertadas, próximas às fábricas, sem saneamento básico e com cômodos minúsculos superlotados. Essas casas, vistas como “abrigos provisórios” pelos patrões, concentravam famílias inteiras em espaços reduzidos, onde a ausência de luz e ventilação agravava a propagação de doenças como tifo e cólera. A organização desses espaços domésticos, sua localização e as condições de vida dentro deles revelam muito sobre as prioridades econômicas, as relações de trabalho e as contradições sociais da época.</p><p></p><p>Com base nesse retrato, assinale a alternativa correta.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "A superlotação das casas era resultado de uma política governamental de incentivo ao crescimento demográfico, já que o Estado inglês financiava famílias numerosas para aumentar o exército de reserva de mão de obra.",
+        "B": "A construção de moradias precárias era uma estratégia dos patrões para incentivar os trabalhadores a economizar e a comprar suas próprias casas, fortalecendo o espírito empreendedor defendido pelo liberalismo.",
+        "C": "A localização das moradias próximas às fábricas e a ausência de investimento em habitação digna refletem a lógica do liberalismo econômico, que priorizava os lucros e a livre iniciativa em detrimento do bem-estar social.",
+        "D": "As condições insalubres das moradias levaram rapidamente os operários à conquista do sufrágio universal no início do século XIX, garantindo representação política para mudar essa realidade.",
+        "E": "A precariedade das casas operárias evidencia a forte intervenção do Estado na economia, que regulamentava salários e condições de moradia para garantir o bem-estar dos trabalhadores."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Na Inglaterra industrial, o liberalismo econômico defendia a livre iniciativa e a mínima intervenção do Estado. Os patrões priorizavam o lucro: as moradias ficavam perto das fábricas e não havia investimento em habitação digna. Alternativa <strong>C</strong>.</p><p>Não havia política estatal de incentivo a famílias numerosas (A). As moradias precárias não eram estímulo à poupança (B). O sufrágio universal masculino só veio muito depois, e não “rapidamente” no início do século XIX (D). E o Estado quase não intervinha nos salários e na moradia (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "liberalismo",
+        "condições de vida operária"
+      ]
+    },
+    {
+      "numero": 6,
+      "materia": "História",
+      "assunto": "Renascimento",
+      "origem": {
+        "numeroOriginal": 6
+      },
+      "enunciado": "<p>Durante o Renascimento (séculos XIV a XVI), a crescente riqueza da burguesia comercial europeia transformou a economia e o espaço urbano. Diferentes dos castelos medievais dos nobres, as residências burguesas passaram a adotar novos padrões arquitetônicos e decorativos, inspirados na cultura clássica greco-romana. Essas casas, muitas vezes localizadas em ruas comerciais movimentadas, refletiam o <em>status </em>social e os valores de seus proprietários, como racionalidade, equilíbrio e valorização do conhecimento.</p><p>Sobre as residências mencionadas, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "recusavam as influências da Antiguidade Clássica em sua construção, mantendo o estilo gótico como forma de demonstrar submissão à autoridade da Igreja Católica.",
+        "B": "mantinham a estrutura defensiva dos castelos medievais com torres e muralhas, pois a insegurança urbana impedia a adoção de inovações estéticas nas moradias.",
+        "C": "serviam como depósitos temporários de mercadorias, sem ligação com a afirmação de poder ou com a valorização da cultura urbana renascentista.",
+        "D": "utilizavam materiais simples e móveis rústicos, uma vez que as leis da época proibiam os grupos mercantis de ostentar riqueza nas cidades.",
+        "E": "demonstravam o investimento dos comerciantes em obras de arte e na arquitetura clássica, refletindo o mecenato e a busca de prestígio social por meio do humanismo."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>As residências da burguesia renascentista se inspiravam na arquitetura clássica e eram decoradas com obras de arte: o <strong>mecenato</strong> e o humanismo serviam para afirmar prestígio social. Alternativa <strong>E</strong>.</p><p>Elas adotavam, e não recusavam, a influência greco-romana (A). Deixavam para trás a estrutura defensiva dos castelos (B). Eram símbolos de poder e de cultura, não simples depósitos (C). E a burguesia ostentava sua riqueza (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "burguesia",
+        "mecenato",
+        "humanismo"
+      ]
+    },
+    {
+      "numero": 7,
+      "materia": "História",
+      "assunto": "Idade Média",
+      "origem": {
+        "numeroOriginal": 7
+      },
+      "enunciado": "<p>Durante a Idade Média, os castelos europeus eram fortalezas militares e centros administrativos da nobreza. Cercados por muralhas e fossos, esses edifícios abrigavam nobres, soldados e servos em ambientes frios e úmidos.</p><p>Sobre a organização da sociedade medieval refletida nesses espaços, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "o isolamento das fortalezas protegia seus moradores das doenças e da falta de alimentos que afetavam os camponeses fora dos muros.",
+        "B": "a convivência nos castelos era baseada na igualdade entre todos os moradores, que dividiam os alimentos e as tarefas de forma justa em tempos de guerra.",
+        "C": "a divisão rígida entre os grupos sociais ficava evidente nos castelos, onde os privilégios ficavam com a nobreza, enquanto os servos enfrentavam piores condições de vida e de trabalho.",
+        "D": "os camponeses e artesãos que trabalhavam para a nobreza podiam mudar de grupo social e se tornar nobres se acumulassem riquezas dentro do castelo.",
+        "E": "os reis e senhores feudais garantiam que as leis e os direitos fossem igualitários para todos os habitantes do domínio senhorial."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>A sociedade feudal era <strong>estamental</strong>: a nobreza tinha privilégios, e os servos viviam e trabalhavam em condições piores, o que se via na própria organização dos castelos. Alternativa <strong>C</strong>.</p><p>Os muros não protegiam contra doenças e fome (A). Não havia igualdade entre os moradores (B). A mobilidade social era quase inexistente: riqueza não tornava ninguém nobre (D). E as leis e direitos variavam conforme o grupo social (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "feudalismo",
+        "sociedade estamental"
+      ]
+    },
+    {
+      "numero": 8,
+      "materia": "Química",
+      "assunto": "Funções inorgânicas",
+      "origem": {
+        "numeroOriginal": 8
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 08 e 09.</p><p class=\"apoio\">Muitas moradias são pintadas com cal, uma técnica de revestimento tradicional que consiste em cobrir a superfície com uma mistura de cal e água.</p><p class=\"apoio\">Quando a cal é adicionada à água, temos uma reação química, representada pela equação:</p><p class=\"apoio\">CaO + H<sub>2</sub>O → Ca(OH)<sub>2</sub></p><p class=\"apoio\">Portanto, o revestimento é feito com uma camada de Ca(OH)<sub>2</sub>, que, com o passar dos anos, absorve CO<sub>2</sub> e se transforma em CaCO<sub>3</sub>, que se solta da parede, levando ao descascamento.</p><p>A reação que ocorre na preparação da cal para a pintura de paredes, descrita no texto, leva à formação de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "uma base, denominada hidróxido de cálcio.",
+        "B": "um ácido, denominado hidróxido de cálcio.",
+        "C": "um óxido, denominado hidróxido de cálcio.",
+        "D": "um óxido, denominado óxido de cálcio.",
+        "E": "um sal, denominado carbonato de carbono."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>CaO (óxido de cálcio, a cal virgem) reage com a água e forma Ca(OH)<sub>2</sub>, o <strong>hidróxido de cálcio</strong>. Por ter o grupo OH<sup>−</sup> ligado a um metal, ele é uma <strong>base</strong>. Alternativa <strong>A</strong>.</p><p>O hidróxido de cálcio não é ácido nem óxido (B e C). O óxido de cálcio é o reagente, não o produto (D). E “carbonato de carbono” não existe; o carbonato do texto é de cálcio e se forma depois, com o CO<sub>2</sub> (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "cal",
+        "hidróxido de cálcio"
+      ]
+    },
+    {
+      "numero": 9,
+      "materia": "Química",
+      "assunto": "Funções inorgânicas",
+      "origem": {
+        "numeroOriginal": 9
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 08 e 09.</p><p class=\"apoio\">Muitas moradias são pintadas com cal, uma técnica de revestimento tradicional que consiste em cobrir a superfície com uma mistura de cal e água.</p><p class=\"apoio\">Quando a cal é adicionada à água, temos uma reação química, representada pela equação:</p><p class=\"apoio\">CaO + H<sub>2</sub>O → Ca(OH)<sub>2</sub></p><p class=\"apoio\">Portanto, o revestimento é feito com uma camada de Ca(OH)<sub>2</sub>, que, com o passar dos anos, absorve CO<sub>2</sub> e se transforma em CaCO<sub>3</sub>, que se solta da parede, levando ao descascamento.</p><p>O composto, mencionado no texto, formado pela absorção do gás carbônico e responsável pelo descascamento de paredes é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "um sal, chamado carbonato de carbono.",
+        "B": "um sal, chamado carbonato de cálcio.",
+        "C": "um ácido, chamado carbeto de cálcio.",
+        "D": "um óxido, chamado óxido de carbono.",
+        "E": "uma base, chamada hidróxido de cálcio."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O Ca(OH)<sub>2</sub> absorve o CO<sub>2</sub> do ar e forma CaCO<sub>3</sub>, o <strong>carbonato de cálcio</strong>, que é um <strong>sal</strong>. É ele que se solta da parede. Alternativa <strong>B</strong>.</p><p>“Carbonato de carbono” não existe (A). Carbeto de cálcio é outro composto e não é ácido (C). O óxido de carbono não é o composto formado (D). E o hidróxido de cálcio é o que absorve o gás, não o que se forma (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "carbonato de cálcio"
+      ]
+    },
+    {
+      "numero": 10,
+      "materia": "Química",
+      "assunto": "Química e tecnologia",
+      "origem": {
+        "numeroOriginal": 10
+      },
+      "enunciado": "<p class=\"chamada\">Leia o resumo baseado no texto <em>Morando com Química</em>, de Luiz Carlos de Medeiros, para responder às questões de 10 a 12.</p><p class=\"apoio\">Embora você não perceba, a Química é uma companheira constante em sua casa.</p><p class=\"apoio\">Ela está presente no ambiente doméstico em:</p><p class=\"apoio\">• <strong>Tintas</strong>: formuladas com compostos como dióxido de titânio e poliacetato de vinila.</p><p class=\"apoio\">• <strong>Tubulações e revestimento de cabos</strong>: o policloreto de vinila (PVC), um polímero que conduz água e eletricidade, além de ser vantajoso por não ser atacado pela umidade.</p><p class=\"apoio\">• <strong>Tomadas, interruptores e espelhos</strong>: utilizam resinas fenólicas (como a baquelite), hexametilenotetramina e resinas termoplásticas (polímeros como polietileno, polipropileno e poliestireno).</p><p class=\"apoio\">• <strong>Torneiras e maçanetas metálicas</strong>: em sua fabricação, passam por processo de proteção contra a corrosão, feito com compostos como cianetos de sódio e de cobre, barrilha ou soda cáustica; além disso, passam também por processo de brilho e acabamento no qual são utilizadas substâncias como sulfato e cloreto de níquel, ácido bórico, ácido crômico, ácido sulfúrico e cianetos de cobre, de zinco e de sódio.</p><p class=\"fonte\">&lt;https://tinyurl.ee/KikfS&gt; Acesso em: 25.08.2026. Adaptado.</p><p>De acordo com o texto, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "teríamos melhor qualidade de vida em nossas moradias sem a Química.",
+        "B": "moradias modernas acabaram sendo destruídas pela ação da Química.",
+        "C": "materiais confeccionados com policloreto de vinila são atacados por água.",
+        "D": "resinas fenólicas e termoplásticas estão presentes na confecção de tomadas.",
+        "E": "sais, como cianetos, são usados na corrosão de metais presentes em torneiras."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O texto diz que tomadas, interruptores e espelhos “utilizam resinas fenólicas (como a baquelite) [...] e resinas termoplásticas”. Alternativa <strong>D</strong>.</p><p>O texto mostra a Química como companheira da vida doméstica, não como algo a evitar (A) ou destrutivo (B). O PVC é vantajoso justamente por não ser atacado pela umidade (C). E os cianetos são usados na <em>proteção</em> contra a corrosão, não para corroer (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "polímeros",
+        "interpretação de texto"
+      ]
+    },
+    {
+      "numero": 11,
+      "materia": "Química",
+      "assunto": "Funções inorgânicas",
+      "origem": {
+        "numeroOriginal": 11
+      },
+      "enunciado": "<p class=\"chamada\">Leia o resumo baseado no texto <em>Morando com Química</em>, de Luiz Carlos de Medeiros, para responder às questões de 10 a 12.</p><p class=\"apoio\">Embora você não perceba, a Química é uma companheira constante em sua casa.</p><p class=\"apoio\">Ela está presente no ambiente doméstico em:</p><p class=\"apoio\">• <strong>Tintas</strong>: formuladas com compostos como dióxido de titânio e poliacetato de vinila.</p><p class=\"apoio\">• <strong>Tubulações e revestimento de cabos</strong>: o policloreto de vinila (PVC), um polímero que conduz água e eletricidade, além de ser vantajoso por não ser atacado pela umidade.</p><p class=\"apoio\">• <strong>Tomadas, interruptores e espelhos</strong>: utilizam resinas fenólicas (como a baquelite), hexametilenotetramina e resinas termoplásticas (polímeros como polietileno, polipropileno e poliestireno).</p><p class=\"apoio\">• <strong>Torneiras e maçanetas metálicas</strong>: em sua fabricação, passam por processo de proteção contra a corrosão, feito com compostos como cianetos de sódio e de cobre, barrilha ou soda cáustica; além disso, passam também por processo de brilho e acabamento no qual são utilizadas substâncias como sulfato e cloreto de níquel, ácido bórico, ácido crômico, ácido sulfúrico e cianetos de cobre, de zinco e de sódio.</p><p class=\"fonte\">&lt;https://tinyurl.ee/KikfS&gt; Acesso em: 25.08.2026. Adaptado.</p><p>O texto menciona compostos que foram usados como agente de proteção metálica contra a corrosão.</p><p>Assinale a alternativa que apresenta a fórmula correta de um desses compostos.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Cianeto de sódio, SoNO<sub>3</sub>.",
+        "B": "Cloreto de potássio, PoCl.",
+        "C": "Ácido sulfúrico, H<sub>2</sub>SO<sub>4</sub>.",
+        "D": "Carbonato de sódio (barrilha), Na<sub>2</sub>C.",
+        "E": "Hidróxido de sódio (soda cáustica), NaOH."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Os agentes de proteção contra a corrosão citados são cianetos de sódio e de cobre, barrilha e soda cáustica. A soda cáustica é o hidróxido de sódio, de fórmula <strong>NaOH</strong>, e a fórmula está correta. Alternativa <strong>E</strong>.</p><p>O cianeto de sódio é NaCN; “So” não é símbolo de elemento (A). O cloreto de potássio é KCl e nem aparece no texto (B). O ácido sulfúrico está no texto, mas no processo de brilho e acabamento, não na proteção contra a corrosão (C). E a barrilha é Na<sub>2</sub>CO<sub>3</sub> (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "fórmulas químicas"
+      ]
+    },
+    {
+      "numero": 12,
+      "materia": "Química",
+      "assunto": "Tabela periódica",
+      "origem": {
+        "numeroOriginal": 12
+      },
+      "enunciado": "<p class=\"chamada\">Leia o resumo baseado no texto <em>Morando com Química</em>, de Luiz Carlos de Medeiros, para responder às questões de 10 a 12.</p><p class=\"apoio\">Embora você não perceba, a Química é uma companheira constante em sua casa.</p><p class=\"apoio\">Ela está presente no ambiente doméstico em:</p><p class=\"apoio\">• <strong>Tintas</strong>: formuladas com compostos como dióxido de titânio e poliacetato de vinila.</p><p class=\"apoio\">• <strong>Tubulações e revestimento de cabos</strong>: o policloreto de vinila (PVC), um polímero que conduz água e eletricidade, além de ser vantajoso por não ser atacado pela umidade.</p><p class=\"apoio\">• <strong>Tomadas, interruptores e espelhos</strong>: utilizam resinas fenólicas (como a baquelite), hexametilenotetramina e resinas termoplásticas (polímeros como polietileno, polipropileno e poliestireno).</p><p class=\"apoio\">• <strong>Torneiras e maçanetas metálicas</strong>: em sua fabricação, passam por processo de proteção contra a corrosão, feito com compostos como cianetos de sódio e de cobre, barrilha ou soda cáustica; além disso, passam também por processo de brilho e acabamento no qual são utilizadas substâncias como sulfato e cloreto de níquel, ácido bórico, ácido crômico, ácido sulfúrico e cianetos de cobre, de zinco e de sódio.</p><p class=\"fonte\">&lt;https://tinyurl.ee/KikfS&gt; Acesso em: 25.08.2026. Adaptado.</p><p>Sobre os elementos presentes nos compostos mencionados no texto, é correto que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "o titânio é um calcogênio do grupo 16 da Tabela Periódica.",
+        "B": "o cloro é um metal alcalinoterroso do grupo 2 da Tabela Periódica.",
+        "C": "o sódio é um metal alcalino do grupo 1 da Tabela Periódica.",
+        "D": "o cobre é um gás nobre do grupo 18 da Tabela Periódica.",
+        "E": "o enxofre é um halogênio do grupo 17 da Tabela Periódica."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>O sódio (Na) está no grupo 1, o dos <strong>metais alcalinos</strong>. Alternativa <strong>C</strong>.</p><p>O titânio é um metal de transição (grupo 4), não calcogênio (A). O cloro é halogênio do grupo 17 (B). O cobre é metal de transição (grupo 11), não gás nobre (D). E o enxofre é calcogênio do grupo 16 (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "famílias da tabela"
+      ]
+    },
+    {
+      "numero": 13,
+      "materia": "Química",
+      "assunto": "Polímeros",
+      "origem": {
+        "numeroOriginal": 13
+      },
+      "enunciado": "<p>Os polímeros, mencionados no texto, são identificados pelo prefixo “poli” como, por exemplo, o policloreto de vinila (PVC).</p><p>Os polímeros são obtidos pela união de moléculas pequenas denominadas monômeros.</p>[[fig:1]]<p>Analise as estruturas dos monômeros numerados de I a V.</p>[[fig:2]]<p>De acordo com o que foi exposto, assinale a alternativa que apresenta o monômero que dará origem ao polipropileno.</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2027-1sem/q13-1.webp",
+          "alt": "Dois quadros com reações. No primeiro, n moléculas do monômero CH2=CHCℓ (dois H num carbono; H e Cℓ no outro), com pressão, calor e catalisador, formam o policloreto de vinila (PVC), em que a unidade que se repete é –CH2–CHCℓ–. No segundo, n moléculas de um monômero, nas mesmas condições, formam o polipropileno, em que a unidade que se repete é –CH2–CH(CH3)–."
+        },
+        {
+          "src": "assets/img/etec-2027-1sem/q13-2.webp",
+          "alt": "Tabela com cinco monômeros. I: H2C=CH2 (eteno). II: H2C=CH ligado a um anel benzênico (estireno). III: H2C=CH–CN. IV: H2C=CH–CH3 (propeno). V: H2C=CH–Cℓ."
+        }
+      ],
+      "alternativas": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV",
+        "E": "V"
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Na polimerização por adição, a ligação dupla do monômero se abre e as unidades se ligam em cadeia, mantendo os mesmos grupos. A unidade do polipropileno é –CH<sub>2</sub>–CH(CH<sub>3</sub>)–, então o monômero é H<sub>2</sub>C=CH–CH<sub>3</sub>, o <strong>propeno</strong>: estrutura <strong>IV</strong>. Alternativa <strong>D</strong>.</p><p>I é o eteno, que forma o polietileno (A). II é o estireno, do poliestireno (B). III forma a poliacrilonitrila (C). E V é o cloreto de vinila, do PVC (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "monômeros",
+        "polipropileno"
+      ]
+    },
+    {
+      "numero": 14,
+      "materia": "Projeto de vida",
+      "assunto": "Ética e cidadania",
+      "origem": {
+        "numeroOriginal": 14
+      },
+      "enunciado": "<p class=\"apoio\">A Casa de Apoio à Criança com Câncer Durval Paiva acolhe crianças e adolescentes com câncer e doenças hematológicas crônica, junto com seus familiares, antes, durante e após o tratamento. Entre suas ações institucionais, desenvolve o Projeto Vida, que oferta aos pacientes e familiares o acesso à moradia adequada e, por conseguinte, condições habitacionais que visam a uma melhor resposta ao tratamento na perspectiva da construção de condições mais justas e igualitárias.</p><p class=\"fonte\">&lt;https://tinyurl.ee/LkIcp&gt; Acesso em: 26.08.2026. Adaptado.</p><p>Sobre o descrito, assinale a alternativa correta.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "O Projeto Vida restringe-se apenas ao atendimento hospitalar dos pacientes durante o período de internação.",
+        "B": "A garantia de moradia adequada contribui para o resgate da cidadania, da dignidade e da qualidade de vida.",
+        "C": "O acolhimento oferecido pela instituição ocorre exclusivamente após a conclusão do tratamento de saúde dos jovens.",
+        "D": "As ações institucionais focam unicamente no aspecto financeiro das famílias, sem impacto na resposta ao tratamento de saúde.",
+        "E": "A busca pela cura e pela dignidade depende de iniciativas individuais, descartando a importância de projetos sociais coletivos."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O texto diz que o Projeto Vida oferece moradia adequada para que pacientes e familiares tenham melhor resposta ao tratamento e condições “mais justas e igualitárias”. A moradia adequada contribui para <strong>cidadania, dignidade e qualidade de vida</strong>. Alternativa <strong>B</strong>.</p><p>O acolhimento vai além da internação (A) e acontece antes, durante e depois do tratamento (C). As ações têm impacto na resposta ao tratamento, não só no aspecto financeiro (D). E o texto valoriza um projeto social coletivo (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "moradia",
+        "saúde"
+      ]
+    },
+    {
+      "numero": 15,
+      "materia": "Geografia",
+      "assunto": "Espaço urbano",
+      "origem": {
+        "numeroOriginal": 15
+      },
+      "enunciado": "<p>A venda de laje é a comercialização do direito de construir ou de ocupar o espaço aéreo acima de uma casa já existente. O comprador vira dono da laje da casa de baixo, e, consequentemente, poderá construir uma moradia nessa laje, enquanto outra pessoa é dona da parte de baixo. No Brasil, essa prática é reconhecida legalmente como o Direito de Laje, regulamentado pela Lei nº 13.465/2017.</p><p>Considerando a dinâmica de produção do espaço urbano nas metrópoles do Brasil e as características desse direito, podemos afirmar corretamente que o impacto geográfico e socioeconômico da venda de lajes nas periferias</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "configura uma forma de segregação socioespacial imposta pelo Estado, na qual as populações de baixa renda são impedidas por lei de morar no nível do solo.",
+        "B": "elimina a autonomia financeira dos proprietários das casas, que ficam legalmente proibidos de vender ou repassar a estrutura aérea a terceiros.",
+        "C": "reflete um processo de verticalização popular que otimiza o uso do espaço construído e possibilita a regularização fundiária do imóvel.",
+        "D": "substitui o mercado imobiliário formal das favelas por um sistema estatal de distribuição vertical de moradias populares planejadas.",
+        "E": "reduz significativamente a densidade demográfica ao fracionar o solo urbano horizontalmente em áreas periféricas."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>A venda de laje é uma forma de <strong>verticalização popular</strong>: aproveita o espaço já construído nas periferias e, com a Lei nº 13.465/2017, permite a regularização fundiária de quem mora na laje. Alternativa <strong>C</strong>.</p><p>O Estado não impede ninguém de morar no nível do solo (A). O dono da casa pode vender a laje, e isso lhe dá renda (B). Não há sistema estatal substituindo o mercado (D). E construir para cima aumenta, não reduz, a densidade demográfica (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "direito de laje",
+        "verticalização"
+      ]
+    },
+    {
+      "numero": 16,
+      "materia": "Geografia",
+      "assunto": "Hidrografia",
+      "origem": {
+        "numeroOriginal": 16
+      },
+      "enunciado": "<p>As palafitas são habitações erguidas sobre estacas de madeira ou concreto, muito comuns em áreas de mangues, várzeas e margens de rios.</p><p>A principal função estrutural desse tipo de moradia é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "dificultar a entrada de animais voadores peçonhentos de grande porte para aumentar a segurança do imóvel.",
+        "B": "elevar a moradia acima do nível das cheias periódicas, evitando que a estrutura seja inundada.",
+        "C": "favorecer o abastecimento de água potável encanada e o correto esgotamento sanitário.",
+        "D": "sustentar a casa em solos arenosos para evitar que ela afunde em tremores de terra.",
+        "E": "permitir a circulação de ar por baixo da casa para aquecer o piso durante o inverno."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>As estacas mantêm a casa <strong>acima do nível das cheias periódicas</strong> dos rios, várzeas e mangues, evitando inundações. Alternativa <strong>B</strong>.</p><p>A função não é barrar animais voadores (A). As palafitas costumam ter saneamento precário (C). Não se trata de terremotos (D). E a circulação de ar sob o piso não serve para aquecê-lo (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "palafitas",
+        "cheias"
+      ]
+    },
+    {
+      "numero": 17,
+      "materia": "Projeto de vida",
+      "assunto": "Projeto de vida e carreira",
+      "origem": {
+        "numeroOriginal": 17
+      },
+      "enunciado": "<p>A escassez de espaço privativo, a superlotação dos cômodos e as deficiências estruturais na habitação são obstáculos complexos que interferem diretamente na rotina escolar de muitos estudantes que habitam as áreas periféricas das cidades brasileiras.</p><p>Diante dessas adversidades no ambiente doméstico, assinale a alternativa que aponta uma ação favorável para o estudante construir um projeto de vida favorável a proporcionar melhores condições de existência.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Abdicar a realização de seus planos de qualificação profissional em função das condições estruturais de residência.",
+        "B": "Encarar as limitações de sua habitação como um fator determinante e intransponível, ajustando suas metas de futuro apenas ao que o espaço atual permite realizar.",
+        "C": "Buscar a superação por meio dos estudos, compreendendo que a dedicação firme à escola é o instrumento capaz de transformar a realidade e abrir caminhos para um futuro melhor.",
+        "D": "Priorizar a inserção imediata e informal no mercado de trabalho, abandonando a escola por considerar o ambiente doméstico incompatível com a jornada de aprendizado.",
+        "E": "Neutralizar os impactos da precariedade habitacional, focando apenas em conquistas materiais imediatas, sem a necessidade de planejar metas de longo prazo."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Mesmo com dificuldades em casa, <strong>a dedicação aos estudos</strong> é o caminho que a questão aponta para construir um projeto de vida e abrir oportunidades. Alternativa <strong>C</strong>.</p><p>As outras alternativas descrevem desistir dos planos (A), aceitar as limitações como intransponíveis (B), abandonar a escola (D) ou abrir mão de metas de longo prazo (E), o que vai contra um projeto de vida.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "estudos",
+        "moradia"
+      ]
+    },
+    {
+      "numero": 18,
+      "materia": "Geografia",
+      "assunto": "Exclusão social",
+      "origem": {
+        "numeroOriginal": 18
+      },
+      "enunciado": "<p>Leia o trecho da canção <em>Alagados</em>, composta por Herbert Vianna, João Barone e Bi Ribeiro.</p>[[fig:1]]<p>De acordo com a letra, pode-se inferir corretamente que as moradias citadas são</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2027-1sem/q18.webp",
+          "alt": "Trecho da letra da canção “Alagados”, em oito versos. A letra fala de palafitas, trapiches e farrapos, “filhos da mesma agonia”, e de uma cidade que tem braços abertos no cartão-postal, mas punhos fechados na vida real, negando oportunidades. Fonte: &lt;https://tinyurl.com/mkexfh4y&gt;, acesso em 16.08.2026, adaptado."
+        }
+      ],
+      "alternativas": {
+        "A": "domicílios existentes em bairros nobres dotados de infraestrutura moderna e esgotamento sanitário adequado.",
+        "B": "residências ocupadas majoritariamente por famílias com alta renda que procuram viver perto da praia.",
+        "C": "construções temporárias que eliminam os impactos da poluição hídrica nos rios das metrópoles.",
+        "D": "habitações que materializam a configuração espacial da exclusão social e da segregação urbana.",
+        "E": "edificações planejadas que valorizam os terrenos nas regiões centrais das grandes cidades brasileiras."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>A letra fala de palafitas, trapiches e farrapos e de uma cidade que, na vida real, “nega oportunidades”. São moradias que mostram no espaço a <strong>exclusão social e a segregação urbana</strong>. Alternativa <strong>D</strong>.</p><p>Não são bairros nobres com infraestrutura (A), nem moradias de famílias ricas (B). Palafitas não eliminam a poluição dos rios (C). E não são edificações planejadas em áreas valorizadas (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "segregação urbana",
+        "canção"
+      ]
+    },
+    {
+      "numero": 19,
+      "materia": "Geografia",
+      "assunto": "Meio ambiente e sociedade",
+      "origem": {
+        "numeroOriginal": 19
+      },
+      "enunciado": "<p>Pegada Ecológica é uma ferramenta de contabilidade ambiental que mede a quantidade de recursos naturais necessários para sustentar o estilo de vida de uma pessoa, cidade, país ou das moradias urbanas. Uma maior pegada ecológica indica um consumo alto e insustentável de recursos naturais.</p><p>Um grupo de estudantes do curso de Edificações de uma ETEC decide que seu projeto de Trabalho de Conclusão de Curso (TCC) será focado em reduzir a pegada ecológica em residências urbanas.</p><p>Para atingir esse objetivo, o grupo precisa priorizar no projeto das casas a</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "substituição de áreas verdes e jardins por garagens cobertas feitas de concreto para valorizar o preço de mercado do imóvel.",
+        "B": "utilização de revestimentos asfálticos nos quintais para impermeabilizar o solo e evitar que a água da chuva desgaste as paredes.",
+        "C": "construção de telhados planos com revestimento escuro para liberar o máximo de calor solar e eliminar o uso de isolantes térmicos.",
+        "D": "adoção de lâmpadas incandescentes em todos os cômodos e aparelhos de ar-condicionado de alta potência para isolar o clima interno.",
+        "E": "instalação de sistemas de captação de água da chuva e posicionamento de janelas para maximizar a iluminação e a ventilação naturais."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Reduzir a pegada ecológica é diminuir o consumo de recursos. Captar água da chuva e aproveitar a <strong>iluminação e a ventilação naturais</strong> economizam água e energia. Alternativa <strong>E</strong>.</p><p>Trocar jardins por concreto (A) e impermeabilizar o solo (B) pioram o ambiente urbano. Telhados escuros absorvem calor e aumentam o uso de ar-condicionado (C). E lâmpadas incandescentes e aparelhos de alta potência aumentam o consumo (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "pegada ecológica",
+        "sustentabilidade"
+      ]
+    },
+    {
+      "numero": 20,
+      "materia": "Geografia",
+      "assunto": "Tectônica de placas",
+      "origem": {
+        "numeroOriginal": 20
+      },
+      "enunciado": "<p>Leia os textos.</p><p class=\"apoio\"><strong>Sobe para 25 o número de mortos em terremoto no Japão</strong><br>Tremor de magnitude 7,1 causou estragos na província de Kumamoto, no sul do país. Autoridades japonesas investigam outras 9 mortes que podem ter a ver com desastre natural.</p><p class=\"fonte\">&lt;https://tinyurl.com/39kym5ez&gt; Acesso em: 17.08.2026. Adaptado.</p><p class=\"apoio\"><strong>Número de mortos por terremoto no Haiti passa de 2100</strong><br>O Haiti ainda não se recuperou do terremoto de magnitude 7,2. Doze mil pessoas se feriram e outras 32 são consideradas desaparecidas.</p><p class=\"fonte\">&lt;https://tinyurl.com/3m39yk3f&gt; Acesso em: 17.08.2026. Adaptado.</p><p>Apesar das magnitudes serem próximas, o evento no Haiti causou mais mortes, em sua maioria pelo desabamento de lajes e paredes sobre os moradores.</p><p>Considerando a relação entre o número de vítimas fatais, a magnitude dos abalos sísmicos e as condições das habitações familiares nos dois países, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "as habitações familiares nos dois países possuem o mesmo padrão de segurança, contudo, a alta densidade demográfica verificada no Haiti reduziu o número de vítimas neste país.",
+        "B": "o menor número de mortes no Japão ocorre porque as habitações familiares são feitas de materiais leves, indestrutíveis, descartáveis e provisórios, que não geram escombros em caso de queda.",
+        "C": "a destruição das moradias no Japão foi agravada porque o governo local priorizou a proteção de edifícios públicos, deixando as áreas comerciais e residenciais desprovidas de infraestrutura.",
+        "D": "o colapso das residências no Haiti decorre de uma escolha por casas de concreto maciço, ideais para o isolamento térmico devido aos rigorosos invernos que ocorrem no país, mas vulneráveis à movimentação tectônica.",
+        "E": "a letalidade do terremoto que afligiu os haitianos reflete a precariedade construtiva das habitações, desprovida de técnicas que resistam a terremotos por razões econômicas, contrastando com o padrão habitacional japonês regulamentado por leis rígidas de engenharia."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Os terremotos tiveram magnitudes parecidas, mas o do Haiti matou muito mais. A diferença está nas construções: no Haiti, país pobre, as casas não têm técnicas antissísmicas. O Japão tem leis rígidas de engenharia. Alternativa <strong>E</strong>.</p><p>O padrão de segurança das casas não é o mesmo, e densidade alta não reduz vítimas (A). As casas japonesas não são “indestrutíveis e descartáveis” (B). O texto não fala de prioridade a prédios públicos no Japão (C). E o Haiti é um país tropical, sem invernos rigorosos (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "terremotos",
+        "desigualdade"
+      ]
+    },
+    {
+      "numero": 21,
+      "materia": "Geografia",
+      "assunto": "Climatologia",
+      "origem": {
+        "numeroOriginal": 21
+      },
+      "enunciado": "<p class=\"apoio\">Nas cidades situadas no entorno do Deserto do Atacama, como Arica, Iquique e Calama, a arquitetura residencial apresenta uma característica visual marcante: a predominância de casas com tetos planos e a aparente ausência de telhados inclinados.</p><p class=\"apoio\">Observe a imagem da cidade de Arica, conhecida como uma das cidades mais secas do mundo.</p>[[fig:1]]<p class=\"fonte\">&lt;https://tinyurl.com/yfy9rdaw&gt; Acesso em: 18.08.2026. Original colorido.</p><p>Essa configuração arquitetônica é corretamente explicada em função da</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2027-1sem/q21.webp",
+          "alt": "Fotografia aérea da cidade de Arica, no Chile: casas e prédios baixos, quase todos com teto plano, palmeiras, a praia à direita e, ao fundo, um grande morro sob um céu enevoado."
+        }
+      ],
+      "alternativas": {
+        "A": "escassez de madeira e argila na região, o que forçou os habitantes a abolirem os telhados, optando por deixar as casas sem cobertura como uma medida estética imposta pelas prefeituras locais.",
+        "B": "grande atividade sísmica da região do Atacama, que impede legalmente a construção de qualquer tipo de cobertura, pois estruturas superiores aumentam o risco de desabamento em terremotos.",
+        "C": "aridez do clima da região que praticamente elimina a necessidade de escoamento de águas pluviais, permitindo o uso de lajes planas ou coberturas leves, o que reduz os custos estruturais.",
+        "D": "influência da arquitetura europeia moderna que foi absorvida de forma idêntica por todas as classes sociais, as quais rejeitaram os materiais locais em prol do concreto armado.",
+        "E": "tradição religiosa pré-incaica que proíbe cobrir as habitações para manter a conexão direta com as divindades celestes, costume mantido intacto nas cidades do Chile."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Quase não chove no Atacama, então não é preciso telhado inclinado para escoar a água da chuva. As lajes planas ou coberturas leves bastam e <strong>reduzem o custo</strong> da construção. Alternativa <strong>C</strong>.</p><p>Não há imposição estética das prefeituras (A). A região é sísmica, mas nenhuma lei proíbe coberturas (B). Não houve adoção idêntica do estilo europeu por todas as classes (D). E não existe proibição religiosa pré-incaica mantida nas cidades (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Deserto do Atacama",
+        "clima árido"
+      ]
+    },
+    {
+      "numero": 22,
+      "materia": "Matemática",
+      "assunto": "Trigonometria",
+      "origem": {
+        "numeroOriginal": 22
+      },
+      "enunciado": "<p class=\"apoio\">A casa pode representar um lugar sagrado entre os povos originários, um fruto dos conhecimentos tradicionais passados de geração a geração. Um exemplo são as habitações da Comunidade Araçá, cuja estrutura é apresentada na imagem com as medidas dadas em metros.</p><p class=\"fonte\">&lt;https://tinyurl.com/sh2t98ve&gt; Acesso em: 08.08.2026. Adaptado.</p>[[fig:1]]<p>Considere que cada caibro inclinado forma um ângulo de 35° com a travessa e que a parte frontal do contorno do telhado pode ser associada a um trapézio isósceles.</p><p>Se a tg 35° = 0,7, então a medida da base menor desse trapézio é</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2027-1sem/q22.webp",
+          "alt": "Desenho da estrutura de uma habitação da Comunidade Araçá, vista de frente, com as peças numeradas: 1 cumeeira, 2 pontalete, 3 guieiras (tacaniças), 4 caibros, 5 ripas, 6 travessa, 7 linha (tirante), 8 estacas e 9 fundação (enterrada). Três estacas sustentam a travessa horizontal; a distância entre a estaca da esquerda e a do meio é 3,5 m, e entre a do meio e a da direita também é 3,5 m. O telhado, em forma de trapézio, tem 1,4 m de altura acima da travessa; as estacas têm 2,1 m acima do chão e 0,8 m enterrados. Abaixo, a nota: imagem gerada com auxílio de IA."
+        }
+      ],
+      "alternativas": {
+        "A": "1,5 m.",
+        "B": "2,0 m.",
+        "C": "2,5 m.",
+        "D": "3,0 m.",
+        "E": "3,5 m."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>A base maior do trapézio é a travessa: 3,5 + 3,5 = 7 m. A altura do telhado é 1,4 m. Em cada lado, o caibro forma com a travessa um triângulo retângulo de cateto oposto 1,4 m: tg 35° = 1,4 ÷ <em>x</em>, então <em>x</em> = 1,4 ÷ 0,7 = 2 m. A base menor é 7 − 2 − 2 = <strong>3,0 m</strong>. Alternativa <strong>D</strong>.</p><p>2,0 m (B) é só a projeção de um caibro; 3,5 m (E) é metade da travessa.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "tangente",
+        "trapézio"
+      ]
+    },
+    {
+      "numero": 23,
+      "materia": "Matemática",
+      "assunto": "Frações",
+      "origem": {
+        "numeroOriginal": 23
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 23 a 25.</p>[[fig:1]]<p>Suponha que, ao final de uma atividade escolar baseada no poema sobre as casas de Hogwarts, um grupo de estudantes decida eleger a virtude mais admirável. O resultado dessa eleição foi:</p><ul><li>um quinto escolheu sabedoria;</li><li>dois quintos escolheram coragem;</li><li>um quarto escolheu lealdade;</li><li>os demais escolheram astúcia.</li></ul><p>Nesse contexto, ordene as casas de Hogwarts pela sua principal característica, da menos escolhida para a mais escolhida. Assinale a alternativa que apresenta essa sequência.</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2027-1sem/q23.webp",
+          "alt": "Poema sobre as casas de Hogwarts, com 16 versos numerados de 5 em 5 (01, 05, 10 e 15). O chapéu seletor pergunta em que casa os alunos deverão ficar e descreve as quatro: a Grifinória, dos corações indômitos, com ousadia, sangue-frio e nobreza; a Lufa-Lufa, de moradores justos, leais, pacientes e sinceros, sem medo da dor (versos 07 e 08); a velha e sábia Corvinal, dos que têm a mente sempre alerta, de grande espírito e saber; e a Sonserina, dos homens de astúcia que usam quaisquer meios para atingir seus fins. Fonte: ROWLING, J. K. Harry Potter e a Pedra Filosofal. Rio de Janeiro: Rocco, 2000."
+        }
+      ],
+      "alternativas": {
+        "A": "Corvinal, Sonserina, Lufa-Lufa e Grifinória.",
+        "B": "Sonserina, Corvinal, Lufa-Lufa e Grifinória.",
+        "C": "Grifinória, Lufa-Lufa, Corvinal e Sonserina.",
+        "D": "Sonserina, Lufa-Lufa, Corvinal e Grifinória.",
+        "E": "Corvinal, Lufa-Lufa, Sonserina e Grifinória."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>Em porcentagem: sabedoria (Corvinal) 1/5 = 20%; coragem (Grifinória) 2/5 = 40%; lealdade (Lufa-Lufa) 1/4 = 25%; astúcia (Sonserina) é o resto, 100% − 85% = 15%. Da menos para a mais escolhida: <strong>Sonserina, Corvinal, Lufa-Lufa e Grifinória</strong>. Alternativa <strong>B</strong>.</p><p>A coloca a Corvinal antes da Sonserina, esquecendo que a astúcia ficou só com o que sobrou. C está na ordem inversa. D e E trocam Corvinal e Lufa-Lufa, mas 1/5 é menor que 1/4.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "comparação de frações"
+      ]
+    },
+    {
+      "numero": 24,
+      "materia": "Projeto de vida",
+      "assunto": "Projeto de vida e carreira",
+      "origem": {
+        "numeroOriginal": 24
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 23 a 25.</p>[[fig:1]]<p>No texto, as casas de Hogwarts estão relacionadas diretamente à maneira como uma pessoa enfrenta desafios ou busca alcançar seus objetivos. Considerando somente as características explicitamente apresentadas e sua relação com a construção de um projeto de vida, assinale a alternativa correta.</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2027-1sem/q23.webp",
+          "alt": "Poema sobre as casas de Hogwarts, com 16 versos numerados de 5 em 5 (01, 05, 10 e 15). O chapéu seletor pergunta em que casa os alunos deverão ficar e descreve as quatro: a Grifinória, dos corações indômitos, com ousadia, sangue-frio e nobreza; a Lufa-Lufa, de moradores justos, leais, pacientes e sinceros, sem medo da dor (versos 07 e 08); a velha e sábia Corvinal, dos que têm a mente sempre alerta, de grande espírito e saber; e a Sonserina, dos homens de astúcia que usam quaisquer meios para atingir seus fins. Fonte: ROWLING, J. K. Harry Potter e a Pedra Filosofal. Rio de Janeiro: Rocco, 2000."
+        }
+      ],
+      "alternativas": {
+        "A": "A Corvinal destaca principalmente ousadia e sangue-frio, características relacionadas ao autoconhecimento e à capacidade de enfrentar obstáculos na realização de projetos pessoais.",
+        "B": "A Grifinória valoriza astúcia e disposição para utilizar quaisquer meios na busca de objetivos, indicando uma forma que também precisa ser considerada nas escolhas de valores.",
+        "C": "Todas as casas têm em comum a defesa do uso de quaisquer meios para alcançar objetivos estabelecidos, tendo preferência por pessoas que tenham como característica sangue-frio e pensamento racional.",
+        "D": "A Lufa-Lufa reúne características como justiça, lealdade, paciência e sinceridade, que podem ser relacionadas à construção de vínculos e à maneira como escolhemos conviver com outras pessoas.",
+        "E": "A Sonserina apresenta o saber e a mente alerta como suas principais características, aspectos relacionados ao desenvolvimento de competências para o futuro e à construção da identidade pessoal."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O poema diz que na Lufa-Lufa os moradores são “justos e leais / Pacientes, sinceros”. Essas qualidades se relacionam à forma como <strong>construímos vínculos e convivemos</strong> com os outros. Alternativa <strong>D</strong>.</p><p>Ousadia e sangue-frio são da Grifinória, não da Corvinal (A). Astúcia e “quaisquer meios” são da Sonserina, não da Grifinória (B). Só a Sonserina fala em usar quaisquer meios (C). E saber e mente alerta são da Corvinal (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "valores",
+        "interpretação de texto"
+      ]
+    },
+    {
+      "numero": 25,
+      "materia": "Matemática",
+      "assunto": "Estatística",
+      "origem": {
+        "numeroOriginal": 25
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 23 a 25.</p>[[fig:1]]<p>Considerando apenas as linhas 07 e 08 do poema e não distinguindo entre letras maiúsculas, minúsculas e suas formas acentuadas (por exemplo, ã deve ser contabilizado como A), assinale a alternativa cujo gráfico de barras representa corretamente a frequência de cada vogal.</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2027-1sem/q23.webp",
+          "alt": "Poema sobre as casas de Hogwarts, com 16 versos numerados de 5 em 5 (01, 05, 10 e 15). O chapéu seletor pergunta em que casa os alunos deverão ficar e descreve as quatro: a Grifinória, dos corações indômitos, com ousadia, sangue-frio e nobreza; a Lufa-Lufa, de moradores justos, leais, pacientes e sinceros, sem medo da dor (versos 07 e 08); a velha e sábia Corvinal, dos que têm a mente sempre alerta, de grande espírito e saber; e a Sonserina, dos homens de astúcia que usam quaisquer meios para atingir seus fins. Fonte: ROWLING, J. K. Harry Potter e a Pedra Filosofal. Rio de Janeiro: Rocco, 2000."
+        },
+        {
+          "src": "assets/img/etec-2027-1sem/q25a.webp",
+          "alt": "Gráfico de barras A: A 5, E 8, I 3, O 10, U 2."
+        },
+        {
+          "src": "assets/img/etec-2027-1sem/q25b.webp",
+          "alt": "Gráfico de barras B: A 8, E 10, I 3, O 5, U 2."
+        },
+        {
+          "src": "assets/img/etec-2027-1sem/q25c.webp",
+          "alt": "Gráfico de barras C: A 5, E 10, I 3, O 8, U 2."
+        },
+        {
+          "src": "assets/img/etec-2027-1sem/q25d.webp",
+          "alt": "Gráfico de barras D: A 5, E 10, I 2, O 8, U 3."
+        },
+        {
+          "src": "assets/img/etec-2027-1sem/q25e.webp",
+          "alt": "Gráfico de barras E: A 10, E 5, I 3, O 8, U 2."
+        }
+      ],
+      "alternativas": {
+        "A": "[[fig:2]]",
+        "B": "[[fig:3]]",
+        "C": "[[fig:4]]",
+        "D": "[[fig:5]]",
+        "E": "[[fig:6]]"
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Linha 07, “Onde seus moradores são justos e leais”: A 3, E 5, I 1, O 5, U 2. Linha 08, “Pacientes, sinceros, sem medo da dor”: A 2, E 5, I 2, O 3, U 0. Somando: <strong>A 5, E 10, I 3, O 8 e U 2</strong>. Esse é o gráfico C. Alternativa <strong>C</strong>.</p><p>A e B trocam as barras de E e O ou de A e E. D inverte I e U. E dá 10 ao A.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "gráfico de barras",
+        "frequência",
+        "vogais"
+      ]
+    },
+    {
+      "numero": 26,
+      "materia": "Matemática",
+      "assunto": "Porcentagem",
+      "origem": {
+        "numeroOriginal": 26
+      },
+      "enunciado": "<p>Uma família deseja comprar um imóvel de R$ 250.000,00. Contudo, no momento da compra, ela deve pagar uma entrada correspondente a 40% do valor total do imóvel.</p><p>Sabendo que essa família já poupou R$ 85.000,00, a quantia que ainda deverá economizar para completar o valor da entrada é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "R$ 15.000,00.",
+        "B": "R$ 25.000,00.",
+        "C": "R$ 65.000,00.",
+        "D": "R$ 115.000,00.",
+        "E": "R$ 165.000,00."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>A entrada é 40% de R$ 250.000,00 = R$ 100.000,00. Como a família já tem R$ 85.000,00, faltam 100.000 − 85.000 = <strong>R$ 15.000,00</strong>. Alternativa <strong>A</strong>.</p><p>R$ 165.000,00 (E) é o que falta para o valor total do imóvel, não para a entrada. R$ 65.000,00 (C) desconta os 85 mil de 150 mil, o restante do imóvel.</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 27,
+      "materia": "Matemática",
+      "assunto": "Probabilidade",
+      "origem": {
+        "numeroOriginal": 27
+      },
+      "enunciado": "<p class=\"apoio\">A Pesquisa Censitária da População em Situação de Rua da Cidade de São Paulo (PCPSR–SP), a partir de 2019, passou a reservar 30% de suas vagas de pesquisadores para pessoas em situação de rua.</p><p class=\"fonte\">&lt;https://tinyurl.com/2kcchfnp&gt; Acesso em: 08.08.2026. Adaptado.</p><p>Suponha que, em 2019, o número de pesquisadores que participaram da PCPSR–SP era 400 no total. Para o treinamento das equipes de pesquisa, foi organizado um grupo A composto por</p><ul><li>todos os pesquisadores que ocupavam as vagas reservadas; e</li><li>30 pesquisadores que não ocupavam essas vagas.</li></ul><p>Se, entre os pesquisadores do grupo A, sortearmos um líder, qual é a probabilidade de ele ser proveniente de uma das vagas reservadas?</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "\\(\\dfrac{1}{30}\\)",
+        "B": "\\(\\dfrac{3}{40}\\)",
+        "C": "\\(\\dfrac{3}{10}\\)",
+        "D": "\\(\\dfrac{3}{5}\\)",
+        "E": "\\(\\dfrac{4}{5}\\)"
+      },
+      "gabarito": "E",
+      "explicacao": "<p>As vagas reservadas são 30% de 400 = 120. O grupo A tem 120 + 30 = 150 pessoas. A probabilidade é 120 ÷ 150 = <strong>4/5</strong>. Alternativa <strong>E</strong>.</p><p>3/10 (C) é a fração de vagas reservadas entre os 400, mas o sorteio é só no grupo A. 3/40 (B) e 1/30 (A) não correspondem a nenhuma razão do problema.</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 28,
+      "materia": "Matemática",
+      "assunto": "Notação científica",
+      "origem": {
+        "numeroOriginal": 28
+      },
+      "enunciado": "<p class=\"apoio\">O Brasil ultrapassou 79 milhões de domicílios em 2025, contudo houve uma redução no número de casas próprias quitadas, bem como um aumento no número de imóveis alugados.</p><p class=\"fonte\">&lt;https://tinyurl.com/2bp2p2py&gt; Acesso em: 08.08.2026. Adaptado.</p><p>A quantidade aproximada de domicílios brasileiros apresentada no texto pode ser representada, em notação científica, por</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "7,9 × 10<sup>4</sup>.",
+        "B": "7,9 × 10<sup>5</sup>.",
+        "C": "7,9 × 10<sup>6</sup>.",
+        "D": "7,9 × 10<sup>7</sup>.",
+        "E": "7,9 × 10<sup>8</sup>."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>79 milhões = 79 000 000 = <strong>7,9 × 10<sup>7</sup></strong>. Alternativa <strong>D</strong>.</p><p>Um milhão é 10<sup>6</sup>, então 79 milhões = 79 × 10<sup>6</sup> = 7,9 × 10<sup>7</sup>. Contar errado as casas leva a 10<sup>6</sup> (C) ou 10<sup>8</sup> (E).</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 29,
+      "materia": "Português",
+      "assunto": "Interpretação de texto",
+      "origem": {
+        "numeroOriginal": 29
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 29 a 31.</p>[[fig:1]]<p>No contexto da canção, o termo “maloca” representa</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2027-1sem/q29.webp",
+          "alt": "Letra de canção com 16 versos numerados de 5 em 5, em linguagem coloquial (“adifício”, “homis”, “peguemo”, “fumos”, “táuba”). O eu lírico conta a um moço que, onde hoje está um edifício alto, havia um velho palacete assobradado, onde ele, Mato Grosso e o Joca construíram sua maloca. Um dia, homens com ferramentas derrubaram tudo a mando do dono, e eles foram para a rua assistir à demolição, sentindo a dor de cada tábua que caía. A palavra “Que” aparece em negrito no começo dos versos 03, 07, 12 e 15 e, no verso 16, em “Cada táuba que caía”. Fonte: &lt;https://tinyurl.com/3285xjjv&gt;, acesso em 20.08.2026, adaptado."
+        }
+      ],
+      "alternativas": {
+        "A": "uma técnica de construção para preservar palacetes assobradados.",
+        "B": "uma solução coletiva para o problema social da falta de acesso à moradia.",
+        "C": "uma consequência da demolição do sobrado realizada pelo dono do terreno.",
+        "D": "uma forma de moradia segura, eficiente e democrática por ser acessível à população.",
+        "E": "um exemplo da eficiência das empresas responsáveis pela construção do novo edifício."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>Sem ter onde morar, o eu lírico e os amigos ocupam um casarão velho e ali constroem juntos a sua “maloca”, um abrigo improvisado. É <strong>uma solução coletiva para a falta de moradia</strong>. Alternativa <strong>B</strong>.</p><p>A maloca não preservava o palacete (A) e existia antes da demolição, não como consequência dela (C). Não era segura, pois foi derrubada (D). E não tem relação com as empresas do novo edifício (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "canção"
+      ]
+    },
+    {
+      "numero": 30,
+      "materia": "Português",
+      "assunto": "Variação linguística",
+      "origem": {
+        "numeroOriginal": 30
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 29 a 31.</p>[[fig:1]]<p>Após a leitura atenta, conclui-se corretamente que a letra da canção</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2027-1sem/q29.webp",
+          "alt": "Letra de canção com 16 versos numerados de 5 em 5, em linguagem coloquial (“adifício”, “homis”, “peguemo”, “fumos”, “táuba”). O eu lírico conta a um moço que, onde hoje está um edifício alto, havia um velho palacete assobradado, onde ele, Mato Grosso e o Joca construíram sua maloca. Um dia, homens com ferramentas derrubaram tudo a mando do dono, e eles foram para a rua assistir à demolição, sentindo a dor de cada tábua que caía. A palavra “Que” aparece em negrito no começo dos versos 03, 07, 12 e 15 e, no verso 16, em “Cada táuba que caía”. Fonte: &lt;https://tinyurl.com/3285xjjv&gt;, acesso em 20.08.2026, adaptado."
+        }
+      ],
+      "alternativas": {
+        "A": "localiza os acontecimentos narrados em um ambiente marcado por características rurais.",
+        "B": "simula o diálogo entre interlocutores que compartilhavam a mesma residência.",
+        "C": "apresenta exemplos do falar coloquial, como “táuba”, “homis” e “peguemo”.",
+        "D": "reproduz os anseios de uma voz coletiva, como expresso em “eu, Mato Grosso e o Joca”.",
+        "E": "identifica o tempo da história de forma abstrata em “um dia” para reforçar o caráter ficcional da canção."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>“Táuba”, “homis” e “peguemo” reproduzem o <strong>falar coloquial</strong>, popular. Alternativa <strong>C</strong>.</p><p>A história se passa na cidade, com edifício e rua (A). O eu lírico fala com um “moço”, que não morava com ele (B). “Eu, Mato Grosso e o Joca” são personagens, não uma voz coletiva com anseios (D). E “um dia” não reforça caráter ficcional: é uma forma comum de narrar (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "canção",
+        "linguagem coloquial"
+      ]
+    },
+    {
+      "numero": 31,
+      "materia": "Português",
+      "assunto": "Semântica",
+      "origem": {
+        "numeroOriginal": 31
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 29 a 31.</p>[[fig:1]]<p>O termo destacado no texto</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2027-1sem/q29.webp",
+          "alt": "Letra de canção com 16 versos numerados de 5 em 5, em linguagem coloquial (“adifício”, “homis”, “peguemo”, “fumos”, “táuba”). O eu lírico conta a um moço que, onde hoje está um edifício alto, havia um velho palacete assobradado, onde ele, Mato Grosso e o Joca construíram sua maloca. Um dia, homens com ferramentas derrubaram tudo a mando do dono, e eles foram para a rua assistir à demolição, sentindo a dor de cada tábua que caía. A palavra “Que” aparece em negrito no começo dos versos 03, 07, 12 e 15 e, no verso 16, em “Cada táuba que caía”. Fonte: &lt;https://tinyurl.com/3285xjjv&gt;, acesso em 20.08.2026, adaptado."
+        }
+      ],
+      "alternativas": {
+        "A": "exerce, no verso 03, a função de retomar o substantivo “licença”.",
+        "B": "admite, no verso 07, substituição por “aonde” por indicar lugar.",
+        "C": "retoma, no verso 12, o substantivo “ferramentas”, citado no verso anterior.",
+        "D": "equivale, no verso 15, a “quanta” e intensifica a emoção vivenciada.",
+        "E": "introduz, no verso 16, a ideia de tempo e equivale a “enquanto”."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Em “<strong>Que</strong> tristeza que eu sentia” (verso 15), o “que” é intensificador, com o sentido de “quanta”: “quanta tristeza eu sentia”. Alternativa <strong>D</strong>.</p><p>No verso 03, o “que” introduz o que o eu lírico quer contar, e não retoma “licença” (A). No verso 07, o “que” faz parte da expressão “foi aqui que” e não indica lugar por si; “aonde” se usa com verbos de movimento (B). No verso 12, o “que” liga a ação de derrubar ao que veio antes, não retoma “ferramentas” (C). E no verso 16 é pronome relativo (“a tábua que caía”), sem valor de tempo (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "valores do “que”",
+        "canção"
+      ]
+    },
+    {
+      "numero": 32,
+      "materia": "Português",
+      "assunto": "Texto literário",
+      "origem": {
+        "numeroOriginal": 32
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 32 e 33.</p>[[fig:1]]<p class=\"fonte\">@akapoeta. &lt;https://tinyurl.com/4m27x2f9&gt; Acesso em: 20.08.2026.</p><p>De acordo com o poema, o conceito de lar se relaciona</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2027-1sem/q32.webp",
+          "alt": "Poema intitulado “lar (s.m.)”, como um verbete de dicionário, em letras minúsculas. O eu lírico define lar como uma playlist feita para ele, aquilo que tem vontade de ser para a pessoa amada, a casa da gente, a barra da saia da mãe, o edredom do próprio quarto, o colo do amor e o abraço da melhor amiga, o lugar onde a ansiedade empurra sem derrubar, morar onde faz bem, o nome dado ao seu coração e o número da casa da pessoa amada. O último verso é: “é a calmaria que invade meu peito quando escuto sua voz.”"
+        }
+      ],
+      "alternativas": {
+        "A": "ao conjunto de objetos ligados a memórias afetivas familiares.",
+        "B": "às ansiedades provocadas pelo espaço físico de sua moradia.",
+        "C": "à vontade de corresponder às expectativas de quem se ama.",
+        "D": "aos laços familiares vinculados à infância e à adolescência de cada um.",
+        "E": "ao sentimento de acolhimento gerado por memórias e vivências afetivas."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>O poema define lar por meio de afetos: a playlist feita pela pessoa amada, o colo, o abraço, “morar onde me faz bem”, a calmaria ao ouvir a voz de alguém. Lar é o <strong>acolhimento gerado por memórias e vivências afetivas</strong>. Alternativa <strong>E</strong>.</p><p>Não é um conjunto de objetos (A). A ansiedade aparece como algo que o lar ajuda a enfrentar (“empurra sem derrubar”), não como algo que o lar provoca (B). Não se trata de corresponder a expectativas (C). E os vínculos vão além da família e da infância (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "poema"
+      ]
+    },
+    {
+      "numero": 33,
+      "materia": "Português",
+      "assunto": "Figuras de linguagem",
+      "origem": {
+        "numeroOriginal": 33
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 32 e 33.</p>[[fig:1]]<p class=\"fonte\">@akapoeta. &lt;https://tinyurl.com/4m27x2f9&gt; Acesso em: 20.08.2026.</p><p>Em “é a calmaria que invade meu peito”, ocorre</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2027-1sem/q32.webp",
+          "alt": "Poema intitulado “lar (s.m.)”, como um verbete de dicionário, em letras minúsculas. O eu lírico define lar como uma playlist feita para ele, aquilo que tem vontade de ser para a pessoa amada, a casa da gente, a barra da saia da mãe, o edredom do próprio quarto, o colo do amor e o abraço da melhor amiga, o lugar onde a ansiedade empurra sem derrubar, morar onde faz bem, o nome dado ao seu coração e o número da casa da pessoa amada. O último verso é: “é a calmaria que invade meu peito quando escuto sua voz.”"
+        }
+      ],
+      "alternativas": {
+        "A": "metáfora, pois “invadir” representa a agitação causada pela presença da pessoa amada.",
+        "B": "catacrese, pois “peito” é utilizado como imagem para a emoção vivida pelo indivíduo.",
+        "C": "metonímia, pois “meu peito” é usado para representar o relacionamento amoroso.",
+        "D": "personificação, pois “calmaria” é retratada realizando a ação presente no verso.",
+        "E": "aliteração, pois a letra “m”, em “calmaria” e “meu”, reforça o afeto do eu lírico."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>“Calmaria” é um sentimento, mas aparece praticando uma ação humana, a de <strong>invadir</strong>. É uma <strong>personificação</strong> (prosopopeia). Alternativa <strong>D</strong>.</p><p>“Invadir”, aqui, não indica agitação: a calmaria traz paz (A). “Peito” como lugar dos sentimentos não é catacrese (B). E não representa o relacionamento (C). A repetição de “m” em duas palavras não forma aliteração com efeito marcante (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "personificação",
+        "poema"
+      ]
+    },
+    {
+      "numero": 34,
+      "materia": "Português",
+      "assunto": "Interpretação de texto",
+      "origem": {
+        "numeroOriginal": 34
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 34 e 35.</p><p class=\"apoio\">Uma moradia digna vai além de quatro paredes, um teto e um piso. Ela inclui o acesso à infraestrutura básica, como saneamento, eletricidade, água potável e segurança. Quando uma família vive em condições seguras e adequadas, sua qualidade de vida melhora <strong>substancialmente</strong>, proporcionando um ambiente <strong>propício</strong> ao desenvolvimento pessoal e coletivo.</p><p class=\"apoio\">Em condições habitacionais inadequadas, crianças e adolescentes enfrentam barreiras adicionais para o sucesso educacional. A falta de um ambiente estável pode resultar em <strong>absenteísmo</strong> escolar e baixo desempenho acadêmico. Com uma moradia digna, crianças e adolescentes têm um lugar seguro para estudar e descansar, o que contribui para um melhor desempenho escolar e, consequentemente, para mais oportunidades no futuro.</p><p class=\"apoio\">Quando uma comunidade conta com habitações seguras, torna-se mais resiliente e próspera. As pessoas tendem a desenvolver um maior senso de pertencimento e confiança em relação aos seus vizinhos, o que fortalece os laços coletivos.</p><p class=\"fonte\">&lt;https://tinyurl.com/2has7nrs&gt; Acesso em: 25.08.2026. Adaptado.</p><p>Segundo o texto, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "o bem-estar familiar resulta do acesso à moradia, ainda que isso acarrete mudanças sociais mínimas.",
+        "B": "a falta de acesso à moradia digna pode levar a problemas tanto do âmbito da saúde pública quanto da educação.",
+        "C": "o sucesso acadêmico e profissional de um indivíduo se relaciona ao direito ao descanso, conquistado por meio do esforço pessoal.",
+        "D": "a vivência coletiva se fortalece devido à confiança prévia existente entre vizinhos, tornando as moradias mais seguras.",
+        "E": "a mudança constante de casa acarreta maior resiliência em crianças e adolescentes, levando-os a maior capacidade de adaptação."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O texto diz que a moradia digna inclui saneamento, água potável e segurança, ligados à saúde, e que condições inadequadas levam a “absenteísmo escolar e baixo desempenho acadêmico”. A falta de moradia digna afeta <strong>saúde pública e educação</strong>. Alternativa <strong>B</strong>.</p><p>O texto fala em melhora substancial, não em mudanças mínimas (A). O descanso é ligado à moradia digna, não ao esforço pessoal (C). É a habitação segura que fortalece a confiança entre vizinhos, e não o contrário (D). E o texto não diz que mudar de casa traz resiliência (E).</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 35,
+      "materia": "Português",
+      "assunto": "Sinonímia",
+      "origem": {
+        "numeroOriginal": 35
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 34 e 35.</p><p class=\"apoio\">Uma moradia digna vai além de quatro paredes, um teto e um piso. Ela inclui o acesso à infraestrutura básica, como saneamento, eletricidade, água potável e segurança. Quando uma família vive em condições seguras e adequadas, sua qualidade de vida melhora <strong>substancialmente</strong>, proporcionando um ambiente <strong>propício</strong> ao desenvolvimento pessoal e coletivo.</p><p class=\"apoio\">Em condições habitacionais inadequadas, crianças e adolescentes enfrentam barreiras adicionais para o sucesso educacional. A falta de um ambiente estável pode resultar em <strong>absenteísmo</strong> escolar e baixo desempenho acadêmico. Com uma moradia digna, crianças e adolescentes têm um lugar seguro para estudar e descansar, o que contribui para um melhor desempenho escolar e, consequentemente, para mais oportunidades no futuro.</p><p class=\"apoio\">Quando uma comunidade conta com habitações seguras, torna-se mais resiliente e próspera. As pessoas tendem a desenvolver um maior senso de pertencimento e confiança em relação aos seus vizinhos, o que fortalece os laços coletivos.</p><p class=\"fonte\">&lt;https://tinyurl.com/2has7nrs&gt; Acesso em: 25.08.2026. Adaptado.</p><p>Os termos em destaque podem ser substituídos, correta e respectivamente, por</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "essencialmente, oportuno e frequência.",
+        "B": "consideravelmente, favorável e falta.",
+        "C": "grandiosamente, protetor e ausência.",
+        "D": "basicamente, esperançoso e evasão.",
+        "E": "fundamentalmente, inconveniente e hábito."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>“Substancialmente” é “de modo considerável”: <strong>consideravelmente</strong>. “Propício” é <strong>favorável</strong>. “Absenteísmo” escolar é a <strong>falta</strong> às aulas. Alternativa <strong>B</strong>.</p><p>“Frequência” e “hábito” têm sentido oposto a absenteísmo (A e E). “Protetor” e “esperançoso” não equivalem a propício (C e D), e “evasão” é abandonar a escola, não faltar (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "vocabulário"
+      ]
+    },
+    {
+      "numero": 36,
+      "materia": "Geografia",
+      "assunto": "Migrações",
+      "origem": {
+        "numeroOriginal": 36
+      },
+      "enunciado": "<p>Leia o texto e analise a imagem.</p>[[fig:1]][[fig:2]]<p class=\"fonte\">&lt;https://tinyurl.com/yx7jsdtr&gt; Acesso em: 19.08.2026. Original colorido.</p><p>Tanto os versos do poema quanto a ilustração abordam o tema da migração. Contudo, nesta apresenta-se um viés diferente dos versos, pois, apesar do deslocamento, mantém-se um vínculo com o lar.</p><p>Uma forma de se manter esse vínculo, mesmo diante da migração forçada, é</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2027-1sem/q36-1.webp",
+          "alt": "Trecho do poema “Casa”, de Warsan Shire, em nove versos. Diz que ninguém abandona a sua casa a não ser que ela seja a boca de um tubarão, que só se corre para a fronteira quando a cidade inteira corre também e que só se deixa a casa quando ela não deixa ficar. Fonte: &lt;https://tinyurl.com/4eyrpjdd&gt;, acesso em 25.08.2026, adaptado."
+        },
+        {
+          "src": "assets/img/etec-2027-1sem/q36-2.webp",
+          "alt": "Ilustração em tons de cinza: um homem de boné caminha curvado carregando nas costas uma casa inteira, de cuja base saem raízes. Ao fundo, outras pessoas caminham em fila com bagagens, num terreno árido e cheio de buracos."
+        }
+      ],
+      "alternativas": {
+        "A": "entender que a distância do território de origem torna inevitável a perda das raízes culturais anteriores.",
+        "B": "evitar lembrar hábitos e costumes do território de origem, substituindo práticas cotidianas relacionadas a ele.",
+        "C": "adaptar as práticas culturais às condições do novo lugar, preservando costumes e tradições do país de origem.",
+        "D": "reconhecer a cultura ancestral carregada como um peso a ser abandonado assim que se termine a travessia.",
+        "E": "restringir as práticas culturais originais a momentos isolados e individuais, impedindo que sejam passados a próximas gerações."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Na ilustração, o migrante leva a casa nas costas, com as raízes: mesmo longe, ele carrega a sua origem. Manter o vínculo é <strong>adaptar as práticas culturais ao novo lugar, preservando costumes e tradições</strong>. Alternativa <strong>C</strong>.</p><p>As outras alternativas falam em perder as raízes (A), evitar os costumes (B), abandonar a cultura (D) ou deixar de passá-la adiante (E), o contrário do que a imagem mostra.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "refugiados",
+        "identidade cultural"
+      ]
+    },
+    {
+      "numero": 37,
+      "materia": "Física",
+      "assunto": "Óptica geométrica",
+      "origem": {
+        "numeroOriginal": 37
+      },
+      "enunciado": "<p>Uma pessoa tem dificuldade para ler as legendas da televisão, localizada a alguns metros de distância do sofá, embora consiga ler livros de perto sem problemas.</p><p>Ao consultar um oftalmologista, ela confirma que tem um problema de visão e descobre que precisará usar óculos.</p><p>Assinale a alternativa que indica, respectivamente, o problema de visão dessa pessoa e o tipo de lente indicada para os seus óculos.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Miopia e lente divergente.",
+        "B": "Astigmatismo e lente cilíndrica.",
+        "C": "Hipermetropia e lente convergente.",
+        "D": "Daltonismo e lente bifocal.",
+        "E": "Presbiopia e lente plana."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Quem enxerga bem de perto, mas mal de longe, tem <strong>miopia</strong>: a imagem se forma antes da retina. A correção é feita com <strong>lente divergente</strong>. Alternativa <strong>A</strong>.</p><p>O astigmatismo deixa a visão distorcida a qualquer distância (B). A hipermetropia é a dificuldade de ver de perto e se corrige com lente convergente (C). Daltonismo é na percepção das cores e não se corrige com óculos comuns (D). E a presbiopia, a “vista cansada”, atrapalha a visão de perto (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "defeitos da visão",
+        "lentes"
+      ]
+    },
+    {
+      "numero": 38,
+      "materia": "Física",
+      "assunto": "Transmissão de calor",
+      "origem": {
+        "numeroOriginal": 38
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 38 e 39.</p><p class=\"apoio\">Em regiões de clima quente e seco, as casas de adobe são um grande exemplo de arquitetura adaptada ao meio ambiente. Elas são construídas com tijolos artesanais feitos de uma mistura de argila, areia, água e materiais orgânicos, como palha. Essa combinação cria um material de construção natural, abundante e renovável, o que garante a essas moradias uma pegada ecológica muito reduzida.</p><p class=\"apoio\">Além de ser uma alternativa sustentável, o adobe apresenta boas propriedades acústicas e térmicas. As paredes espessas têm uma alta capacidade térmica e funcionam como um ótimo isolante, ajudando a manter a temperatura interna da casa estável durante todas as estações do ano. Isso significa que as casas de adobe podem permanecer mais frescas durante os períodos quentes e manter a temperatura por mais tempo nos períodos frios, reduzindo a necessidade de sistemas artificiais de aquecimento e resfriamento e, consequentemente, o consumo de energia. Além disso, as paredes espessas e densas ajudam a bloquear ruídos externos e criam um ambiente interno mais tranquilo e silencioso.</p><p>As propriedades térmicas das casas de adobe podem ser comparadas</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "às palafitas, que utilizam paredes finas e vazadas projetadas para permitir a passagem constante do vento.",
+        "B": "às casas de zinco, que utilizam chapas metálicas que transferem calor com facilidade para dentro e para fora do ambiente.",
+        "C": "aos iglus, que utilizam blocos de neve compactada com ar preso na estrutura para manter a temperatura interna e dificultar as trocas de calor com o ambiente externo.",
+        "D": "às barracas de lona, que utilizam tecidos finos os quais aquecem rapidamente sob o sol e perdem calor depressa à noite.",
+        "E": "aos edifícios envidraçados, que permitem a entrada da radiação solar e dificultam a dissipação do calor acumulado."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>As paredes de adobe são <strong>isolantes</strong> e mantêm a temperatura interna estável. O iglu faz o mesmo: os blocos de neve compactada, com ar preso, dificultam as trocas de calor com o exterior. Alternativa <strong>C</strong>.</p><p>Paredes finas e vazadas (A), chapas metálicas (B), lona fina (D) e vidro que acumula calor (E) trocam calor com facilidade ou superaquecem o ambiente, o oposto do adobe.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "isolamento térmico"
+      ]
+    },
+    {
+      "numero": 39,
+      "materia": "Física",
+      "assunto": "Acústica",
+      "origem": {
+        "numeroOriginal": 39
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 38 e 39.</p><p class=\"apoio\">Em regiões de clima quente e seco, as casas de adobe são um grande exemplo de arquitetura adaptada ao meio ambiente. Elas são construídas com tijolos artesanais feitos de uma mistura de argila, areia, água e materiais orgânicos, como palha. Essa combinação cria um material de construção natural, abundante e renovável, o que garante a essas moradias uma pegada ecológica muito reduzida.</p><p class=\"apoio\">Além de ser uma alternativa sustentável, o adobe apresenta boas propriedades acústicas e térmicas. As paredes espessas têm uma alta capacidade térmica e funcionam como um ótimo isolante, ajudando a manter a temperatura interna da casa estável durante todas as estações do ano. Isso significa que as casas de adobe podem permanecer mais frescas durante os períodos quentes e manter a temperatura por mais tempo nos períodos frios, reduzindo a necessidade de sistemas artificiais de aquecimento e resfriamento e, consequentemente, o consumo de energia. Além disso, as paredes espessas e densas ajudam a bloquear ruídos externos e criam um ambiente interno mais tranquilo e silencioso.</p><p>De acordo com as características descritas no texto, as construções feitas de adobe possuem um interior mais silencioso porque</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "a palha presente na mistura reage com o som, convertendo a energia sonora em iluminação.",
+        "B": "as paredes retêm as ondas sonoras em seu interior para liberá-las gradualmente durante a noite.",
+        "C": "o cimento altera a frequência das ondas sonoras, tornando o ruído imperceptível à audição humana.",
+        "D": "o material faz com que as ondas sonoras sejam destruídas pela reação química entre a argila e a palha.",
+        "E": "a estrutura das paredes, que são espessas e densas, dificulta a passagem das vibrações sonoras."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>O texto diz que “as paredes espessas e densas ajudam a bloquear ruídos externos”. O som é uma vibração mecânica, e <strong>paredes espessas e densas dificultam a sua passagem</strong>. Alternativa <strong>E</strong>.</p><p>A palha não converte som em luz (A), e as paredes não guardam o som para liberá-lo depois (B). O adobe não leva cimento (C). E não há reação química que destrua ondas sonoras (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "isolamento acústico"
+      ]
+    },
+    {
+      "numero": 40,
+      "materia": "Física",
+      "assunto": "Cinemática",
+      "origem": {
+        "numeroOriginal": 40
+      },
+      "enunciado": "<p>Um edifício possui 22 andares, com 3 metros de distância entre os pisos de dois andares consecutivos.</p><p>Um elevador parte do térreo e leva 6 segundos para subir uma distância de 12 metros.</p><p>Supondo que o elevador se movimente com velocidade constante, o tempo necessário para que o elevador suba do térreo até o 22º andar será de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "11 segundos.",
+        "B": "33 segundos.",
+        "C": "55 segundos.",
+        "D": "77 segundos.",
+        "E": "99 segundos."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>Do térreo ao 22º andar são 22 × 3 = 66 m. A velocidade é 12 m ÷ 6 s = 2 m/s. O tempo é 66 ÷ 2 = <strong>33 segundos</strong>. Alternativa <strong>B</strong>.</p><p>11 s (A) é o tempo para subir só 22 m, como se cada andar tivesse 1 m. 66 s seria o resultado com velocidade de 1 m/s, que não aparece nas alternativas.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "velocidade constante"
+      ]
+    },
+    {
+      "numero": 41,
+      "materia": "Física",
+      "assunto": "Eletrodinâmica",
+      "origem": {
+        "numeroOriginal": 41
+      },
+      "enunciado": "<p>O disjuntor, instalado no quadro elétrico, é um dispositivo de segurança cuja função principal é interromper a passagem da corrente elétrica quando ela ultrapassa um limite seguro, prevenindo o superaquecimento da fiação e eventuais incêndios.</p><p>Para que a rede elétrica funcione adequadamente, é necessário realizar um planejamento chamado dimensionamento elétrico, que consiste na escolha dos fios e dos disjuntores adequados para suportar o consumo de energia.</p><p>Contudo, o consumo elétrico residencial cresceu muito nas últimas décadas. Casas planejadas no passado para poucos aparelhos abrigam hoje diversos equipamentos operando simultaneamente. Sem a readequação da fiação antiga, esse excesso de demanda faz o disjuntor desarmar com frequência.</p><p>Em uma residência com fiação antiga, suponha que o disjuntor desarma no momento em que alguém liga o chuveiro elétrico enquanto a <em>air fryer</em> e o secador de cabelo já estão em funcionamento. Isso ocorre porque</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "a operação dos equipamentos ao mesmo tempo causa um curto-circuito na tomada do chuveiro, queimando a fiação interna para impedir danos aos aparelhos.",
+        "B": "o disjuntor atua como um regulador de gastos, interrompendo o fornecimento para evitar o aumento excessivo na conta de luz da residência.",
+        "C": "a água do chuveiro altera a pressão no encanamento da casa, criando um impacto mecânico que empurra a chave do disjuntor no quadro de luz.",
+        "D": "o aumento repentino no consumo faz a tensão da rede cair a zero, fazendo com que o disjuntor desligue por falta de energia circulando no sistema.",
+        "E": "a ligação simultânea dos aparelhos exige uma corrente elétrica que ultrapassa o limite seguro do disjuntor, fazendo com que este se desarme evitando o superaquecimento."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Com o chuveiro, a <em>air fryer</em> e o secador ligados ao mesmo tempo, a potência total aumenta e, com ela, a <strong>corrente elétrica</strong> (P = U · i). Quando a corrente passa do limite seguro, o disjuntor desarma para evitar o superaquecimento dos fios. Alternativa <strong>E</strong>.</p><p>O disjuntor desarma para evitar o curto-circuito e o aquecimento, não queima a fiação de propósito (A). Ele não controla gastos (B). A água não empurra a chave do disjuntor (C). E o desarme é por excesso de corrente, não por falta de energia (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "disjuntor",
+        "corrente elétrica"
+      ]
+    },
+    {
+      "numero": 42,
+      "materia": "Física",
+      "assunto": "Consumo de energia",
+      "origem": {
+        "numeroOriginal": 42
+      },
+      "enunciado": "<p>O consumo de energia elétrica de qualquer equipamento depende da sua potência e do tempo em que ele permanece ligado.</p><p>Para calcular o consumo de energia em quilowatts-hora (kWh), utiliza-se a relação:</p><p class=\"apoio\"><strong>Consumo de energia = Potência × Tempo</strong><br>em que a potência é medida em quilowatt (kW) e o tempo é medido em horas.</p><p>Suponha que um chuveiro elétrico comum possui duas opções de regulagem de potência:</p><ul><li>Posição Inverno: 6 000 W (6 kW)</li><li>Posição Verão: 4 000 W (4 kW)</li></ul><p>Considere que esse chuveiro seja utilizado em uma residência por 30 minutos ao dia ao longo de um mês (30 dias), e que a distribuidora de energia cobra R$ 1,00 por cada kWh consumido.</p><p>Ao longo de um mês, o chuveiro é utilizado na posição Inverno. No mês seguinte, o chuveiro é utilizado na posição Verão.</p><p>A mudança na posição, em que o chuveiro é utilizado, gera uma economia mensal na conta de luz de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "R$ 30,00.",
+        "B": "R$ 60,00.",
+        "C": "R$ 90,00.",
+        "D": "R$ 120,00.",
+        "E": "R$ 150,00."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Em um mês, o chuveiro fica ligado 30 × 0,5 h = 15 h. No Inverno, consome 6 × 15 = 90 kWh; no Verão, 4 × 15 = 60 kWh. A economia é 30 kWh × R$ 1,00 = <strong>R$ 30,00</strong>. Alternativa <strong>A</strong>.</p><p>R$ 60,00 (B) e R$ 90,00 (C) são o gasto no Verão e no Inverno, não a diferença. Usar 30 minutos como se fossem 30 horas leva a valores muito maiores.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "kWh",
+        "potência elétrica"
+      ]
+    },
+    {
+      "numero": 43,
+      "materia": "Projeto de vida",
+      "assunto": "Ética e cidadania",
+      "origem": {
+        "numeroOriginal": 43
+      },
+      "enunciado": "<p>Leia a tirinha.</p>[[fig:1]]<p class=\"fonte\">&lt;https://tinyurl.com/2e2t674j&gt; Acesso em: 20.08.2026. Original colorido.</p><p>A tirinha brinca com o conceito de endereço. No entanto, no cotidiano e no ambiente digital, a solicitação de dados pessoais por pessoas desconhecidas é um assunto sério. Desenvolver o autocuidado e a postura crítica na comunicação (por telefone, por aplicativos de mensagem ou redes sociais) é fundamental para proteger a própria integridade e prevenir riscos à segurança pessoal e familiar.</p><p>Nesse contexto, uma atitude que expressa responsabilidade e autocuidado no uso das tecnologias de comunicação é</p>",
+      "imagens": [
+        {
+          "src": "assets/img/etec-2027-1sem/q43.webp",
+          "alt": "Tirinha em três quadros. Um menino atende um telefone antigo, ao lado de um sapo. Do aparelho, alguém pergunta: “Nosso endereço completo?”. O menino responde: “Sei sim! Anote aí!”. No último quadro, ele diz: “É o terceiro planeta depois do Sol!”."
+        }
+      ],
+      "alternativas": {
+        "A": "cadastrar dados fictícios ou genéricos em serviços oficiais e de emergência, impedindo a prestação de atendimentos necessários.",
+        "B": "deixar de utilizar ferramentas digitais e telefônicas de forma permanente, isolando-se de interações sociais por medo de riscos.",
+        "C": "preservar a privacidade de dados sensíveis, evitando divulgar rotinas, endereços e localizações em tempo real a pessoas desconhecidas ou em redes abertas.",
+        "D": "responder prontamente com dados exatos a qualquer solicitação telefônica ou virtual, garantindo a transparência na comunicação.",
+        "E": "publicar frequentemente o endereço residencial e a localização em tempo real para demonstrar abertura e construir novas amizades."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Proteger-se nas comunicações é <strong>preservar dados sensíveis</strong>, como rotina, endereço e localização em tempo real, sem expô-los a desconhecidos ou em redes abertas. Alternativa <strong>C</strong>.</p><p>Dados falsos em serviços oficiais prejudicam atendimentos (A). Isolar-se não é autocuidado equilibrado (B). Responder a qualquer pedido com dados exatos (D) e publicar o endereço e a localização (E) aumentam os riscos.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "segurança digital",
+        "tirinha"
+      ]
+    },
+    {
+      "numero": 44,
+      "materia": "História",
+      "assunto": "Pré-História",
+      "origem": {
+        "numeroOriginal": 44
+      },
+      "enunciado": "<p>A evolução das habitações humanas reflete a própria transformação da sociedade, passando inicialmente de abrigos naturais temporários para cabanas feitas com galhos, ossos e peles de animais, chegando até a formação de aldeias permanentes, com habitações de barro, palha e pedras. Essa transição foi impulsionada pelo desenvolvimento da agricultura e pela domesticação de animais como cabras e ovelhas.</p><p>Esse processo de modificações foi o marco da transição do nomadismo para o sedentarismo, que se caracterizou, entre outras consequências, por</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "estagnação técnica devido à falta de necessidade de novas ferramentas.",
+        "B": "adaptação agrícola de plantas e condições melhores para o armazenamento das colheitas.",
+        "C": "dependência total de recursos encontrados aleatoriamente na natureza sem intervenção humana.",
+        "D": "erradicação biológica de infecções parasitárias devido ao abandono definitivo das práticas de caça.",
+        "E": "isolamento completo das comunidades no interior de cavernas, reduzindo o surgimento de epidemias."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>Com a agricultura, os grupos passaram a cultivar e selecionar plantas e a guardar o excedente: a sedentarização trouxe <strong>adaptação agrícola das plantas e melhores condições de armazenamento</strong>. Alternativa <strong>B</strong>.</p><p>O período teve grandes avanços técnicos, como a pedra polida e a cerâmica (A). Os humanos passaram a intervir na natureza, não a depender do acaso (C). A vida em aldeias, perto de animais, aumentou as doenças (D). E as comunidades saíram das cavernas para aldeias (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Neolítico",
+        "sedentarismo"
+      ]
+    },
+    {
+      "numero": 45,
+      "materia": "Geografia",
+      "assunto": "Meio ambiente e sociedade",
+      "origem": {
+        "numeroOriginal": 45
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de números 45 e 46.</p><p class=\"apoio\">A técnica de construção de casas de pau a pique consiste em fixar madeiras verticais no solo e entrelaçá-las com vigas horizontais, geralmente de bambu, amarradas firmemente entre si por cipós. Essa estrutura dá origem a um painel cujos vãos são preenchidos por barro misturado com água. Após a secagem da água, o barro endurece e dá origem a paredes firmes.</p><p class=\"apoio\">No entanto, quando essa técnica de construção é mal executada e/ou mal acabada, suas paredes sofrem com a retração do barro e se degradam em pouco tempo, apresentando rachaduras e fendas que podem se tornar abrigos para insetos.</p><p class=\"apoio\">Atualmente, o método tradicional de construção de casas descrito no texto tem sido resgatado e atualizado pela arquitetura bioclimática. Esta consiste em planejar habitações confortáveis adaptadas ao clima local a fim de proporcionar conforto térmico e acústico com o mínimo consumo de energia artificial.</p><p>Uma vantagem ecológica do resgate do método tradicional de construção citado no texto é o(a)</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "impedimento da erosão do terreno de matas ciliares próximas à construção dessas casas.",
+        "B": "durabilidade longa do barro que dispensa qualquer tipo de manutenção ou reboco ao longo dos séculos.",
+        "C": "uso de barro e de outros materiais renováveis, o que reduz o impacto ambiental causado por outros tipos de construções.",
+        "D": "alta pegada de carbono devido ao uso de combustíveis fósseis no transporte de materiais necessários para essas construções.",
+        "E": "uso de ferro fundido e pedras brutas nas paredes para refletir os raios solares, impedindo a absorção de calor durante o dia."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>O pau a pique usa barro, madeira, bambu e cipó, <strong>materiais naturais e renováveis</strong>, o que reduz o impacto ambiental em comparação com outras construções. Alternativa <strong>C</strong>.</p><p>A técnica não impede a erosão de matas ciliares (A). O barro precisa de manutenção, como o próprio texto mostra ao falar em rachaduras (B). Pegada de carbono alta é desvantagem (D). E o pau a pique não usa ferro fundido nem pedras brutas (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "arquitetura bioclimática",
+        "pau a pique"
+      ]
+    },
+    {
+      "numero": 46,
+      "materia": "Biologia",
+      "assunto": "Doença de Chagas",
+      "origem": {
+        "numeroOriginal": 46
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de números 45 e 46.</p><p class=\"apoio\">A técnica de construção de casas de pau a pique consiste em fixar madeiras verticais no solo e entrelaçá-las com vigas horizontais, geralmente de bambu, amarradas firmemente entre si por cipós. Essa estrutura dá origem a um painel cujos vãos são preenchidos por barro misturado com água. Após a secagem da água, o barro endurece e dá origem a paredes firmes.</p><p class=\"apoio\">No entanto, quando essa técnica de construção é mal executada e/ou mal acabada, suas paredes sofrem com a retração do barro e se degradam em pouco tempo, apresentando rachaduras e fendas que podem se tornar abrigos para insetos.</p><p class=\"apoio\">Atualmente, o método tradicional de construção de casas descrito no texto tem sido resgatado e atualizado pela arquitetura bioclimática. Esta consiste em planejar habitações confortáveis adaptadas ao clima local a fim de proporcionar conforto térmico e acústico com o mínimo consumo de energia artificial.</p><p>Assinale a alternativa que associa corretamente uma patologia humana ao tipo de inseto hematófago que se abriga nas frestas das paredes dessas casas.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Dengue – <em>Aedes aegypti</em>",
+        "B": "Malária – <em>Anopheles</em> (mosquito prego)",
+        "C": "Febre Amarela – Mosca Tsé-Tsé",
+        "D": "Doença de Chagas – Triatoma (barbeiro)",
+        "E": "Leishmaniose – Flebótomo (mosquito-palha)"
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O <strong>barbeiro</strong> (<em>Triatoma</em>), inseto que se alimenta de sangue, esconde-se nas frestas das paredes de casas de pau a pique mal acabadas e transmite o protozoário da <strong>doença de Chagas</strong>. Alternativa <strong>D</strong>.</p><p>Dengue, malária e leishmaniose são de fato transmitidas por esses insetos, mas eles não se abrigam nas frestas das paredes de barro (A, B e E). E a mosca tsé-tsé transmite a doença do sono, na África, não a febre amarela (C).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "barbeiro",
+        "parasitoses"
+      ]
+    },
+    {
+      "numero": 47,
+      "materia": "Geografia",
+      "assunto": "Hidrografia",
+      "origem": {
+        "numeroOriginal": 47
+      },
+      "enunciado": "<p>As palafitas são casas suspensas construídas geralmente sobre estacas ou pilares de madeira em áreas alagadas, em margens de rios e de mangues.</p><p>Um dos principais motivos para a construção desse tipo de moradia é que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "altera definitivamente o curso natural dos rios para evitar cheias, alterando o ecossistema da região.",
+        "B": "oferece excelente isolamento térmico, eliminando totalmente a necessidade do uso de energia elétrica.",
+        "C": "viabiliza construções de casas em terrenos instáveis que não suportariam as fundações tradicionais no nível do chão.",
+        "D": "expõe constantemente as estacas de madeira à água, o que prejudica a sustentação da casa e exige a manutenção constante.",
+        "E": "elimina a necessidade de saneamento básico, pois os dejetos produzidos pelos moradores podem ser despejados diretamente na água."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Em áreas alagadas, de margens de rios e mangues, o solo é instável e não suporta fundações tradicionais. As estacas <strong>viabilizam a construção</strong> nesses terrenos. Alternativa <strong>C</strong>.</p><p>As palafitas não alteram o curso dos rios (A) nem eliminam o uso de energia (B). A exposição das estacas à água é uma desvantagem, não um motivo para construir (D). E despejar dejetos na água é um problema ambiental, não uma vantagem (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "palafitas"
+      ]
+    },
+    {
+      "numero": 48,
+      "materia": "Biologia",
+      "assunto": "Fisiologia vegetal",
+      "origem": {
+        "numeroOriginal": 48
+      },
+      "enunciado": "<p>O design biofílico (do grego <em>bíos</em>=vida e <em>philía=</em>amor/afeto) é uma tendência de integrar elementos da natureza na arquitetura moderna e no design de interiores. Uma das propostas dessa tendência é a utilização de jardins verticais naturais (com plantas vivas e irrigação), conhecidos como paredes verdes, no interior das habitações, otimizando o espaço e transformando a atmosfera do local.</p><p>A tendência, mencionada no texto, atua diretamente na qualidade do ar porque</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "a poeira e os ácaros, presentes nos ambientes domésticos, são totalmente eliminados.",
+        "B": "calor próprio é gerado durante a fotossíntese, mantendo o ambiente aquecido em dias frios.",
+        "C": "todos os ruídos externos da rua são bloqueados já que as plantas isolam perfeitamente o som.",
+        "D": "a umidade é liberada no ambiente, o que ajuda a aliviar problemas respiratórios em tempos secos.",
+        "E": "o gás oxigênio do ambiente é substituído por nitrogênio puro, tornando o ar mais denso e limpo."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>As plantas perdem água pela <strong>transpiração</strong> e liberam umidade no ambiente, o que ajuda a aliviar problemas respiratórios em tempos secos. Alternativa <strong>D</strong>.</p><p>As plantas não eliminam totalmente poeira e ácaros (A). A fotossíntese não aquece o ambiente (B). As plantas não isolam “perfeitamente” o som (C). E elas liberam oxigênio, não substituem o oxigênio por nitrogênio (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "transpiração",
+        "qualidade do ar"
+      ]
+    },
+    {
+      "numero": 49,
+      "materia": "Biologia",
+      "assunto": "Microbiologia",
+      "origem": {
+        "numeroOriginal": 49
+      },
+      "enunciado": "<p class=\"apoio\">Um material literalmente vivo e capaz de regenerar construções desgastadas foi desenvolvido por pesquisadores holandeses. Para preparar esse material, os cientistas misturaram concreto tradicional com lactato de cálcio e com esporos da bactéria <em>Bacillus pseudofirmus</em>. Essa mistura recebeu o nome de bioconcreto.</p><p class=\"apoio\">Nas construções feitas com esse material, quando a água entra pelas rachaduras, ela ativa as bactérias que consomem o lactato de cálcio e geram calcário, fechando as fissuras em três semanas e aumentando a vida útil da estrutura.</p><p class=\"fonte\">&lt;https://tinyurl.com/3zz7u57t&gt; Acesso em: 12.09.2026. Adaptado.</p><p>A partir da descrição dada no texto, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "a função das bactérias utilizadas é consumir o oxigênio preso no interior da massa de bioconcreto.",
+        "B": "o bioconcreto é feito misturando o concreto tradicional com esporos de fungos e com o nutriente lactato de cálcio.",
+        "C": "a umidade é o gatilho que “acorda” os esporos bacterianos dormentes, permitindo que retomem suas atividades metabólicas.",
+        "D": "a vantagem do uso do bioconcreto, em comparação ao concreto tradicional, é que ele reduz o tempo de construção.",
+        "E": "a principal característica do bioconcreto é possuir polímeros plásticos que eliminam as rachaduras expostas ao calor."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>O texto diz que, quando a água entra pelas rachaduras, ela “ativa as bactérias”. Os esporos estão dormentes, e a <strong>umidade é o gatilho</strong> que retoma o metabolismo. Alternativa <strong>C</strong>.</p><p>As bactérias consomem o lactato de cálcio, não o oxigênio (A). Os esporos são de bactéria, não de fungo (B). A vantagem é aumentar a vida útil da estrutura, não reduzir o tempo de construção (D). E o bioconcreto não tem polímeros plásticos (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "bactérias",
+        "bioconcreto"
+      ]
+    },
+    {
+      "numero": 50,
+      "materia": "Biologia",
+      "assunto": "Saúde e saneamento",
+      "origem": {
+        "numeroOriginal": 50
+      },
+      "enunciado": "<p>Assinale a alternativa em que a ação indicada associa-se às melhorias das funções de habitabilidade de uma moradia.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Instalar um sistema de automação residencial por comando de voz que elimina a necessidade de fiação elétrica na residência.",
+        "B": "Utilizar produtos de limpeza antimicrobianos em ambientes fechados para facilitar o desenvolvimento de bactérias resistentes a antibióticos.",
+        "C": "Usar exclusivamente materiais de acabamento importados, de alto padrão estético, que atuam reduzindo os níveis de estresse e depressão dos moradores.",
+        "D": "Reduzir a umidade excessiva e as infiltrações nas paredes para evitar a proliferação de mofo e o desenvolvimento de alergias e problemas respiratórios nos moradores.",
+        "E": "Manter ambientes permanentemente fechados, com pouca ventilação e iluminação para diminuir as chances de transmissão de infecções respiratórias, como a tuberculose e a Covid–19."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Umidade e infiltrações favorecem o <strong>mofo</strong>, que causa alergias e problemas respiratórios. Reduzi-las melhora a habitabilidade da moradia. Alternativa <strong>D</strong>.</p><p>Automação por voz não elimina a fiação (A). Bactérias resistentes são um problema, não uma melhoria (B). Material importado não é condição de habitabilidade (C). E ambientes fechados e mal ventilados favorecem a transmissão de doenças respiratórias (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "mofo",
+        "habitabilidade"
+      ]
+    }
+  ]
+}

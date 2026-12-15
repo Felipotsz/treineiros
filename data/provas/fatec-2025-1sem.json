@@ -1,0 +1,1299 @@
+{
+  "id": "fatec-2025-1sem",
+  "banca": "FATEC",
+  "ano": 2025,
+  "semestre": 1,
+  "titulo": "Vestibular FATEC, 1º semestre de 2025",
+  "fonte": "Centro Paula Souza",
+  "dataExame": "2025-01-12",
+  "duracaoMinutos": 300,
+  "questoes": [
+    {
+      "numero": 1,
+      "materia": "Português",
+      "assunto": "Classes de palavras",
+      "origem": {
+        "numeroOriginal": 1
+      },
+      "enunciado": "<p class=\"apoio\"><strong>Como a Finlândia se tornou o país mais sustentável do mundo</strong></p><p class=\"apoio\">A Finlândia, reconhecida por suas paisagens naturais intocadas e seu compromisso com a educação e o bem-estar social, agora se destaca como o país mais sustentável do mundo. Este título é o resultado de políticas conscientes e inovadoras que priorizam a sustentabilidade em diversos setores. Desde a gestão eficiente de resíduos até o investimento em energias renováveis, a Finlândia tem trilhado um caminho consistente em direção a um futuro verde, mostrando que é possível combinar crescimento econômico com responsabilidade ambiental.</p><p class=\"apoio\">O equilíbrio entre o desenvolvimento econômico e a proteção ecológica é evidente nas ações cotidianas da população finlandesa. A sociedade é encorajada a adotar uma postura sustentável em todas as atividades, desde o consumo consciente até a mobilidade urbana. As cidades finlandesas são planejadas para serem amigáveis ao meio ambiente, com investimentos em transporte público eficiente e rotas de ciclismo seguras, incentivando assim um estilo de vida sustentável entre os cidadãos.</p><p class=\"apoio\">A liderança finlandesa em sustentabilidade também se reflete em seu papel no cenário internacional. O país não apenas cumpre, mas supera frequentemente as metas globais para a redução de emissões e a preservação da biodiversidade. Suas práticas sustentáveis servem como modelo para outros países que buscam um caminho semelhante, provando que a Finlândia é um exemplo palpável de que a sustentabilidade e o progresso podem andar de mãos dadas.</p><p class=\"fonte\">Disponível em: https://imperiosolar.com.br/como-a-finlandia-se-tornou-o-pais-mais-sustentavel-do-mundo/. Acesso em: 10 dez. 2024.</p><p>Os dois elementos conectores enumerados no excerto a seguir são tipificados como <strong>“</strong>Este título é o resultado de políticas conscientes e inovadoras <strong>que¹ </strong>priorizam a sustentabilidade em diversos setores. Desde a gestão eficiente de resíduos até o investimento em energias renováveis, a Finlândia tem trilhado um caminho consistente em direção a um futuro verde, mostrando <strong>que²</strong> é possível combinar crescimento econômico com responsabilidade ambiental.”</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "1 e 2 são pronomes relativos.",
+        "B": "1 e 2 são conjunções integrantes.",
+        "C": "1 é pronome relativo e 2 é conjunção integrante.",
+        "D": "1 é conjunção integrante e 2 é pronome relativo.",
+        "E": "1 é conjunção subordinativa e 2 é pronome relativo."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>O primeiro “que” retoma “políticas conscientes e inovadoras” e pode ser trocado por “as quais”: é pronome relativo. O segundo “que” introduz uma oração que completa o verbo “mostrando” (mostrando isso: que é possível…): é conjunção integrante. Alternativa <strong>C</strong>.</p><p>Os dois não têm a mesma função (A, B). A ordem está invertida em (D). E o primeiro não é conjunção subordinativa, porque substitui um nome da oração anterior (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "pronome relativo",
+        "conjunção integrante"
+      ]
+    },
+    {
+      "numero": 2,
+      "materia": "Português",
+      "assunto": "Sintaxe",
+      "origem": {
+        "numeroOriginal": 2
+      },
+      "enunciado": "<p class=\"apoio\"><strong>Como a Finlândia se tornou o país mais sustentável do mundo</strong></p><p class=\"apoio\">A Finlândia, reconhecida por suas paisagens naturais intocadas e seu compromisso com a educação e o bem-estar social, agora se destaca como o país mais sustentável do mundo. Este título é o resultado de políticas conscientes e inovadoras que priorizam a sustentabilidade em diversos setores. Desde a gestão eficiente de resíduos até o investimento em energias renováveis, a Finlândia tem trilhado um caminho consistente em direção a um futuro verde, mostrando que é possível combinar crescimento econômico com responsabilidade ambiental.</p><p class=\"apoio\">O equilíbrio entre o desenvolvimento econômico e a proteção ecológica é evidente nas ações cotidianas da população finlandesa. A sociedade é encorajada a adotar uma postura sustentável em todas as atividades, desde o consumo consciente até a mobilidade urbana. As cidades finlandesas são planejadas para serem amigáveis ao meio ambiente, com investimentos em transporte público eficiente e rotas de ciclismo seguras, incentivando assim um estilo de vida sustentável entre os cidadãos.</p><p class=\"apoio\">A liderança finlandesa em sustentabilidade também se reflete em seu papel no cenário internacional. O país não apenas cumpre, mas supera frequentemente as metas globais para a redução de emissões e a preservação da biodiversidade. Suas práticas sustentáveis servem como modelo para outros países que buscam um caminho semelhante, provando que a Finlândia é um exemplo palpável de que a sustentabilidade e o progresso podem andar de mãos dadas.</p><p class=\"fonte\">Disponível em: https://imperiosolar.com.br/como-a-finlandia-se-tornou-o-pais-mais-sustentavel-do-mundo/. Acesso em: 10 dez. 2024.</p><p>“As cidades finlandesas são planejadas para serem amigáveis <strong>ao meio ambiente</strong>.”</p><p>A expressão destacada desempenha, no contexto discursivo em evidência, função sintática de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "adjunto adverbial.",
+        "B": "adjunto adnominal.",
+        "C": "agente da passiva.",
+        "D": "predicativo do sujeito.",
+        "E": "complemento nominal."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>“Ao meio ambiente” completa o sentido do adjetivo “amigáveis” (amigáveis a quê?) e vem com preposição: é complemento nominal. Alternativa <strong>E</strong>.</p><p>Não indica circunstância de lugar, tempo ou modo, como um adjunto adverbial (A), nem caracteriza um substantivo, como um adjunto adnominal (B). Não é agente da passiva, que viria com “por” e indicaria quem faz a ação (C). E o predicativo do sujeito é “amigáveis”, não a expressão destacada (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "complemento nominal"
+      ]
+    },
+    {
+      "numero": 3,
+      "materia": "Português",
+      "assunto": "Ortografia",
+      "origem": {
+        "numeroOriginal": 3
+      },
+      "enunciado": "<p class=\"apoio\"><strong>Como a Finlândia se tornou o país mais sustentável do mundo</strong></p><p class=\"apoio\">A Finlândia, reconhecida por suas paisagens naturais intocadas e seu compromisso com a educação e o bem-estar social, agora se destaca como o país mais sustentável do mundo. Este título é o resultado de políticas conscientes e inovadoras que priorizam a sustentabilidade em diversos setores. Desde a gestão eficiente de resíduos até o investimento em energias renováveis, a Finlândia tem trilhado um caminho consistente em direção a um futuro verde, mostrando que é possível combinar crescimento econômico com responsabilidade ambiental.</p><p class=\"apoio\">O equilíbrio entre o desenvolvimento econômico e a proteção ecológica é evidente nas ações cotidianas da população finlandesa. A sociedade é encorajada a adotar uma postura sustentável em todas as atividades, desde o consumo consciente até a mobilidade urbana. As cidades finlandesas são planejadas para serem amigáveis ao meio ambiente, com investimentos em transporte público eficiente e rotas de ciclismo seguras, incentivando assim um estilo de vida sustentável entre os cidadãos.</p><p class=\"apoio\">A liderança finlandesa em sustentabilidade também se reflete em seu papel no cenário internacional. O país não apenas cumpre, mas supera frequentemente as metas globais para a redução de emissões e a preservação da biodiversidade. Suas práticas sustentáveis servem como modelo para outros países que buscam um caminho semelhante, provando que a Finlândia é um exemplo palpável de que a sustentabilidade e o progresso podem andar de mãos dadas.</p><p class=\"fonte\">Disponível em: https://imperiosolar.com.br/como-a-finlandia-se-tornou-o-pais-mais-sustentavel-do-mundo/. Acesso em: 10 dez. 2024.</p><p>“A Finlândia, reconhecida por suas paisagens naturais intocadas e seu compromisso com a educação e o <strong>bem-estar</strong> social”.</p><p>Em analogia ao termo <strong>bem-estar</strong>, grafa-se corretamente, com hífen, o vocábulo realçado em:</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "A <strong>mini-saia</strong> surgiu em 1964.",
+        "B": "Ele é o <strong>manda-chuva</strong> da turma.",
+        "C": "<strong>Pé-de-moleque</strong> é feito com rapadura e amendoim.",
+        "D": "O <strong>arco-íris</strong> é um fenômeno óptico.",
+        "E": "O primeiro <strong>para-quedas</strong> foi criado pelo francês André-Jacques."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Pelo Acordo Ortográfico de 1990, “arco-íris” mantém o hífen, como “bem-estar”. Alternativa <strong>D</strong>.</p><p>As outras palavras perderam o hífen com o Acordo: “minissaia” (A), “mandachuva” (B), “pé de moleque” (C) e “paraquedas” (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "hífen",
+        "Acordo Ortográfico"
+      ]
+    },
+    {
+      "numero": 4,
+      "materia": "Português",
+      "assunto": "Sintaxe",
+      "origem": {
+        "numeroOriginal": 4
+      },
+      "enunciado": "<p class=\"apoio\"><strong>Como a Finlândia se tornou o país mais sustentável do mundo</strong></p><p class=\"apoio\">A Finlândia, reconhecida por suas paisagens naturais intocadas e seu compromisso com a educação e o bem-estar social, agora se destaca como o país mais sustentável do mundo. Este título é o resultado de políticas conscientes e inovadoras que priorizam a sustentabilidade em diversos setores. Desde a gestão eficiente de resíduos até o investimento em energias renováveis, a Finlândia tem trilhado um caminho consistente em direção a um futuro verde, mostrando que é possível combinar crescimento econômico com responsabilidade ambiental.</p><p class=\"apoio\">O equilíbrio entre o desenvolvimento econômico e a proteção ecológica é evidente nas ações cotidianas da população finlandesa. A sociedade é encorajada a adotar uma postura sustentável em todas as atividades, desde o consumo consciente até a mobilidade urbana. As cidades finlandesas são planejadas para serem amigáveis ao meio ambiente, com investimentos em transporte público eficiente e rotas de ciclismo seguras, incentivando assim um estilo de vida sustentável entre os cidadãos.</p><p class=\"apoio\">A liderança finlandesa em sustentabilidade também se reflete em seu papel no cenário internacional. O país não apenas cumpre, mas supera frequentemente as metas globais para a redução de emissões e a preservação da biodiversidade. Suas práticas sustentáveis servem como modelo para outros países que buscam um caminho semelhante, provando que a Finlândia é um exemplo palpável de que a sustentabilidade e o progresso podem andar de mãos dadas.</p><p class=\"fonte\">Disponível em: https://imperiosolar.com.br/como-a-finlandia-se-tornou-o-pais-mais-sustentavel-do-mundo/. Acesso em: 10 dez. 2024.</p><p>“Este título é o resultado de políticas <strong>conscientes</strong> e inovadoras [...]”</p><p>Apresenta a mesma função sintática da palavra <strong>consciente</strong> a expressão ou o termo ressaltado em:</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "“O equilíbrio entre o desenvolvimento econômico e a proteção ecológica é <strong>evidente</strong> [...]”",
+        "B": "“O país não apenas cumpre, mas supera frequentemente <strong>as </strong>metas globais [...]”",
+        "C": "“[...] que buscam um <strong>caminho </strong>semelhante [...]”",
+        "D": "“[...] provando que a Finlândia é um <strong>exemplo</strong> palpável [...]”",
+        "E": "“[...] a sustentabilidade e o progresso podem andar <strong>de </strong> <strong>mãos dadas</strong>.”"
+      },
+      "gabarito": "B",
+      "explicacao": "<p>“Conscientes” acompanha o substantivo “políticas” e o caracteriza: é adjunto adnominal. Em (B), o artigo “as” acompanha o substantivo “metas”, e artigos também são adjuntos adnominais. Alternativa <strong>B</strong>.</p><p>“Evidente” liga-se ao sujeito pelo verbo “é”: é predicativo do sujeito (A). “Caminho” é o núcleo do objeto direto de “buscam” (C). “Exemplo” é o núcleo do predicativo (D). E “de mãos dadas” indica o modo de “andar”: é adjunto adverbial (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "adjunto adnominal"
+      ]
+    },
+    {
+      "numero": 5,
+      "materia": "Português",
+      "assunto": "Verbos",
+      "origem": {
+        "numeroOriginal": 5
+      },
+      "enunciado": "<p class=\"apoio\"><strong>Como a Finlândia se tornou o país mais sustentável do mundo</strong></p><p class=\"apoio\">A Finlândia, reconhecida por suas paisagens naturais intocadas e seu compromisso com a educação e o bem-estar social, agora se destaca como o país mais sustentável do mundo. Este título é o resultado de políticas conscientes e inovadoras que priorizam a sustentabilidade em diversos setores. Desde a gestão eficiente de resíduos até o investimento em energias renováveis, a Finlândia tem trilhado um caminho consistente em direção a um futuro verde, mostrando que é possível combinar crescimento econômico com responsabilidade ambiental.</p><p class=\"apoio\">O equilíbrio entre o desenvolvimento econômico e a proteção ecológica é evidente nas ações cotidianas da população finlandesa. A sociedade é encorajada a adotar uma postura sustentável em todas as atividades, desde o consumo consciente até a mobilidade urbana. As cidades finlandesas são planejadas para serem amigáveis ao meio ambiente, com investimentos em transporte público eficiente e rotas de ciclismo seguras, incentivando assim um estilo de vida sustentável entre os cidadãos.</p><p class=\"apoio\">A liderança finlandesa em sustentabilidade também se reflete em seu papel no cenário internacional. O país não apenas cumpre, mas supera frequentemente as metas globais para a redução de emissões e a preservação da biodiversidade. Suas práticas sustentáveis servem como modelo para outros países que buscam um caminho semelhante, provando que a Finlândia é um exemplo palpável de que a sustentabilidade e o progresso podem andar de mãos dadas.</p><p class=\"fonte\">Disponível em: https://imperiosolar.com.br/como-a-finlandia-se-tornou-o-pais-mais-sustentavel-do-mundo/. Acesso em: 10 dez. 2024.</p><p>“[...] a Finlândia <strong>tem trilhado</strong> um caminho consistente em direção a um futuro verde”</p><p>Os elementos linguísticos demarcados formam juntos o tempo composto</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "pretérito perfeito do indicativo.",
+        "B": "pretérito perfeito do subjuntivo.",
+        "C": "futuro do presente do indicativo.",
+        "D": "pretérito mais-que-perfeito do indicativo.",
+        "E": "pretérito mais-que-perfeito do subjuntivo."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>“Tem trilhado” é o verbo auxiliar “ter” no presente do indicativo mais o particípio “trilhado”: é o pretérito perfeito composto do indicativo, que indica uma ação que começou no passado e continua até agora. Alternativa <strong>A</strong>.</p><p>O pretérito perfeito do subjuntivo seria “tenha trilhado” (B), o futuro do presente, “terá trilhado” (C), o mais-que-perfeito do indicativo, “tinha trilhado” (D), e o do subjuntivo, “tivesse trilhado” (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "tempo composto"
+      ]
+    },
+    {
+      "numero": 6,
+      "materia": "Matemática",
+      "assunto": "Progressões",
+      "origem": {
+        "numeroOriginal": 6
+      },
+      "enunciado": "<p>Considere uma progressão aritmética, em que o primeiro termo é 18, o último termo é 39 e a razão é 3. Desse modo, pode-se afirmar que o número de termos desta progressão é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "5.",
+        "B": "6.",
+        "C": "8.",
+        "D": "7.",
+        "E": "4."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Pelo termo geral da PA, aₙ = a₁ + (n − 1)·r: 39 = 18 + (n − 1)·3, então (n − 1)·3 = 21, n − 1 = 7 e n = 8. A PA é 18, 21, 24, 27, 30, 33, 36, 39. Alternativa <strong>C</strong>.</p><p>Com 5, 6, 7 ou 4 termos, o último termo seria 30, 33, 36 ou 27, e não 39 (A, B, D, E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "progressão aritmética"
+      ]
+    },
+    {
+      "numero": 7,
+      "materia": "Matemática",
+      "assunto": "Função exponencial",
+      "origem": {
+        "numeroOriginal": 7
+      },
+      "enunciado": "<p>Dada a equação abaixo, é correto afirmar que sua solução é um número que está entre:</p><p>\\[3^x \\cdot 3^2 + \\dfrac{3^x}{3} = 28\\]</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "4 e 6",
+        "B": "−5 e −3",
+        "C": "−8 e −6",
+        "D": "0 e 2",
+        "E": "7 e 10"
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Pondo \\(3^x\\) em evidência: \\(3^x\\left(9 + \\dfrac{1}{3}\\right) = 28\\), ou seja, \\(3^x \\cdot \\dfrac{28}{3} = 28\\). Então \\(3^x = 3\\) e x = 1, que está entre 0 e 2. Alternativa <strong>D</strong>.</p><p>Os outros intervalos não contêm a solução x = 1 (A, B, C, E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "equação exponencial"
+      ]
+    },
+    {
+      "numero": 8,
+      "materia": "Matemática",
+      "assunto": "Matrizes",
+      "origem": {
+        "numeroOriginal": 8
+      },
+      "enunciado": "<p>Dada a matriz A abaixo, e sabendo que é invertível, pois o determinante de A é diferente de zero, a soma dos termos b<sub>12</sub> e b<sub>22</sub> da matriz B, inversa da matriz A, é:</p><p>\\[A = \\begin{pmatrix} -1 & 4 \\\\ 0 & -2 \\end{pmatrix}\\]</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "\\(\\dfrac{1}{4}\\)",
+        "B": "\\(-\\dfrac{5}{2}\\)",
+        "C": "\\(\\dfrac{2}{3}\\)",
+        "D": "\\(-\\dfrac{4}{3}\\)",
+        "E": "\\(\\dfrac{5}{4}\\)"
+      },
+      "gabarito": "B",
+      "explicacao": "<p>det A = (−1)(−2) − 4·0 = 2. Pela fórmula da inversa de uma matriz 2 × 2 (abaixo), b₁₂ = −2 e b₂₂ = −1/2, e a soma é −5/2. Alternativa <strong>B</strong>.</p><p>\\[\\begin{aligned} B &= \\frac{1}{\\det A}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix} \\\\ &= \\frac{1}{2}\\begin{pmatrix} -2 & -4 \\\\ 0 & -1 \\end{pmatrix} \\\\ &= \\begin{pmatrix} -1 & -2 \\\\ 0 & -\\frac{1}{2} \\end{pmatrix} \\end{aligned}\\]</p><p>Os outros valores vêm de erros na inversa, como esquecer de trocar os sinais de b e c ou de dividir pelo determinante (A, C, D, E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "matriz inversa",
+        "determinante"
+      ]
+    },
+    {
+      "numero": 9,
+      "materia": "Matemática",
+      "assunto": "Inequações",
+      "origem": {
+        "numeroOriginal": 9
+      },
+      "enunciado": "<p>Determine o menor número inteiro que pertence à solução da inequação abaixo:</p><p>\\[\\dfrac{3(x-1)}{2} - \\dfrac{x+9}{5} - \\dfrac{1}{6} \\geq \\dfrac{x}{3} - \\dfrac{2(x+3)}{4}\\]</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "−2",
+        "B": "0",
+        "C": "3",
+        "D": "−1",
+        "E": "2"
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Multiplicando tudo por 60 (o MMC de 2, 5, 6, 3 e 4): 90(x − 1) − 12(x + 9) − 10 ≥ 20x − 30(x + 3). Fica 78x − 208 ≥ −10x − 90, então 88x ≥ 118 e x ≥ 1,34… O menor inteiro que satisfaz é 2. Alternativa <strong>E</strong>.</p><p>−2, 0 e −1 são menores que 1,34 e não satisfazem a inequação (A, B, D). O 3 satisfaz, mas não é o menor (C).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "inequação do 1º grau"
+      ]
+    },
+    {
+      "numero": 10,
+      "materia": "Matemática",
+      "assunto": "Matrizes",
+      "origem": {
+        "numeroOriginal": 10
+      },
+      "enunciado": "<p>A soma dos resultados dos determinantes das matrizes A e B dadas abaixo é:</p><p>\\[A = \\begin{bmatrix} -1 & 0 & 2 \\\\ 4 & 3 & 5 \\\\ 1 & 3 & 6 \\end{bmatrix}\\]</p><p>\\[B = \\begin{bmatrix} 4 & -1 & -2 \\\\ 5 & 0 & 2 \\\\ 1 & 2 & -5 \\end{bmatrix}\\]</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "−48",
+        "B": "22",
+        "C": "34",
+        "D": "−19",
+        "E": "25"
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Pela regra de Sarrus: det A = (−1)(3·6 − 5·3) − 0 + 2(4·3 − 3·1) = −3 + 18 = 15. det B = 4(0·(−5) − 2·2) − (−1)(5·(−5) − 2·1) + (−2)(5·2 − 0·1) = −16 − 27 − 20 = −63. Soma: 15 + (−63) = −48. Alternativa <strong>A</strong>.</p><p>Os outros valores vêm de erros de sinal nos produtos da regra de Sarrus (B, C, D, E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "determinante",
+        "regra de Sarrus"
+      ]
+    },
+    {
+      "numero": 11,
+      "materia": "Raciocínio lógico",
+      "assunto": "Lógica",
+      "origem": {
+        "numeroOriginal": 11
+      },
+      "enunciado": "<p>Considere a afirmação: “É falso que toda criança gosta de sorvete e brinca no parque”. Determine, dentre as alternativas, a única afirmação equivalente a esta.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Alguma criança não gosta de sorvete e não brinca no parque.",
+        "B": "Alguma criança não gosta de sorvete ou não brinca no parque.",
+        "C": "Toda criança gosta de sorvete ou brinca no parque.",
+        "D": "Toda criança gosta de sorvete e brinca no parque.",
+        "E": "Toda criança não gosta de sorvete e não brinca no parque."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>“É falso que toda criança gosta de sorvete e brinca no parque” é a negação de “toda criança (gosta de sorvete e brinca no parque)”. Negar “todo” dá “algum… não”, e negar “e” dá “ou” com as duas partes negadas: “alguma criança não gosta de sorvete ou não brinca no parque”. Alternativa <strong>B</strong>.</p><p>(A) troca o “ou” por “e”, exigindo que a mesma criança falhe nas duas coisas. (C), (D) e (E) mantêm o “toda”, que é justamente o que foi negado.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "negação"
+      ]
+    },
+    {
+      "numero": 12,
+      "materia": "Raciocínio lógico",
+      "assunto": "Sequências",
+      "origem": {
+        "numeroOriginal": 12
+      },
+      "enunciado": "<p>Em uma escola, os alunos estão desenvolvendo uma sequência de letras para decorar um mural na sala de matemática. Eles escolheram a palavra “LOGICA” para essa tarefa, devido à sua relação com o raciocínio lógico e matemático. A palavra é repetida continuamente, sem interrupções, para formar a sequência. Assinale qual será a 2025ª letra dessa sequência.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "G",
+        "B": "L",
+        "C": "O",
+        "D": "I",
+        "E": "C"
+      },
+      "gabarito": "A",
+      "explicacao": "<p>A palavra LOGICA tem 6 letras, que se repetem. 2025 ÷ 6 dá 337 voltas completas (2022 letras) e resto 3: a 2025ª letra é a 3ª da palavra, G. Alternativa <strong>A</strong>.</p><p>L, O, I e C seriam as letras de restos 1, 2, 4 e 5 (B, C, D, E).</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 13,
+      "materia": "Raciocínio lógico",
+      "assunto": "Operações e problemas",
+      "origem": {
+        "numeroOriginal": 13
+      },
+      "enunciado": "<p>Uma loja de brinquedos está organizando um quebra-cabeças retangular com dimensões de 84 cm de largura e 52 cm de altura em peças quadradas de maior tamanho possível, de modo que não sobre nenhum espaço e nenhuma peça precise ser cortada. Assinale a alternativa que corresponde ao número mínimo de peças quadradas que formam esse quebra-cabeça.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "16",
+        "B": "64",
+        "C": "128",
+        "D": "273",
+        "E": "546"
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O maior quadrado que divide 84 e 52 sem sobra tem lado igual ao MDC(84, 52) = 4 cm. Cabem 84 ÷ 4 = 21 peças na largura e 52 ÷ 4 = 13 na altura: 21 × 13 = 273 peças. Alternativa <strong>D</strong>.</p><p>16 é o quadrado do MDC, não o número de peças (A). 546 seria o dobro, com peças de lado menor (E), e 64 e 128 não saem da conta (B, C).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "MDC"
+      ]
+    },
+    {
+      "numero": 14,
+      "materia": "Raciocínio lógico",
+      "assunto": "Operações e problemas",
+      "origem": {
+        "numeroOriginal": 14
+      },
+      "enunciado": "<p>Maria tinha uma coleção de moedas raras. Ela deu um quinto de suas moedas a um amigo e, em seguida, vendeu metade das moedas restantes. Depois disso, ela perdeu 8 moedas e, em seguida, comprou 12 moedas. Finalmente, Maria doou metade de suas moedas a um museu e ficou com um total de 47 moedas. Determine quantas moedas Maria tinha inicialmente.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "95",
+        "B": "135",
+        "C": "215",
+        "D": "295",
+        "E": "225"
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Voltando do fim para o começo: ela ficou com 47 depois de doar metade, então tinha 94. Antes de comprar 12, tinha 82; antes de perder 8, 90. Esses 90 eram a metade que sobrou da venda, então antes tinha 180. E 180 eram 4/5 da coleção (depois de dar 1/5): 180 ÷ 4 × 5 = 225. Alternativa <strong>E</strong>.</p><p>Começando com 95, 135, 215 ou 295 moedas, as operações não terminam em 47 (A, B, C, D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "frações"
+      ]
+    },
+    {
+      "numero": 15,
+      "materia": "Raciocínio lógico",
+      "assunto": "Operações e problemas",
+      "origem": {
+        "numeroOriginal": 15
+      },
+      "enunciado": "<p>Alfredo tem três vezes a idade de Bernardo. Daqui a nove anos, Alfredo terá o dobro da idade de Bernardo. Calcule qual é a soma das idades de Alfredo e de Bernardo atualmente.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "14",
+        "B": "26",
+        "C": "36",
+        "D": "42",
+        "E": "48"
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Se Bernardo tem B anos, Alfredo tem 3B. Daqui a 9 anos: 3B + 9 = 2(B + 9), então 3B + 9 = 2B + 18 e B = 9. Alfredo tem 27, e a soma é 9 + 27 = 36. Alternativa <strong>C</strong>.</p><p>As outras somas não fecham as duas condições do problema (A, B, D, E). Por exemplo, 48 daria Bernardo com 12 e Alfredo com 36; daqui a 9 anos, 45 não é o dobro de 21.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "equações",
+        "idades"
+      ]
+    },
+    {
+      "numero": 16,
+      "materia": "História",
+      "assunto": "Baixa Idade Média",
+      "origem": {
+        "numeroOriginal": 16
+      },
+      "enunciado": "<p>A crise do século XIV é amplamente discutida na historiografia como um período de transição estrutural na Europa. Sobre as interpretações dessa crise, analise as afirmações abaixo e assinale a alternativa correta.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "A “teoria malthusiana da crise”, defendida por historiadores como David Herlihy, sugere que a superpopulação e a limitada produtividade agrícola foram as únicas responsáveis pela fome e pela mortalidade que caracterizaram o período.",
+        "B": "Os debates sobre a crise do século XIV também exploram as transformações econômicas e sociais desencadeadas pela valorização da mão de obra, mas divergem quanto à extensão dessas mudanças na estrutura feudal.",
+        "C": "A peste de 1347-1351 interrompeu completamente o ciclo de guerras da época, promovendo um período de trégua e reconstrução social em territórios como França e Inglaterra.",
+        "D": "As rebeliões camponesas da crise do século XIV, como a Revolta dos Jacqueries, têm sido amplamente interpretadas como movimentos exclusivamente locais e desconexos das mudanças estruturais maiores.",
+        "E": "O impacto da crise climática, frequentemente associado à “Pequena Idade do Gelo”, foi amplamente mitigado pelo uso de tecnologias agrícolas inovadoras, como a rotação de culturas trienal."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>Os historiadores concordam que a peste, ao matar boa parte da população, valorizou a mão de obra e mudou as relações entre senhores e camponeses, mas discutem quanto isso transformou de fato a estrutura feudal. Alternativa <strong>B</strong>.</p><p>A teoria malthusiana não diz que a superpopulação foi a única causa (A). A peste não acabou com as guerras: a Guerra dos Cem Anos continuou (C). As revoltas camponesas, como a Jacquerie, são lidas como ligadas à crise geral, não como fatos isolados (D). E a Pequena Idade do Gelo não foi neutralizada pela rotação trienal, que já existia antes (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "crise do século XIV",
+        "historiografia"
+      ]
+    },
+    {
+      "numero": 17,
+      "materia": "História",
+      "assunto": "Idade Moderna",
+      "origem": {
+        "numeroOriginal": 17
+      },
+      "enunciado": "<p>As reformas religiosas, incluindo a atuação da Inquisição, trouxeram desafios significativos à interpretação historiográfica das relações entre religião e poder no início da Idade Moderna. Sobre o papel da Inquisição nesse contexto, assinale a alternativa correta.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "A historiografia tradicional considera que a Inquisição agiu exclusivamente como um instrumento de repressão ao protestantismo, ignorando sua influência sobre práticas religiosas populares e dissidências internas no catolicismo.",
+        "B": "Pesquisadores como Carlo Ginzburg destacam que a Inquisição teve impacto nas práticas culturais de comunidades locais, transformando costumes tradicionais em heresias processáveis, mas sem alterar significativamente a cultura popular.",
+        "C": "A Inquisição Espanhola diferenciou-se das demais por seu foco exclusivo no combate ao judaísmo e ao islamismo, mantendo uma postura mais tolerante frente às reformas protestantes em território europeu.",
+        "D": "A partir da historiografia de Michel Foucault, a Inquisição pode ser vista como parte de um dispositivo maior de poder disciplinar, moldando subjetividades por meio de práticas de controle e vigilância.",
+        "E": "A Inquisição Romana, ao contrário da Espanhola, exerceu maior autonomia em relação ao papado, estabelecendo um sistema descentralizado de repressão às heresias na Europa."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Para Michel Foucault, o poder age vigiando, controlando e moldando o comportamento das pessoas. Lida assim, a Inquisição faz parte de um dispositivo de poder disciplinar, que molda subjetividades por meio do controle. Alternativa <strong>D</strong>.</p><p>A Inquisição não perseguiu só protestantes: atuou também contra práticas populares e dissidentes católicos, e isso é bem estudado (A). Carlo Ginzburg, em O queijo e os vermes, mostra justamente o impacto sobre a cultura popular (B). A Inquisição Espanhola também perseguiu protestantes (C). E a Inquisição Romana era centralizada e ligada ao papa (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Inquisição",
+        "Foucault",
+        "historiografia"
+      ]
+    },
+    {
+      "numero": 18,
+      "materia": "História",
+      "assunto": "Descolonização",
+      "origem": {
+        "numeroOriginal": 18
+      },
+      "enunciado": "<p>A descolonização asiática, especialmente nas décadas de 1940 e 1950, gerou debates historiográficos acerca das dinâmicas entre os movimentos nacionalistas locais e os interesses das potências globais. Sobre esse processo, marque a alternativa correta.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "O movimento pela independência da Índia baseou-se exclusivamente nos métodos pacíficos de desobediência civil, desconsiderando estratégias de resistência armada utilizadas por grupos como o Exército Nacional Indiano.",
+        "B": "A Conferência de Bandung, em 1955, consolidou uma visão unificada sobre os métodos de descolonização, eliminando tensões ideológicas entre os líderes asiáticos e africanos.",
+        "C": "A descolonização do Sudeste Asiático evidenciou um padrão de intervenção estrangeira, com os Estados Unidos apoiando, sem exceção, todos os processos de independência contra as potências coloniais europeias.",
+        "D": "A Revolução Chinesa de 1949 teve impacto limitado na descolonização asiática, já que a China evitou envolver-se em debates políticos sobre a libertação de seus vizinhos colonizados.",
+        "E": "Na historiografia recente, é enfatizado o papel das ideologias transnacionais, como o pan-asiatismo, na conexão entre os movimentos de libertação nacional, apesar das tensões internas entre os países asiáticos."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Estudos recentes destacam ideias que atravessavam fronteiras, como o pan-asiatismo, ligando movimentos de libertação de vários países, mesmo com rivalidades entre eles. Alternativa <strong>E</strong>.</p><p>A independência da Índia também teve luta armada, como a do Exército Nacional Indiano (A). A Conferência de Bandung não eliminou as divergências entre os países (B). Os Estados Unidos não apoiaram todas as independências: no Vietnã, apoiaram a França e depois intervieram (C). E a Revolução Chinesa de 1949 influenciou movimentos na região (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Ásia",
+        "historiografia"
+      ]
+    },
+    {
+      "numero": 19,
+      "materia": "História",
+      "assunto": "Independências na América",
+      "origem": {
+        "numeroOriginal": 19
+      },
+      "enunciado": "<p>A formação dos Estados nacionais nas Américas apresentou trajetórias distintas, marcadas por desafios relacionados às suas especificidades históricas, sociais e políticas. Enquanto nos Estados Unidos o federalismo emergiu como um modelo de integração territorial, na América Latina os processos de formação estatal foram permeados por conflitos étnicos, regionais e ideológicos. Inerente a estes fundamentos, pressupõe-se que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "o processo de independência nos países latino-americanos buscou, em sua maioria, reproduzir os modelos europeus absolutistas, sem incorporar ideias liberais ou republicanas oriundas das revoluções atlânticas.",
+        "B": "o federalismo nos Estados Unidos consolidou-se sem oposição interna significativa, sendo amplamente adotado como modelo uniforme pelos países latino-americanos durante suas formações estatais.",
+        "C": "a construção das identidades nacionais na América Latina enfrentou o desafio de integrar populações indígenas e afrodescendentes, tema frequentemente ignorado pela historiografia positivista tradicional.",
+        "D": "a Doutrina Monroe, embora apresentada como uma política de proteção às Américas contra recolonizações europeias, também esteve alinhada aos interesses expansionistas dos Estados Unidos na região.",
+        "E": "a independência do Haiti exerceu pouca ou nenhuma influência nos processos de emancipação dos países latino-americanos, devido ao isolamento político e econômico da nação haitiana."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Construir uma identidade nacional na América Latina exigiu lidar com populações indígenas e afrodescendentes, excluídas pelas elites, e a historiografia positivista tradicional, centrada em heróis e no Estado, deixou esse tema de lado. Alternativa <strong>C</strong>.</p><p>As independências latino-americanas se inspiraram em ideias liberais e republicanas (A). O federalismo americano enfrentou oposição interna, que chegou à Guerra de Secessão, e não foi copiado de modo uniforme (B). A afirmação sobre a Doutrina Monroe (D) é, em si, defendida por muitos historiadores, mas o gabarito oficial é a (C), que trata do tema central do enunciado: a formação das identidades nacionais. E a revolução haitiana assustou e influenciou as elites de toda a região (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Estados nacionais",
+        "identidade nacional"
+      ]
+    },
+    {
+      "numero": 20,
+      "materia": "História",
+      "assunto": "Brasil Colônia",
+      "origem": {
+        "numeroOriginal": 20
+      },
+      "enunciado": "<p>O bandeirismo foi um fenômeno complexo do período colonial brasileiro, exercendo papel central na interiorização do território, na captura de indígenas e na exploração de recursos naturais. A historiografia recente problematiza as práticas bandeirantes, destacando seus impactos ambíguos na economia, na política e nas relações interétnicas. Destarte, complementamos estas informações considerando que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "a relação entre os bandeirantes e as populações indígenas oscilou entre o uso de extrema violência e o estabelecimento de alianças temporárias, adaptadas às demandas locais de exploração econômica.",
+        "B": "os bandeirantes atuaram exclusivamente como exploradores de minas de ouro, sem desempenhar papéis relevantes na escravidão indígena ou na formação de redes de comércio.",
+        "C": "o bandeirismo contribuiu para a expansão territorial do Brasil colonial, mas teve impacto limitado na formação de redes econômicas permanentes, sendo principalmente uma atividade episódica.",
+        "D": "o bandeirismo foi um movimento autônomo, sem vínculos significativos com as políticas da Coroa portuguesa, e operava de forma independente das demandas metropolitanas.",
+        "E": "a atuação bandeirante se restringiu aos territórios paulista e mineiro, sem contribuir para a expansão das fronteiras coloniais em outras regiões do Brasil."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Os bandeirantes escravizaram e massacraram indígenas, mas também fizeram alianças com alguns grupos quando isso servia à exploração: a relação variava conforme o interesse. Alternativa <strong>A</strong>.</p><p>Eles caçavam indígenas para escravizar, não só procuravam ouro (B). Criaram caminhos e redes de comércio duradouros, como as monções (C). Muitas vezes agiam a serviço da Coroa, que os contratava (D). E foram até o Sul, o Centro-Oeste e o Nordeste (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "bandeirantes"
+      ]
+    },
+    {
+      "numero": 21,
+      "materia": "Geografia",
+      "assunto": "Blocos econômicos",
+      "origem": {
+        "numeroOriginal": 21
+      },
+      "enunciado": "<p class=\"apoio\">“O Governo da Argentina informou, nesta sexta-feira (29), que enviou carta aos países integrantes do Brics para manifestar que ‘não considera oportuno’ participar do grupo de nações emergentes. O Brics é formado por Brasil, Rússia, Índia, China e África do Sul. O documento foi assinado pelo presidente Javier Milei, que assumiu a Casa Rosada em 10 de dezembro.”</p><p class=\"fonte\">Disponível em: https://agenciabrasil.ebc.com.br/internacional/noticia/2023-12/milei-anuncia-que-argentina-nao-participara-do-brics&gt;. Acesso em: 23 nov. 2024.</p><p>O Brics, a partir de janeiro desse ano, teve a adesão de mais cinco membros, que agora também têm poderes consultivos e de tomada de decisões do bloco. Tais países já participaram da cúpula recentemente realizada na Rússia. Com exceção da Argentina, que não quis participar do bloco, como trata o texto acima, os novos cinco membros do Brics são:</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Colômbia, Peru, Chile, Paraguai e Uruguai.",
+        "B": "Alemanha, Itália, Canadá, Espanha e Portugal.",
+        "C": "Venezuela, Cuba, México, Nicarágua e Panamá.",
+        "D": "Egito, Etiópia, Arábia Saudita, Emirados Árabes Unidos e Irã.",
+        "E": "Costa do Marfim, Nigéria, Sudão do Sul, Indonésia e Timor Leste."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Em janeiro de 2024, entraram no Brics Egito, Etiópia, Irã e Emirados Árabes Unidos; a Arábia Saudita foi convidada e participa das reuniões, embora não tenha confirmado oficialmente a adesão. É a lista da alternativa (D). Alternativa <strong>D</strong>.</p><p>Nenhum país das listas (A), (B) e (C) entrou no grupo; a Alemanha, a Itália, o Canadá, a Espanha e Portugal, aliás, são países desenvolvidos ligados ao G7 e à União Europeia (B). Em (E), a Indonésia só entrou depois, em janeiro de 2025, a Nigéria passou a ser apenas país parceiro e os demais não fazem parte do grupo.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Brics",
+        "geopolítica"
+      ]
+    },
+    {
+      "numero": 22,
+      "materia": "Geografia",
+      "assunto": "Urbanização",
+      "origem": {
+        "numeroOriginal": 22
+      },
+      "enunciado": "<p class=\"apoio\">“As pequenas vilas e cidades se formaram muito cedo na história do Brasil. No entanto, a urbanização propriamente dita do território nacional aconteceu a partir da segunda metade do século XX, quando a parcela da população urbana ultrapassou a população rural. O processo de urbanização brasileiro tem algumas características em comum com outros países da América Latina e nações emergentes de um modo geral, ao mesmo tempo que apresenta particularidades importantes.”</p><p class=\"fonte\">Disponível em: https://brasilescola.uol.com.br/brasil/urbanizacao-no-brasil.htm. Acesso em: 22 nov. 2024.</p><p>A urbanização brasileira, como o texto acima relata, teve um grande aumento a partir da Década de 1950, e esse processo apresentou as seguintes características:</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Urbanização lenta, extremo planejamento, desconcentração espacial e coesão.",
+        "B": "Urbanização rápida e acelerada, ausência de planejamento, concentração espacial e polarização.",
+        "C": "Urbanização precoce e bastante organizada, planejamento espacial e meticuloso, concentração relativa.",
+        "D": "Urbanização organizada, planejamento organizacional, concentração distribuída pelo Estado e relativizada.",
+        "E": "Urbanização rápida em alguns locais, planejamento relativo, concentração com coesão, mas sem polarização."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>A urbanização brasileira foi rápida, concentrada em poucas metrópoles, sem planejamento (com favelas e periferias precárias) e polarizada, com grandes cidades atraindo população e investimentos. Alternativa <strong>B</strong>.</p><p>Ela não foi lenta, planejada ou desconcentrada (A, C, D). E a concentração gerou polarização, ao contrário do que diz (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "urbanização brasileira"
+      ]
+    },
+    {
+      "numero": 23,
+      "materia": "Geografia",
+      "assunto": "Meio ambiente",
+      "origem": {
+        "numeroOriginal": 23
+      },
+      "enunciado": "<p class=\"apoio\">“Única empresa da América Latina parceira da UNFCCC (Convenção-Quadro das Nações Unidas sobre Mudança do Clima), a Sabesp está participando da 29ª Conferência das Nações Unidas sobre Mudanças Climáticas (COP29) abordando soluções para saneamento e resiliência hídrica. A presença da Companhia visa fortalecer a agenda climática dos países em desenvolvimento e reafirmar seu compromisso com o futuro, com o foco em universalizar o acesso à água potável e ao saneamento básico até 2029, beneficiando milhões de pessoas no Estado de São Paulo. Realizada em Baku, no Azerbaijão, a COP29 vai até 22 de novembro.”</p><p class=\"fonte\">Disponível em: https://www.sabesp.com.br/a-sabesp/central-noticias/noticias/sabesp-leva-solucoes-para-saneamento-e-resiliencia-hidrica-a-cop29-13-11-2024. Acesso em: 23 nov. 2024.</p><p>O texto acima fala de uma iniciativa da Sabesp, sigla da Companhia de Saneamento Básico do Estado de São Paulo, empresa que atua na captação, tratamento e distribuição de água, e na coleta, tratamento e disposição final de esgotos em 366 municípios do estado mais rico do Brasil. O problema da falta de água potável é algo que vem assolando o mundo nos últimos anos e muitos países vêm criando soluções para enfrentá-lo. Conferências como a COP29 servem para</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "apenas orientar os países a como disciplinar o uso dos seus recursos naturais e não realizar de fato nenhuma ação concreta sobre como preservar o meio ambiente.",
+        "B": "discutir meios para a preservação ambiental, mas apenas de forma consultiva e sem definir regras claras, deixando que os países criem suas próprias metas ambientais.",
+        "C": "criar mecanismos para a distribuição igualitária dos recursos naturais, incluindo a água potável, de países que a possuem em abundância, como o Brasil, para países que não a possuem.",
+        "D": "impor regras bastante duras para os países que não atingir suas metas de preservação ambiental, inclusive com ameaça de intervenção militar das tropas da Organização das Nações Unidas (ONU).",
+        "E": "debater as mudanças climáticas, encontrar soluções para os problemas ambientais que afetam o planeta e negociar acordos, não só para a preservação das águas, mas também da natureza como um todo."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>As COPs reúnem os países da Convenção do Clima da ONU para debater as mudanças climáticas, buscar soluções e negociar acordos, como o Acordo de Paris (2015). Alternativa <strong>E</strong>.</p><p>As conferências fecham acordos com metas, não só orientam (A, B). Não distribuem recursos naturais entre países (C). E não há ameaça de intervenção militar da ONU contra quem descumpre metas (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "COP29",
+        "mudanças climáticas"
+      ]
+    },
+    {
+      "numero": 24,
+      "materia": "Geografia",
+      "assunto": "Conflitos territoriais",
+      "origem": {
+        "numeroOriginal": 24
+      },
+      "enunciado": "<p class=\"apoio\">“Já se passaram mil dias desde que os primeiros tanques russos cruzaram a fronteira da Ucrânia. No mesmo dia em que a guerra de agressão da Rússia superou essa marca, os ucranianos lançaram pela primeira vez mísseis de longa distância contra o país de Vladimir Putin. Esse tipo de armamento estava proibido de ser empregado pela Casa Branca, que somente agora liberou o uso para ataques a alvos em solo russo.”</p><p class=\"fonte\">Disponível em: https://www.gazetadopovo.com.br/vozes/leonardo-coutinho/guerra-na-ucrania-mil-dias-de-agressao/. Acesso em: 21 nov. 2024.</p><p>A Invasão da Ucrânia pela Rússia, que iniciou no dia 24 de fevereiro de 2022 e recentemente completou mil dias, foi o resultado de diferentes tensões iniciadas com a separação da Ucrânia da Rússia em 1991, com o fim da União Soviética, e desde 2014 ambos os países estão em conflito por uma região ao leste da Ucrânia de população de maioria étnica russa e uma região peninsular no Mar Negro que inclusive já foi anexada ao território russo. Tais regiões, respectivamente, tem o nome de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Kiev e Kursk.",
+        "B": "Lviv e Kharkiv.",
+        "C": "Donbas e Crimeia.",
+        "D": "Zaporizhzhya e Belgorod.",
+        "E": "Vuhledar e Rostov-on-Don."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Desde 2014, Rússia e Ucrânia disputam o Donbas, no leste ucraniano, de população em grande parte russa, e a Crimeia, península no Mar Negro anexada pela Rússia naquele ano. Alternativa <strong>C</strong>.</p><p>Kiev é a capital da Ucrânia e Kursk fica na Rússia (A). Lviv fica no oeste da Ucrânia e Kharkiv é uma cidade, não a região disputada (B). Zaporizhzhia é uma região ucraniana e Belgorod, uma cidade russa (D). Vuhledar é uma cidade do Donbas e Rostov-on-Don fica na Rússia (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Rússia",
+        "Ucrânia"
+      ]
+    },
+    {
+      "numero": 25,
+      "materia": "Geografia",
+      "assunto": "Trabalho e tecnologia",
+      "origem": {
+        "numeroOriginal": 25
+      },
+      "enunciado": "<p class=\"apoio\">“A inteligência artificial (IA) no mercado de trabalho é hoje a principal responsável por mudar os paradigmas em áreas como marketing, comunicação e educação. Um estudo da McKinsey (em inglês) traz alguns indícios do potencial revolucionário dessa tecnologia: entre 2030 e 2060, espera-se que metade das atividades sejam desempenhadas por algum tipo de software dotado de IA. Portanto, a inteligência artificial no mercado de trabalho tende a ganhar mais e mais espaço e, neste cenário, os seres humanos terão que se reinventar. Significa que os empregos acabarão e haverá uma crise sem precedentes? Provavelmente não, mas, como todo processo evolutivo, haverá um preço a ser pago. Enquanto algumas atividades tendem a minguar, outras deverão emergir.”</p><p class=\"fonte\">Disponível em: https://fia.com.br/blog/inteligencia-artificial-no-mercado-de-trabalho/. Acesso em: 25 nov. 2024.</p><p>Segundo o texto acima, nos próximos anos, a IA</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "vai complementar o trabalhador e facilitará sua atividade laboral, pois as tarefas a serem exercidas pelos trabalhadores deverão ser melhor realizadas.",
+        "B": "será um meio de fazer, nos próximos anos com que o trabalhador seja substituído completamente por máquinas e computadores no ambiente de trabalho.",
+        "C": "não será um meio capaz de substituir ou complementar o trabalhador e terá a mesma utilidade de um site de buscas na web, sem interferir diretamente no processo laboral.",
+        "D": "deverá ser um meio fundamental de complementar o trabalho humano, mas provavelmente no próximo século, pois a tecnologia está longe de estar evoluída a tal ponto de substituir um trabalhador.",
+        "E": "poderá até ser um meio capaz de realizar uma interação profissional com o trabalhador, no sentido de fazer com que o mesmo aumente sua produtividade de forma exponencial, mas ainda será uma tecnologia rudimentar e experimental nas próximas décadas."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>O texto diz que metade das atividades poderá ser feita por IA, mas que os empregos provavelmente não acabarão: algumas funções diminuem, outras surgem, e os trabalhadores terão que se reinventar. A ideia é de uma tecnologia que vai mudar e complementar o trabalho. Alternativa <strong>A</strong>.</p><p>O texto nega a substituição completa (B) e mostra que a IA vai mudar o trabalho, não ficar sem efeito (C). Ele fala de mudanças entre 2030 e 2060, não no próximo século (D), e não chama a tecnologia de rudimentar (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "inteligência artificial"
+      ]
+    },
+    {
+      "numero": 26,
+      "materia": "Física",
+      "assunto": "Termometria",
+      "origem": {
+        "numeroOriginal": 26
+      },
+      "enunciado": "<p>Nos Estados Unidos, uma criança está doente e sua mãe mede a temperatura. A temperatura registrada é de 95°F. Sabendo que a temperatura corporal normal em Celsius é aproximadamente 37°C, a temperatura da criança em graus Celsius é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "36°C, normal.",
+        "B": "37°C, normal.",
+        "C": "35°C, com hipotermia leve.",
+        "D": "38°C, febril.",
+        "E": "39°C, com febre alta."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Pela conversão \\(\\dfrac{T_C}{5} = \\dfrac{T_F - 32}{9}\\): \\(T_C = \\dfrac{5 \\cdot (95 - 32)}{9} = \\dfrac{5 \\cdot 63}{9} = 35\\) °C. Abaixo dos 37 °C normais, indica hipotermia leve. Alternativa <strong>C</strong>.</p><p>36 °C e 37 °C (A, B) seriam cerca de 96,8 °F e 98,6 °F. Febre (D, E) exigiria temperatura acima do normal, e 95 °F está abaixo.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "escalas termométricas"
+      ]
+    },
+    {
+      "numero": 27,
+      "materia": "Física",
+      "assunto": "Ondulatória",
+      "origem": {
+        "numeroOriginal": 27
+      },
+      "enunciado": "<p>Uma onda plana é gerada em um tanque de água e se propaga até encontrar um obstáculo com uma pequena abertura central. Após passar pela abertura, observa-se que a onda se espalha em diversas direções, formando um padrão circular. Esse fenômeno observado é um exemplo de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "reflexão.",
+        "B": "refração.",
+        "C": "interferência.",
+        "D": "difração.",
+        "E": "polarização."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Quando a onda passa por uma abertura pequena e se espalha em todas as direções do outro lado, contornando o obstáculo, acontece a difração. Alternativa <strong>D</strong>.</p><p>Reflexão é a onda voltar ao bater num obstáculo (A). Refração é a mudança de velocidade e direção ao mudar de meio (B). Interferência é a soma de duas ondas (C). E polarização é a filtragem da direção de vibração, que só ocorre em ondas transversais (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "difração"
+      ]
+    },
+    {
+      "numero": 28,
+      "materia": "Física",
+      "assunto": "Circuitos elétricos",
+      "origem": {
+        "numeroOriginal": 28
+      },
+      "enunciado": "<p>A indicação do amperímetro ideal no circuito apresentado abaixo é de 1 A. Determine o valor da resistência interna <strong>r</strong> do gerador.</p>[[fig:1]]",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2025-1sem/q28.webp",
+          "alt": "Circuito: um gerador de força eletromotriz E = 100 V em série com a resistência interna r. O circuito se divide em dois ramos em paralelo: no de cima, o resistor R1 = 60 Ω com um amperímetro A em série; no de baixo, o resistor R2 = 60 Ω."
+        }
+      ],
+      "alternativas": {
+        "A": "15 Ω",
+        "B": "20 Ω",
+        "C": "25 Ω",
+        "D": "30 Ω",
+        "E": "35 Ω"
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O amperímetro mostra 1 A em R₁ = 60 Ω, então a tensão nos dois ramos em paralelo é 60 × 1 = 60 V. Por R₂ = 60 Ω também passa 1 A, e a corrente total é 2 A. A resistência equivalente do paralelo é 30 Ω. Pela equação do gerador, E = i·(R + r): 100 = 2 × (30 + r), então r = 20 Ω. Alternativa <strong>B</strong>.</p><p>Com 15, 25, 30 ou 35 Ω, a corrente total não seria 2 A e o amperímetro não marcaria 1 A (A, C, D, E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "resistência interna",
+        "associação de resistores"
+      ]
+    },
+    {
+      "numero": 29,
+      "materia": "Física",
+      "assunto": "Eletromagnetismo",
+      "origem": {
+        "numeroOriginal": 29
+      },
+      "enunciado": "<p>Um solenoide compreende 20.000 espiras por metro. Sendo µ<sub>0</sub> = 4π × 10<sup>−7</sup> T × m/A, calcule a intensidade do vetor indução magnética originado na região central pela passagem da corrente i = 0,5 A.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "4π × 10<sup>−3 </sup>T",
+        "B": "6π × 10<sup>−3</sup> T",
+        "C": "8π × 10<sup>−3</sup> T",
+        "D": "10π × 10<sup>−3</sup> T",
+        "E": "10π × 10<sup>−2</sup> T"
+      },
+      "gabarito": "A",
+      "explicacao": "<p>No centro de um solenoide, B = µ₀·n·i = 4π × 10⁻⁷ × 20.000 × 0,5 = 4π × 10⁻⁷ × 10⁴ = 4π × 10⁻³ T. Alternativa <strong>A</strong>.</p><p>6π, 8π e 10π × 10⁻³ T sairiam com outro número de espiras ou outra corrente (B, C, D), e 10π × 10⁻² T erra também a potência de 10 (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "solenoide",
+        "campo magnético"
+      ]
+    },
+    {
+      "numero": 30,
+      "materia": "Física",
+      "assunto": "Dinâmica",
+      "origem": {
+        "numeroOriginal": 30
+      },
+      "enunciado": "<p>Um bloco de massa 10 kg é puxado por uma força F = 50 N, que faz um ângulo de 30° com a horizontal, sobre uma superfície plana e rugosa. O coeficiente de atrito cinético entre o bloco e a superfície é µ = 0,2.</p><p>Considere g = 10 m/s<sup>2</sup> e calcule o trabalho realizado pela força de atrito após o bloco percorrer uma distância de 5 m.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "−60 J",
+        "B": "−65 J",
+        "C": "−70 J",
+        "D": "−80 J",
+        "E": "−75 J"
+      },
+      "gabarito": "E",
+      "explicacao": "<p>A força puxa para cima com F·sen 30° = 50 × 0,5 = 25 N, então a normal é N = 100 − 25 = 75 N. O atrito é 0,2 × 75 = 15 N, contra o movimento. Trabalho: −15 × 5 = −75 J. Alternativa <strong>E</strong>.</p><p>−100 J seria o resultado esquecendo a componente vertical da força (normal = 100 N). Os outros valores não saem da conta (A, B, C, D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "atrito",
+        "trabalho"
+      ]
+    },
+    {
+      "numero": 31,
+      "materia": "Química",
+      "assunto": "Eletroquímica",
+      "origem": {
+        "numeroOriginal": 31
+      },
+      "enunciado": "<p>Uma célula galvânica é formada por eletrodos de zinco (Zn) e níquel (Ni), imersos em soluções aquosas de seus respectivos íons (Zn<sup>2+</sup> e Ni<sup>2+</sup>), ambas com concentração de 1,0 mol/L. A ponte salina conecta as soluções, e um fio metálico liga os eletrodos, permitindo a passagem de elétrons. Os potenciais padrão de redução são:</p><p><strong>Zn<sup>2+</sup> + 2e<sup>−</sup> → Zn, E° = − 0,76 V</strong></p><p><strong>Ni<sup>2+</sup> + 2e<sup>−</sup> → Ni, E° = − 0,25 V</strong></p><p>Assinale a alternativa que descreve corretamente o funcionamento dessa célula.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "A equação da reação global é Zn<sup>2+</sup> + Ni → Zn + Ni<sup>2+</sup>.",
+        "B": "O potencial padrão da célula é maior quando as concentrações de Zn<sup>2+</sup> e Ni<sup>2+</sup> são reduzidas a 0,5 mol/L.",
+        "C": "No circuito externo, os elétrons fluem do eletrodo com maior potencial de redução para o eletrodo com menor potencial de redução.",
+        "D": "Durante a operação, o eletrodo de níquel ganha massa e a solução de íons Ni<sup>2+</sup> diminui sua concentração.",
+        "E": "Os elétrons fluem do eletrodo de níquel para o eletrodo de zinco no circuito externo."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O níquel tem maior potencial de redução (−0,25 V contra −0,76 V), então os íons Ni²⁺ se reduzem e se depositam como níquel metálico: o eletrodo de níquel ganha massa e a concentração de Ni²⁺ diminui. O zinco se oxida. Alternativa <strong>D</strong>.</p><p>A reação global é Zn + Ni²⁺ → Zn²⁺ + Ni, o inverso de (A). Diminuir as concentrações não aumenta o potencial padrão, que é definido a 1 mol/L (B). Os elétrons vão do zinco (menor potencial de redução) para o níquel, o contrário de (C) e (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "pilha",
+        "potencial de redução"
+      ]
+    },
+    {
+      "numero": 32,
+      "materia": "Química",
+      "assunto": "Polímeros",
+      "origem": {
+        "numeroOriginal": 32
+      },
+      "enunciado": "<p>Considere um polímero amplamente utilizado devido à sua alta estabilidade térmica e resistência química, sendo aplicado na fabricação de isolantes elétricos e revestimentos antiaderentes, como no caso do Teflon. A estrutura de repetição desse polímero é descrita pela unidade monomérica:</p>[[fig:1]]<p>Sabendo que este polímero é formado por polimerização via mecanismo de adição de um monômero insaturado, com base na nomenclatura IUPAC, assinale a alternativa que apresenta o monômero utilizado para formar esse polímero.</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2025-1sem/q32.webp",
+          "alt": "Unidade de repetição entre colchetes com índice n: dois carbonos ligados entre si, cada um com dois átomos de flúor, um em cima e um embaixo (–CF2–CF2–)."
+        }
+      ],
+      "alternativas": {
+        "A": "1,1,2,2-tetrafluoroetano.",
+        "B": "Hexafluoropropeno.",
+        "C": "1,2-difluoroeteno.",
+        "D": "Pentafluoroetano.",
+        "E": "Tetrafluoroeteno."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Na polimerização por adição, a ligação dupla do monômero se abre para unir as unidades. A unidade –CF₂–CF₂– vem de CF₂=CF₂, o tetrafluoroeteno (o “eno” indica a ligação dupla). Alternativa <strong>E</strong>.</p><p>O tetrafluoroetano (A) e o pentafluoroetano (D) não têm ligação dupla, então não fazem polímero por adição. O hexafluoropropeno tem três carbonos (B). E o 1,2-difluoroeteno tem só dois flúor (C).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "teflon",
+        "polímero de adição"
+      ]
+    },
+    {
+      "numero": 33,
+      "materia": "Química",
+      "assunto": "Funções inorgânicas",
+      "origem": {
+        "numeroOriginal": 33
+      },
+      "enunciado": "<p>Mariana, acidentalmente, derramou vinagre sobre a bancada de mármore, o que provocou uma leve efervescência. Para resolver a situação, ela utilizou uma solução de soda cáustica, que tinha em casa, tomando as devidas precauções de segurança. A reação entre o ácido acético, presente no vinagre, e o hidróxido de sódio, componente da soda cáustica, resultou em uma reação química que neutralizou a acidez e interrompeu a efervescência observada.</p><p>Com base no contexto descrito, assinale a alternativa que apresenta corretamente os produtos formados nesta reação.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "H<sub>2</sub>O, CO<sub>2</sub>, NaCℓ.",
+        "B": "H<sub>2</sub>O, CH<sub>3</sub>COONa.",
+        "C": "H<sub>2</sub>, NaCℓ.",
+        "D": "H<sub>2</sub>O, Na<sub>2</sub>CO<sub>3</sub>.",
+        "E": "H<sub>2</sub>, CH<sub>3</sub>COONa."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>Ácido mais base dá sal e água: CH₃COOH + NaOH → CH₃COONa + H₂O. O sal formado é o acetato de sódio. Alternativa <strong>B</strong>.</p><p>Não há cloro na reação, então não se forma NaCℓ (A, C). O carbonato de sódio e o CO₂ precisariam de carbonato nos reagentes (A, D). E a neutralização forma água, não gás hidrogênio (C, E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "neutralização"
+      ]
+    },
+    {
+      "numero": 34,
+      "materia": "Química",
+      "assunto": "Estequiometria",
+      "origem": {
+        "numeroOriginal": 34
+      },
+      "enunciado": "<p>Em um experimento de laboratório, uma amostra de ferro metálico foi adicionada a uma solução concentrada de ácido clorídrico (HCℓ). A reação resultante é representada pela equação química não balanceada a seguir:</p><p><strong>Fe + HCℓ → FeCℓ<sub>2</sub> + H<sub>2</sub></strong></p><p>Assinale a alternativa que indica corretamente a quantidade de hidrogênio (H<sub>2</sub>) liberada, em gramas, quando 2 mols de ferro metálico reagem completamente com 4 mols de ácido clorídrico.</p><p><strong>Dado:</strong> Massa molar do H<sub>2</sub> = 2 g/mol.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "4 g.",
+        "B": "12 g.",
+        "C": "10 g.",
+        "D": "8 g.",
+        "E": "6 g."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Balanceada, a equação é Fe + 2 HCℓ → FeCℓ₂ + H₂. Com 2 mols de Fe e 4 mols de HCℓ (proporção exata de 1 para 2), formam-se 2 mols de H₂, que pesam 2 × 2 = 4 g. Alternativa <strong>A</strong>.</p><p>8 g corresponderiam a 4 mols de H₂, contando um mol por mol de HCℓ (D). 6, 10 e 12 g não saem da proporção da reação (B, C, E).</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 35,
+      "materia": "Química",
+      "assunto": "Funções orgânicas",
+      "origem": {
+        "numeroOriginal": 35
+      },
+      "enunciado": "<p>A alanina é um aminoácido que desempenha papéis cruciais no metabolismo humano. Ela é amplamente utilizada na síntese proteica, além de atuar como precursor na transaminação, um processo chave na formação de outros aminoácidos. A alanina também exerce um papel importante na homeostase glicêmica, sendo liberada durante o ciclo da glicose, onde participa da conversão de piruvato em glicose no fígado. Essa função é particularmente relevante na regulação dos níveis de açúcar no sangue, contribuindo para a manutenção da energia celular. Sua estrutura química é ilustrada a seguir:</p>[[fig:1]]<p>Com base na sua estrutura, identifique as funções orgânicas presentes na alanina e sua nomenclatura segundo as normas da IUPAC.</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2025-1sem/q35.webp",
+          "alt": "Fórmula estrutural da alanina, com a legenda ALANINA: um carbono central ligado a um grupo CH3 (H3C), a um grupo NH2 e a um grupo COOH (carbono com dupla ligação a um oxigênio e ligado a um OH)."
+        }
+      ],
+      "alternativas": {
+        "A": "Éster e álcool, 2-hidroxi-propano.",
+        "B": "Álcool e aldeído, 2-hidroxi-butano.",
+        "C": "Amina e ácido carboxílico, ácido 2-amino-propanoico.",
+        "D": "Cetona e ácido carboxílico, ácido 2-ceto-propanoico.",
+        "E": "Amida e álcool, 2-amino-etanol."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>A estrutura tem o grupo –NH₂ (amina) e o grupo –COOH (ácido carboxílico). A cadeia tem 3 carbonos, com o grupo amino no carbono 2: ácido 2-aminopropanoico. Alternativa <strong>C</strong>.</p><p>Não há éster, álcool, aldeído, cetona nem amida na molécula (A, B, D, E). O nome de (B) também erra o número de carbonos, e o de (E) descreve outra substância, o 2-aminoetanol.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "aminoácido",
+        "nomenclatura"
+      ]
+    },
+    {
+      "numero": 36,
+      "materia": "Biologia",
+      "assunto": "Ciclo do nitrogênio",
+      "origem": {
+        "numeroOriginal": 36
+      },
+      "enunciado": "<p>O nitrogênio é um elemento essencial para os seres vivos, presente em moléculas fundamentais como os aminoácidos (unidades das proteínas) e nas bases nitrogenadas, que compõem os ácidos nucleicos. Apesar de ser abundante na atmosfera, a maioria dos organismos não consegue utilizá-lo diretamente em sua forma gasosa (N<sub>2</sub>). Apenas algumas espécies de micro-organismos são capazes de capturar o nitrogênio atmosférico, convertê-lo em formas químicas assimiláveis pelos seres vivos e, posteriormente, devolvê-lo à atmosfera, completando o ciclo. Com base no ciclo do nitrogênio e no papel desempenhado por esses micro-organismos, assinale a alternativa correta.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "A fixação de nitrogênio é a retirada desse elemento da atmosfera, que se encontra em estado gasoso (N<sub>2</sub>), e sua incorporação ao solo na forma de amônia (NH<sub>3</sub>), por bactérias fixadoras.",
+        "B": "O processo de nitrificação converte nitrogênio gasoso (N<sub>2</sub>) diretamente em nitratos (NO<sub>3</sub>), por bactérias nitrificantes, que são absorvidos pelas plantas.",
+        "C": "A desnitrificação é o processo em que compostos de nitrogênio no solo como nitratos (NO<sub>3</sub>) e nitritos (NO<sub>2</sub>) são convertidos em amônia (NH<sub>3</sub>), retornando para a atmosfera.",
+        "D": "A amonificação é responsável pela conversão de nitrogênio gasoso (N<sub>2</sub>) em amônia (NH<sub>3</sub>), realizada diretamente pelas plantas.",
+        "E": "A fixação e conversão do nitrogênio (N<sub>2</sub>) em formas assimiláveis é realizada exclusivamente por bactérias presentes nas raízes das plantas leguminosas."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Na fixação, bactérias fixadoras (de vida livre ou nas raízes de leguminosas) retiram o N₂ do ar e o transformam em amônia (NH₃), que fica no solo. Alternativa <strong>A</strong>.</p><p>A nitrificação transforma amônia em nitrito e depois em nitrato, não N₂ em nitrato (B). A desnitrificação transforma nitratos em N₂, que volta para a atmosfera, não em amônia (C). A amonificação é a decomposição da matéria orgânica em amônia, feita por decompositores, não pelas plantas (D). E a fixação também é feita por bactérias livres e cianobactérias, não só nas leguminosas (E).</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 37,
+      "materia": "Biologia",
+      "assunto": "Genética",
+      "origem": {
+        "numeroOriginal": 37
+      },
+      "enunciado": "<p>Analise a situação a seguir: “João sofreu um acidente e precisa de uma transfusão de sangue. Seu tipo sanguíneo é <strong>A negativo (A–)</strong>. O hospital está analisando os estoques disponíveis para identificar os tipos de sangue compatíveis para a transfusão, considerando o sistema ABO e o fator Rh”. Assinale a opção que apresenta um tipo de sangue compatível para a transfusão em João.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "AB<sup>+</sup>",
+        "B": "O<sup>+</sup>",
+        "C": "A<sup>+</sup>",
+        "D": "O<sup>−</sup>",
+        "E": "B<sup>−</sup>"
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Quem é A negativo tem anticorpos anti-B e não pode receber sangue Rh positivo. Pode receber de A⁻ ou de O⁻: O⁻ não tem antígenos A, B nem Rh. Alternativa <strong>D</strong>.</p><p>AB⁺, O⁺ e A⁺ têm fator Rh positivo (A, B, C). E B⁻ tem antígeno B, que seria atacado pelos anticorpos anti-B de João (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "sistema ABO",
+        "fator Rh",
+        "transfusão"
+      ]
+    },
+    {
+      "numero": 38,
+      "materia": "Biologia",
+      "assunto": "Citologia",
+      "origem": {
+        "numeroOriginal": 38
+      },
+      "enunciado": "<p>A célula é a unidade estrutural e funcional dos seres vivos, sendo capaz de realizar todas as atividades essenciais à vida, como crescimento, desenvolvimento, reprodução e interação com o ambiente. Para isso, a célula obtém nutrientes e energia do meio externo, devolvendo produtos resultantes de seu metabolismo. Independentemente de ser eucariótica ou procariótica, toda célula possui três estruturas fundamentais. Assinale a alternativa que identifica corretamente essas estruturas básicas.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Parede celular, membrana plasmática e citoplasma.",
+        "B": "Citoplasma, núcleo e material genético.",
+        "C": "Parede celular, núcleo e citoplasma.",
+        "D": "Material genético, membrana plasmática e parede celular.",
+        "E": "Membrana plasmática, citoplasma e material genético."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Todas as células, procariontes ou eucariontes, têm membrana plasmática, citoplasma e material genético (DNA). Alternativa <strong>E</strong>.</p><p>A parede celular não existe em células animais (A, C, D). E o núcleo só existe nas eucariontes: nas bactérias, o DNA fica solto no citoplasma (B, C).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "estrutura celular"
+      ]
+    },
+    {
+      "numero": 39,
+      "materia": "Biologia",
+      "assunto": "Genética molecular",
+      "origem": {
+        "numeroOriginal": 39
+      },
+      "enunciado": "<p>O dogma central da biologia molecular descreve o fluxo de informações genéticas nas células. O esquema abaixo apresenta dois dos processos biológicos envolvidos nesse fluxo de informação. Assinale a alternativa que aponta corretamente os processos indicados nos números 1 e 2.</p><p>\\[\\text{DNA} \\xrightarrow{\\;1\\;} \\text{RNA} \\xrightarrow{\\;2\\;} \\text{PROTEÍNA}\\]</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "1. Replicação; 2. Tradução.",
+        "B": "1. Transcrição; 2. Tradução.",
+        "C": "1. Transcrição; 2. Replicação.",
+        "D": "1. Tradução; 2. Replicação.",
+        "E": "1. Tradução; 2. Transcrição."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>A passagem de DNA para RNA é a transcrição (1), e a de RNA para proteína é a tradução (2), feita nos ribossomos. Alternativa <strong>B</strong>.</p><p>Replicação é a cópia de DNA em DNA e não aparece no esquema (A, C, D). Em (E), os nomes estão trocados.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "dogma central",
+        "transcrição",
+        "tradução"
+      ]
+    },
+    {
+      "numero": 40,
+      "materia": "Biologia",
+      "assunto": "Origem da vida",
+      "origem": {
+        "numeroOriginal": 40
+      },
+      "enunciado": "<p>A pesquisa por vida fora do planeta Terra tem ganhado cada vez mais atenção. Se encontrarmos vida em outros planetas, além da incrível descoberta de que não estamos sozinhos no Universo, poderemos também responder a questões fundamentais sobre a origem da vida em nosso próprio planeta. Atualmente, existem diferentes teorias sobre como a vida surgiu na Terra. Uma delas explica como as primeiras formas de vida podem ter surgido a partir de moléculas simples presentes na Terra primitiva. Com o calor dos vulcões, descargas elétricas de raios e a radiação solar, gases presentes na Terra primitiva reagiram e formaram moléculas mais complexas, como aminoácidos e açúcares. Essas moléculas se acumularam nos oceanos, criando uma “sopa primordial”. Com o tempo, essas substâncias se uniram e formaram estruturas ainda mais organizadas, que deram origem aos primeiros organismos vivos.</p><p>A teoria descrita acima é definida como:</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Criacionista.",
+        "B": "Abiogênese.",
+        "C": "Evolução química.",
+        "D": "Biogênese.",
+        "E": "Panspermia."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>O texto descreve gases da Terra primitiva formando moléculas orgânicas com a energia de raios, vulcões e do Sol, acumuladas numa “sopa primordial” até surgirem os primeiros seres vivos: é a hipótese da evolução química (de Oparin e Haldane). Alternativa <strong>C</strong>.</p><p>O criacionismo atribui a vida a um criador (A). A abiogênese, ou geração espontânea, dizia que seres vivos surgiam da matéria sem vida já prontos, como larvas da carne podre (B). A biogênese diz que todo ser vivo vem de outro (D). E a panspermia diz que a vida veio do espaço (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "evolução química"
+      ]
+    },
+    {
+      "numero": 41,
+      "materia": "Inglês",
+      "assunto": "Coesão e referência",
+      "origem": {
+        "numeroOriginal": 41
+      },
+      "enunciado": "<p class=\"apoio\">In the “real” world of The Matrix, the year is sometime around 2199. At some point, humanity developed superintelligent machines that took over, and humanity now occupies a sunless, hypermachinised wasteland where the vast majority of human beings are being exploited on an almost unfathomable scale. Harvested for energy in endless fields, deracinated and kept in isolated pods, their only salvation is the fact that most of them are unaware of their situation, distracted as they are by a simulation called the Matrix. <strong>Although</strong> humanity now occupies a sunless, hypermachinized wasteland exploited on an unfathomable scale, the fact that most are unaware of their situation due to the Matrix simulation offers them a semblance of salvation.</p><p class=\"fonte\">Source: https://dellsystem.me/pdfs/SO427-matrix.pdf</p><p>No texto, a conjunção “Although” pode evidenciar a ideia de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Alternância.",
+        "B": "Comparação.",
+        "C": "Adição.",
+        "D": "Concessão.",
+        "E": "Equivalência."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>“Although” significa “embora”: a frase admite um fato (a humanidade vive num deserto explorada pelas máquinas) que não impede o outro (a simulação oferece uma aparência de salvação). É uma concessão. Alternativa <strong>D</strong>.</p><p>Alternância seria “either… or” (A), comparação, “like” ou “as” (B), adição, “and” ou “moreover” (C), e equivalência, “that is” (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "conjunções"
+      ]
+    },
+    {
+      "numero": 42,
+      "materia": "Inglês",
+      "assunto": "Verbos",
+      "origem": {
+        "numeroOriginal": 42
+      },
+      "enunciado": "<p>Leia o texto:</p><p class=\"apoio\">First, I wake up. Then, I get dressed. I walk to school. I do not ride a bike. I do not ride the bus. I like to go to school. It rains. I do not like rain. I eat lunch. I eat a sandwich and an apple.</p><p class=\"apoio\">I play outside. I like to play. I read a book. I like to read books. I walk home. I do not like walking home. My mother cooks soup for dinner. The soup is hot. After dinner, my mother says:<strong> turn off the lights before sleeping and brush your teeth carefully! </strong>Then, I lie down and close my eyes, waiting for sleep to come.</p><p class=\"fonte\">Source: https://lingua.com/pt/ingles/leitura/my-day/ (adaptado)</p><p>Analisando o texto, assinale a alternativa que apresenta a sentença no imperativo.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "First, I wake up.",
+        "B": "Then, I get dressed.",
+        "C": "I do not ride the bus.",
+        "D": "I eat a sandwich and an apple.",
+        "E": "Brush your teeth carefully."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>“Brush your teeth carefully!” dá uma ordem, com o verbo no começo e sem sujeito: é o imperativo. É uma das frases da fala da mãe no texto. Alternativa <strong>E</strong>.</p><p>As outras frases têm o sujeito “I” e contam o que a pessoa faz: estão no presente simples (A, B, C, D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "imperativo"
+      ]
+    },
+    {
+      "numero": 43,
+      "materia": "Inglês",
+      "assunto": "Preposições",
+      "origem": {
+        "numeroOriginal": 43
+      },
+      "enunciado": "<p>Considerando os usos das preposições “in”, “on” e “at”, assinale a alternativa correta.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "I saw the weather forecast at this morning’s paper.",
+        "B": "In 2009, Grímsey became part of the municipality of Akureyri.",
+        "C": "I have an appointment in Tuesday.",
+        "D": "I arrive on 7:30 every morning.",
+        "E": "She is living on Brazil."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>Com anos, usa-se “in”: “In 2009, Grímsey became part of the municipality of Akureyri”. Alternativa <strong>B</strong>.</p><p>O certo seria “in this morning’s paper” (A), “on Tuesday”, com dias da semana (C), “at 7:30”, com horas (D), e “in Brazil”, com países (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "in, on, at"
+      ]
+    },
+    {
+      "numero": 44,
+      "materia": "Inglês",
+      "assunto": "Interpretação de texto",
+      "origem": {
+        "numeroOriginal": 44
+      },
+      "enunciado": "<p class=\"apoio\">The new careers of the 21st century are turbulent compared to the ideal corporate climb of the 1950s. Owing to the greater presence of women in the workforce, diminished job security, and increased focus on psychological aspects of success, many workers have moved onto non-traditional career paths. The new careers involve changing organizations, lateral rather than vertical moves, and often include interruptions in employment. The expectation is that employees will manage their own careers, choosing to work for companies that provide opportunities to meet their objectives. Organizations need to embrace the realities of 21st century careers and recognize the importance of programs and policies that enable the careers of their employees. Career-enabling programs address time-control issues (e.g., part-time options, job sharing, flextime, telecommuting, and leaves) as well as knowledge and skill development (e.g., training, job rotation, tuition remission, mentoring). Such programs help employees meet both career and life goals and will promote the long-term success of the organization.</p><p class=\"fonte\">Source: https://www.researchgate.net/publication/247479383_Enabling_the_new_careers_of_the_21st_century</p><p>De acordo com o texto, as empresas devem</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "fornecer informações necessárias aos funcionários sobre as profissões da década de 1950.",
+        "B": "atender as necessidades pessoais dos funcionários independentemente das demandas da empresa.",
+        "C": "aceitar as realidades das carreiras do século XXI e reconhecer a importância de programas e de políticas que facilitem as carreiras de seus colaboradores.",
+        "D": "reforçar que nas profissões do século XXI a mulher tem papel coadjuvante na execução de profissões mais modernas.",
+        "E": "treinar constantemente seus colaboradores para que estejam aptos a suportar as exigências das empresas modernas que precisam sempre de funcionários disponíveis em tempo integral."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>O texto diz: “Organizations need to embrace the realities of 21st century careers and recognize the importance of programs and policies that enable the careers of their employees”, o que a alternativa traduz. Alternativa <strong>C</strong>.</p><p>O texto cita os anos 1950 só como comparação (A). Fala em atender às metas de carreira e de vida dos funcionários, mas em benefício também da empresa (B). Cita a presença maior das mulheres como causa das mudanças, não como papel secundário (D). E defende opções como meio período e trabalho remoto, não disponibilidade integral (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "carreiras"
+      ]
+    },
+    {
+      "numero": 45,
+      "materia": "Inglês",
+      "assunto": "Vocabulário",
+      "origem": {
+        "numeroOriginal": 45
+      },
+      "enunciado": "<p>Leia a notícia:</p>[[fig:1]]<p class=\"fonte\">Source: https://www.latimes.com/local/la-todays-paper-20150803-htmlstory.html</p><p>Na manchete: “Heat, drought-parched brush fuel ferocious fire”, a palavra “drought” pode apresentar como sinônimo a palavra</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2025-1sem/q45.webp",
+          "alt": "Capa do jornal Los Angeles Times de segunda-feira, 3 de agosto de 2015. A foto mostra um bombeiro de capacete rosa disparando um sinalizador sobre um mato seco em chamas, com fumaça e árvores ao fundo. Embaixo, a manchete: “Heat, drought-parched brush fuel ferocious fire”. Ao lado, outra notícia: “Climate plan tests familiar battle lines”."
+        }
+      ],
+      "alternativas": {
+        "A": "“Dry”, por apresentar que a vegetação está seca e isso aumenta o foco do fogo.",
+        "B": "“Flood”, por apresentar que as árvores estão repletas de chamas por causa do fogo.",
+        "C": "“Drencher”, por demonstrar que na época de calor o incêndio é inevitável.",
+        "D": "“Torrent”, por informar que no contexto de incêndio as árvores queimam com mais facilidade.",
+        "E": "“Wetness”, por esclarecer que a ação do fogo deixa a vegetação desidratada."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>“Drought” é seca, falta prolongada de chuva; “drought-parched brush” é o mato ressecado pela seca. Entre as opções, a palavra de sentido mais próximo é “dry” (seco), e a justificativa é correta: vegetação seca pega fogo mais fácil. Alternativa <strong>A</strong>.</p><p>“Flood” (enchente), “drencher” (aguaceiro), “torrent” (torrente) e “wetness” (umidade) têm sentido oposto ao de seca (B, C, D, E).</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 46,
+      "materia": "História",
+      "assunto": "Período napoleônico",
+      "origem": {
+        "numeroOriginal": 46
+      },
+      "enunciado": "<p class=\"apoio\"><strong>Injustiça e desigualdade: O forte impacto social da obra <em>Os Miseráveis</em></strong></p><p class=\"apoio\">Em 3 de abril de 1862, uma das maiores obras do século 19 foi publicada, intitulada como <em>Os Miseráveis, </em>do escritor Victor Hugo.</p><p class=\"apoio\">A história se passa no início do século 19 e conta a trajetória de Jean Valjean, um rapaz que é preso após roubar um pão para alimentar sua família. Ao sair da prisão, passa a morar nas ruas, até que encontra um padre que o ajuda a reconstruir sua vida. A obra conta, simultaneamente, a história de Fantine, uma mãe solteira que, para sustentar sua filha Cosette, começa a se prostituir.</p><p class=\"apoio\">Considerado pela crítica como um dos maiores<em> best-sellers</em> dos últimos séculos, <em>Os Miseráveis </em>chegou a vender mais de 7 mil cópias nas primeiras 24 horas após seu lançamento. Traduzido para diversas línguas, a obra ganhou uma adaptação para os cinemas, em 2012, e virou um musical da Broadway.</p><p class=\"fonte\">Disponível em: https://aventurasnahistoria.com.br/noticias/vitrine/historia-importancia-historica-de-os-miseraveis.phtml. Acesso em: 11.dez.2024.</p><p>Ativista pelos direitos humanos, Victor Hugo, em <em>Os Miseráveis,</em> abordou uma trama que denuncia a miserabilidade e a desigualdade social, além do registro de questões históricas, como a Batalha de Waterloo, conflito que marcou</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "o fim do Período Napoleônico.",
+        "B": "o início da Revolução Francesa.",
+        "C": "o início da Guerra dos Cem Anos.",
+        "D": "o fim da Segunda Guerra Mundial.",
+        "E": "o início da Primeira Guerra Mundial."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Na Batalha de Waterloo, em 1815, Napoleão foi derrotado por britânicos e prussianos e logo depois exilado, o que encerrou o período napoleônico. Alternativa <strong>A</strong>.</p><p>A Revolução Francesa começou em 1789 (B), a Guerra dos Cem Anos, em 1337 (C), a Primeira Guerra Mundial, em 1914 (E), e a Segunda terminou em 1945 (D): nenhuma tem relação com Waterloo.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "literatura"
+      ]
+    },
+    {
+      "numero": 47,
+      "materia": "Biologia",
+      "assunto": "Microbiologia",
+      "origem": {
+        "numeroOriginal": 47
+      },
+      "enunciado": "<p class=\"apoio\"><strong>Fiocruz mantém alerta para alta de casos graves de covid-19</strong></p><p class=\"apoio\">O novo Boletim InfoGripe desta semana destaca que os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 crescem e se ampliam no país. A atualização mostra aumento dos casos de SRAG associado à covid-19 no Distrito Federal, Goiás, Rio de Janeiro, Mato Grosso do Sul e São Paulo. Os estados de Minas Gerais e Paraná também apresentam leve aumento de casos SRAG em idosos, provavelmente associado à covid-19. Os dados foram divulgados pela Fundação Oswaldo Cruz (Fiocruz) nesta quinta-feira (19).</p><p class=\"apoio\">A manutenção do aumento dos casos de SRAG em crianças e adolescentes de até 14 anos de idade, em muitos estados da região Centro-Sul e em alguns estados do Norte-Nordeste, está associada ao rinovírus. No entanto, já é possível observar sinais de desaceleração no crescimento de SRAG pela doença em alguns desses estados e até mesmo a queda das hospitalizações por rinovírus em outras regiões do país.</p><p class=\"fonte\">Disponível em: https://agenciabrasil.ebc.com.br/saude/noticia/2024-09/fiocruz-mantem-alerta-para-alta-casos-graves-covid-19. Acesso em: 12.dez.2024</p><p>Vírus, a exemplo do rinovírus, são parasitas intracelulares microscópicos e obrigatórios causadores de muitas doenças, como a gripe, o resfriado, e a covid-19. Logo, aponte, dentre os itens a seguir, aquele em que há apenas características dos vírus.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Apresentam célula, mas não metabolismo próprio.",
+        "B": "São seres unicelulares, ou seja, apresentam apenas membrana plasmática.",
+        "C": "São acelulares, isto é, não apresentam célula, tampouco metabolismo próprio.",
+        "D": "Por possuírem estrutura simples, os vírus não possuem formas diversificadas.",
+        "E": "São seres pluricelulares, apresentando membrana plasmática, citoplasma e organelas."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Os vírus são acelulares (não têm células) e não têm metabolismo próprio: só se reproduzem dentro de células de outros seres, por isso são parasitas intracelulares obrigatórios. Alternativa <strong>C</strong>.</p><p>Os vírus não têm célula (A, B, E) nem membrana plasmática, citoplasma e organelas próprias (B, E). E eles têm formas variadas: esféricas, helicoidais, de bastão ou com “cauda”, como os bacteriófagos (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "vírus"
+      ]
+    },
+    {
+      "numero": 48,
+      "materia": "Geografia",
+      "assunto": "Espaço urbano",
+      "origem": {
+        "numeroOriginal": 48
+      },
+      "enunciado": "<p class=\"apoio\"><strong>Explorando a especulação imobiliária e seu impacto nas cidades</strong></p><p class=\"apoio\">A especulação imobiliária pode ser entendida como o processo em que os custos de melhorias em uma área específica são compartilhados por todos, enquanto os lucros resultantes dessas melhorias são apropriados por investidores privados.</p><p class=\"apoio\">Em outras palavras, é quando investidores ganham dinheiro com a valorização de um local após melhorias públicas ou privadas, enquanto a comunidade em geral arca com os custos dessas melhorias.</p><p class=\"apoio\">Mas o que isso quer dizer? Basicamente, que o dinheiro público é usado para melhorar uma área, mas o lucro gerado por essas melhorias beneficia apenas algumas pessoas.</p><p class=\"apoio\">A especulação imobiliária geralmente é caracterizada pelo desenvolvimento da infraestrutura, por meio da construção de metrôs, da criação de mais parques ou de outros aprimoramentos no bairro, por exemplo.</p><p class=\"apoio\">O especulador é o proprietário do imóvel que faz uma aposta na valorização que pode acontecer naquela região, graças aos investimentos públicos na infraestrutura. E, por causa disso, ele será beneficiado.</p><p class=\"fonte\">Disponível em: https://www.politize.com.br/especulacao-imobiliaria/. Acesso em: 12.dez.2024.</p><p>A Geografia Humana é a área da Geografia que estuda a relação entre a sociedade e o espaço, considerando aspectos socioeconômicos, políticos e culturais. Assim sendo, marque a alternativa a qual traz um conceito ligado ao eixo temático do texto em evidência.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Simbiose.",
+        "B": "Gentrificação.",
+        "C": "Hirsutismo.",
+        "D": "Homeostase.",
+        "E": "Evolucionismo."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>Quando um bairro recebe melhorias e se valoriza, sobem os aluguéis e os preços, e os moradores mais pobres acabam saindo, substituídos por gente de renda maior. Esse processo, ligado à especulação imobiliária, é a gentrificação. Alternativa <strong>B</strong>.</p><p>Simbiose é uma relação entre seres vivos (A), hirsutismo é excesso de pelos (C), homeostase é o equilíbrio interno do organismo (D) e evolucionismo é uma teoria sobre a evolução das espécies ou das sociedades (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "especulação imobiliária",
+        "gentrificação"
+      ]
+    },
+    {
+      "numero": 49,
+      "materia": "Filosofia",
+      "assunto": "Pré-socráticos",
+      "origem": {
+        "numeroOriginal": 49
+      },
+      "enunciado": "<p class=\"apoio\"><strong>O Teorema de Tales </strong></p><p class=\"apoio\">O Teorema de Tales refere-se à relação proporcional que existe entre retas paralelas e transversais. Essa propriedade matemática foi desenvolvida pelo grego Tales de Mileto, em aproximadamente 650 a.C, a partir de observações da sombra de uma pirâmide.</p><p class=\"apoio\">Tales de Mileto acumulou importantes títulos, entre eles: o “Pai da Geometria Descritiva”, o “Primeiro Matemático”. Devido às suas contribuições, principalmente nas áreas da geometria, ele era um homem muito respeitado.</p><p class=\"fonte\">Disponível em: https://www.educamaisbrasil.com.br/enem/matematica/teorema-de-tales. Acesso em: 12.dez.2024.</p><p>Tales de Mileto ganhou bastante notoriedade na Matemática. No entanto, é um estudioso muito respeitado também no campo da</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Física, uma vez que deixou contribuições na área da Eletrostática e da Eletrodinâmica Clássica.",
+        "B": "Literatura, tendo contribuído efetivamente para estéticas literárias como o Classicismo e o Parnasianismo.",
+        "C": "Arte, já que idealizou importantes manifestações artísticas do mundo grego, as quais influenciaram diversas civilizações posteriores.",
+        "D": "Química analítica, deixando um legado fundamental em diversas indústrias, como a farmacêutica, a alimentícia, a ambiental e a petroquímica.",
+        "E": "Filosofia, pois, dentre outras contribuições, buscou respostas racionais para os fenômenos da natureza e para as razões da existência."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Tales de Mileto é considerado o primeiro filósofo do Ocidente: procurou explicar a natureza pela razão, e não pelos mitos, e propôs que a água seria o princípio (arché) de todas as coisas. Alternativa <strong>E</strong>.</p><p>Eletrostática e eletrodinâmica clássicas se desenvolveram entre os séculos XVIII e XIX, embora se atribuam a Tales observações sobre o âmbar atritado (A). Classicismo e Parnasianismo são estilos literários muito posteriores (B). Ele não é conhecido como idealizador de manifestações artísticas (C). E a química analítica é uma ciência moderna (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "Tales de Mileto"
+      ]
+    },
+    {
+      "numero": 50,
+      "materia": "Português",
+      "assunto": "Literatura",
+      "origem": {
+        "numeroOriginal": 50
+      },
+      "enunciado": "<p class=\"apoio\"><strong>O HOMEM</strong></p><p class=\"apoio\">O sertanejo é, antes de tudo, um forte. Não tem o raquitismo exaustivo dos mestiços neurastênicos do litoral. A sua aparência, entretanto, ao primeiro lance de vista, revela o contrário. Falta-lhe a plástica impecável, o desempeno, a estrutura corretíssima das organizações atléticas.</p><p class=\"apoio\">É desgracioso, desengonçado, torto. Hércules-Quasímodo, reflete no aspecto a fealdade típica dos fracos. O andar sem firmeza, sem aprumo, quase gingante e sinuoso, aparenta a translação de membros desarticulados. Agrava-o a postura normalmente abatida, num manifestar de displicência que lhe dá um caráter de humildade deprimente. A pé, quando parado, recosta-se invariavelmente ao primeiro umbral ou parede que encontra; a cavalo, se sofreia o animal para trocar duas palavras com um conhecido, cai logo sobre um dos estribos, descansando sobre a espenda da sela. Caminhando, mesmo a passo rápido, não traça trajetória retilínea e firme. Avança celeremente, num bambolear característico, de que parecem ser o traço geométrico os meandros das trilhas sertanejas. (...)</p><p class=\"apoio\">É o homem permanentemente fatigado.</p><p class=\"fonte\"><em>Os Sertões</em>. Rio de Janeiro: Ediouro, 2003. CUNHA, Euclides.</p><p><em>Os Sertões</em> é um clássico da literatura pré-modernista que narra os acontecimentos sangrentos da</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Inconfidência Mineira, liderada por Tiradentes.",
+        "B": "Greve dos Jangadeiros, liderada por Dragão do Mar.",
+        "C": "Guerra de Canudos, liderada por Antônio Conselheiro.",
+        "D": "Guerra dos Emboabas, liderada por Manuel Nunes Viana.",
+        "E": "Revolução Farroupilha, liderada por Giuseppe Garibaldi."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Em <em>Os Sertões</em> (1902), Euclides da Cunha narra a Guerra de Canudos (1896–1897), no sertão da Bahia, em que o Exército destruiu o arraial liderado por Antônio Conselheiro. Alternativa <strong>C</strong>.</p><p>A Inconfidência Mineira (A), a greve dos jangadeiros no Ceará (B), a Guerra dos Emboabas (D) e a Revolução Farroupilha (E) são outros episódios, que não são o tema do livro. Na Farroupilha, o principal líder foi Bento Gonçalves; Garibaldi participou dela.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "Pré-Modernismo",
+        "Guerra de Canudos"
+      ]
+    },
+    {
+      "numero": 51,
+      "materia": "Química",
+      "assunto": "Ligações químicas",
+      "origem": {
+        "numeroOriginal": 51
+      },
+      "enunciado": "<p class=\"apoio\"><strong>Doenças provocadas pelo consumo excessivo de sal </strong></p><p class=\"apoio\">O consumo de sal em excesso faz mal à saúde, podendo causar problemas nos olhos, nos rins e no coração, por exemplo. A Organização Mundial da Saúde indica que o consumo ideal de sal por dia é de apenas 5 gramas para um adulto e alguns estudos referem que o povo brasileiro consome, em média, 12 gramas ao dia, prejudicando gravemente a saúde e aumentando as chances de parada cardíaca, cegueira e AVC.</p><p class=\"fonte\">Disponível em: https://www.tuasaude.com/sal-em-excesso-faz-mal/. Acesso em: 12.dez.2024.</p><p>Quimicamente falando, o sal é um composto iônico, sólido e cristalino, formado por</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "um cátion e um ânion.",
+        "B": "um cátion e dois ânions.",
+        "C": "dois cátions e um ânion.",
+        "D": "três cátions e dois ânions.",
+        "E": "dois cátions e dois ânions."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>O sal de cozinha é o cloreto de sódio, NaCℓ: um cátion Na⁺ e um ânion Cℓ⁻, unidos por ligação iônica. Alternativa <strong>A</strong>.</p><p>As outras proporções não correspondem ao NaCℓ, em que as cargas +1 e −1 se equilibram com um íon de cada (B, C, D, E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "ligação iônica"
+      ]
+    },
+    {
+      "numero": 52,
+      "materia": "História",
+      "assunto": "Brasil contemporâneo",
+      "origem": {
+        "numeroOriginal": 52
+      },
+      "enunciado": "<p class=\"apoio\"><strong>30 anos da morte de Ayrton Senna</strong></p><p class=\"apoio\">Assistir a corridas de Fórmula 1 aos domingos nunca mais foi a mesma coisa depois do dia 1º de maio de 1994. O Brasil perdeu o seu maior representante no esporte. Aos 34 anos, Ayrton Senna morreu depois de bater contra o muro de concreto, no circuito de Ímola, no Grande Prêmio de San Marino, na Itália.</p><p class=\"apoio\">Senna foi retirado do carro e levado de helicóptero para o hospital. Em uma entrevista coletiva à imprensa, a direção do local informou que o quadro dele havia evoluído negativamente e que não havia mais esperança. Com a morte cerebral confirmada, a médica informou que o piloto seria mantido respirando com ajuda de aparelhos até o coração parar de bater, seguindo a legislação italiana em vigor na época.</p><p class=\"fonte\">Disponível em: https://agenciabrasil.ebc.com.br/radioagencia-nacional/esportes/audio/2024-05/historia-hoje-30-anos-da-morte-de-ayrton-senna. Acesso em: 12.dez.2024.</p><p>A morte de Ayrton Senna marcou a vida de muitos brasileiros, deixando um legado de resiliência e de amor ao esporte que perduram até hoje. Portanto, assinale o item que também traz um fato relevante ocorrido na década de 1990.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "A seleção brasileira conquistou o tricampeonato mundial de futebol em 1994.",
+        "B": "Inauguração de Brasília, em 21 de abril de 1990, como a nova capital do país.",
+        "C": "O Brasil encerrou o período de Ditadura Militar, que começou com o golpe de 1964.",
+        "D": "A implantação do Plano Real foi a principal transformação econômica da década de 90, controlando a inflação.",
+        "E": "Eleição de Luiz Inácio Lula da Silva, em 1998, o primeiro operário a chegar à presidência do país, derrotando José Serra no segundo turno."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O Plano Real, lançado em 1994, controlou a hiperinflação que o Brasil vivia havia anos e foi a principal mudança econômica da década. Alternativa <strong>D</strong>.</p><p>Em 1994, a seleção conquistou o tetracampeonato, não o tri, que foi em 1970 (A). Brasília foi inaugurada em 21 de abril de 1960 (B). A Ditadura Militar terminou em 1985 (C). E Lula foi eleito em 2002, vencendo José Serra; em 1998, quem venceu foi Fernando Henrique Cardoso (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "anos 1990",
+        "Plano Real"
+      ]
+    },
+    {
+      "numero": 53,
+      "materia": "Física",
+      "assunto": "Óptica",
+      "origem": {
+        "numeroOriginal": 53
+      },
+      "enunciado": "<p class=\"apoio\"><strong>Como são formados os arco-íris?</strong></p><p class=\"apoio\">Quando os raios de luz policromática (luz branca), vindos do Sol, entram nas diversas gotículas de água suspensas no ar, sofrem (________) e espalham-se nas sete cores características do arco-íris. A dispersão cromática é o fenômeno físico que explica o espalhamento da luz branca.</p><p class=\"apoio\">A relação matemática entre o índice de (_______) de um meio e o comprimento de onda das radiações eletromagnéticas é inversamente proporcional, portanto, como cada cor do espectro eletromagnético possui um comprimento de onda característico, a (_______) de cada uma delas é distinta. Em razão disso, as cores com maior comprimento de onda sofrerão pouca mudança em sua direção de propagação, diferentemente das cores com menor comprimento de onda, as quais sofrerão grande desvio em suas trajetórias.</p><p class=\"fonte\">Disponível em: https://mundoeducacao.uol.com.br/fisica/circuloiris.htm. Acesso em: 12.dez.2024.</p><p>O texto em evidência pertence ao gênero divulgação científica, o qual tem por finalidade popularizar a ciência e levar informação a leitores leigos em relação ao conhecimento científico. Dessa maneira, aponte a alternativa, cuja única palavra complementa as informações ausentes no texto.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "reflexão.",
+        "B": "refração.",
+        "C": "absorção.",
+        "D": "polarização.",
+        "E": "interferência."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>A luz branca muda de direção ao entrar na gota de água (refração), e cada cor se desvia de modo diferente, porque o índice de refração depende do comprimento de onda. As três lacunas pedem a mesma palavra: “refração”. Alternativa <strong>B</strong>.</p><p>A reflexão também ocorre dentro da gota, mas não explica a separação das cores nem cabe em “índice de ___” (A). Absorção (C), polarização (D) e interferência (E) não completam o texto.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "refração",
+        "dispersão da luz"
+      ]
+    },
+    {
+      "numero": 54,
+      "materia": "Biologia",
+      "assunto": "Diabetes",
+      "origem": {
+        "numeroOriginal": 54
+      },
+      "enunciado": "<p class=\"apoio\"><strong>Sedentários têm mais chance de desenvolver diabetes e hipertensão</strong></p><p class=\"apoio\">O sedentarismo, que é caracterizado como a falta ou diminuição de atividade física regular, é um dos principais fatores de risco para essas doenças. Sedentários, em geral, apresentam um índice maior de colesterol, resistência à insulina, pressão arterial elevada e, se comparados a pessoas ativas, os sedentários apresentam risco 500% maior de morte prematura.</p><p class=\"apoio\">O Brasil ocupa o 4º lugar no <em>ranking</em> dos países com o maior número de casos de diabetes, de acordo com a OMS, cerca de 16 milhões de brasileiros sofrem com a doença. Embora as taxas de mortalidade tenham reduzido, essa doença ainda mata 1 pessoa a cada 6 pessoas por minuto no mundo.</p><p class=\"apoio\">Além do mais, 80% dos pacientes diabéticos morrem por doenças cardiovasculares ou desenvolvem cegueira.</p><p class=\"fonte\">Disponível em: https://blog.enutri.com.br/cuidados/cuidado-sedentarios-tem-mais-chance-de-desenvolver-diabetes-e-hipertensao/. Acesso em: 12.dez.2024.</p><p>O diabetes, também conhecido como diabetes mellitus (DM), é uma doença crônica que ocorre quando o organismo não produz ou não absorve a insulina de forma adequada. A insulina, por sua vez, é um hormônio produzido pelo(s)</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "rins.",
+        "B": "baço.",
+        "C": "fígado.",
+        "D": "pâncreas.",
+        "E": "estômago."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>A insulina é produzida pelo pâncreas, nas células beta das ilhotas pancreáticas, e permite que a glicose entre nas células. Alternativa <strong>D</strong>.</p><p>Rins (A), baço (B), fígado (C) e estômago (E) não produzem insulina. O fígado guarda glicose na forma de glicogênio, sob comando da insulina, mas não a produz.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "hormônios",
+        "pâncreas"
+      ]
+    }
+  ]
+}
