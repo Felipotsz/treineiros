@@ -20,7 +20,7 @@ jobs:
           node-version: "22"
       - name: Instalar Playwright e Chromium
         run: |
-          npm install --no-save playwright@1.56.0
+          npm install --no-save playwright@1.56.0 axe-core@4.10.2   # juntos: um segundo "npm install --no-save" apagaria o primeiro
           npx playwright install --with-deps chromium
       - name: Testar os fluxos num navegador de verdade
         run: |
@@ -29,5 +29,4 @@ jobs:
           node tools/testar_navegador.js http://localhost:8000/
       - name: Auditoria (todas as páginas, celular e computador, tema claro e noturno, acessibilidade)
         run: |
-          npm install --no-save axe-core@4.10.2
           node tools/auditar.js http://localhost:8000/
