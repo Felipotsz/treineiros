@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Treineiros</title>
+<script>
+/* O GitHub Pages diferencia maiúsculas: /Treineiros/ não é /treineiros/. Quem digitar com maiúscula cai aqui
+   (o 404 da raiz do domínio) e é levado para o endereço certo, mantendo o resto do caminho. */
+(function () {
+  var m = location.pathname.match(/^\/treineiros(\/.*)?$/i);
+  location.replace("/treineiros" + (m && m[1] ? m[1] : "/") + location.search + location.hash);
+})();
+</script>
+</head>
+<body><p><a href="/treineiros/">Ir para o Treineiros</a></p></body>
+</html>
